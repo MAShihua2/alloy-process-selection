@@ -1,0 +1,5718 @@
+{
+  "selected": {
+    "development": {
+      "R5": [
+        {
+          "group": "Borg/06",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.jmrt.2023.02.066",
+          "start": "Gu2023-Ni2CoFe-CR90/A500",
+          "first": "Gu2023-Ni2CoFe-CR90/A530",
+          "remaining": [
+            "Gu2023-Ni2CoFe-CR90/A550",
+            "Gu2023-Ni2CoFe-CR90/A600",
+            "Gu2023-Ni2CoFe-CR90/A700",
+            "Gu2023-Ni2CoFe-CR90/A900",
+            "Gu2023-Ni2CoFe-CR90/CR90"
+          ],
+          "choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "retained": "Gu2023-Ni2CoFe-CR90/A600",
+          "default_choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "optimal_hit": 1,
+          "gain": 49.92050874403816,
+          "default_hit": 1,
+          "default_gain": 49.92050874403816,
+          "oracle_gain": 49.92050874403816,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/07",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.matchar.2024.114475",
+          "start": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+          "first": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+          "remaining": [
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min"
+          ],
+          "choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "retained": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "default_choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "optimal_hit": 1,
+          "gain": 82.67090620031797,
+          "default_hit": 1,
+          "default_gain": 82.67090620031797,
+          "oracle_gain": 82.67090620031797,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/08",
+          "dataset": "Borg",
+          "source": "archive:10.1038/s41598-020-63038-z",
+          "start": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+          "first": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+          "remaining": [
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/CR"
+          ],
+          "choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "retained": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "default_choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR",
+          "optimal_hit": 1,
+          "gain": 48.012718600953896,
+          "default_hit": 0,
+          "default_gain": 41.65341812400636,
+          "oracle_gain": 48.012718600953896,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/05",
+          "dataset": "Borg",
+          "source": "archive:10.3390/e21090833",
+          "start": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+          "first": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+          "remaining": [
+            "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled"
+          ],
+          "choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "retained": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "default_choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "optimal_hit": 1,
+          "gain": 92.58936355710549,
+          "default_hit": 1,
+          "default_gain": 92.58936355710549,
+          "oracle_gain": 92.58936355710549,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/02",
+          "dataset": "Borg",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "borg:689",
+          "first": "borg:691",
+          "remaining": [
+            "borg:690"
+          ],
+          "choice": "borg:690",
+          "retained": "borg:690",
+          "default_choice": "borg:690",
+          "optimal_hit": 1,
+          "gain": 43.24324324324324,
+          "default_hit": 1,
+          "default_gain": 43.24324324324324,
+          "oracle_gain": 43.24324324324324,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/04",
+          "dataset": "Borg",
+          "source": "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa",
+          "start": "borg:768",
+          "first": "borg:766",
+          "remaining": [
+            "borg:767"
+          ],
+          "choice": "borg:767",
+          "retained": "borg:767",
+          "default_choice": "borg:767",
+          "optimal_hit": 1,
+          "gain": 28.616852146263923,
+          "default_hit": 1,
+          "default_gain": 28.616852146263923,
+          "oracle_gain": 28.616852146263923,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/03",
+          "dataset": "Borg",
+          "source": "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b",
+          "start": "borg:765",
+          "first": "borg:763",
+          "remaining": [
+            "borg:764"
+          ],
+          "choice": "borg:764",
+          "retained": "borg:764",
+          "default_choice": "borg:764",
+          "optimal_hit": 1,
+          "gain": 47.6280834914611,
+          "default_hit": 1,
+          "default_gain": 47.6280834914611,
+          "oracle_gain": 47.6280834914611,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/01",
+          "dataset": "Borg",
+          "source": "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13",
+          "start": "borg:631",
+          "first": "borg:634",
+          "remaining": [
+            "borg:633",
+            "borg:632"
+          ],
+          "choice": "borg:633",
+          "retained": "borg:634",
+          "default_choice": "borg:633",
+          "optimal_hit": 1,
+          "gain": 18.975332068311204,
+          "default_hit": 1,
+          "default_gain": 18.975332068311204,
+          "oracle_gain": 18.975332068311204,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/13",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2019.138803",
+          "start": "zenodo:raw:333",
+          "first": "zenodo:raw:336",
+          "remaining": [
+            "zenodo:raw:335",
+            "zenodo:raw:334"
+          ],
+          "choice": "zenodo:raw:335",
+          "retained": "zenodo:raw:336",
+          "default_choice": "zenodo:raw:335",
+          "optimal_hit": 1,
+          "gain": 76.62627766871996,
+          "default_hit": 1,
+          "default_gain": 76.62627766871996,
+          "oracle_gain": 76.62627766871996,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/12",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2021.142558",
+          "start": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+          "first": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "remaining": [
+            "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-60min"
+          ],
+          "choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "retained": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "default_choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "optimal_hit": 1,
+          "gain": 37.90699248629258,
+          "default_hit": 1,
+          "default_gain": 37.90699248629258,
+          "oracle_gain": 37.90699248629258,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/11",
+          "dataset": "Zenodo",
+          "source": "archive:10.1038/s41598-020-61538-6",
+          "start": "Dasari2020-Al0.3CoFeNi/CRSA700",
+          "first": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "remaining": [
+            "Dasari2020-Al0.3CoFeNi/CR700",
+            "Dasari2020-Al0.3CoFeNi/CRSA"
+          ],
+          "choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "retained": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "default_choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "optimal_hit": 1,
+          "gain": 94.2259527516415,
+          "default_hit": 1,
+          "default_gain": 94.2259527516415,
+          "oracle_gain": 94.2259527516415,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/10",
+          "dataset": "Zenodo",
+          "source": "archive:hal:tel-04368934",
+          "start": "peyrouzet2022/hip",
+          "first": "peyrouzet2022/ht750",
+          "remaining": [
+            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht850"
+          ],
+          "choice": "peyrouzet2022/ht620",
+          "retained": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht620",
+          "optimal_hit": 1,
+          "gain": 59.56813104988832,
+          "default_hit": 1,
+          "default_gain": 59.56813104988832,
+          "oracle_gain": 59.56813104988832,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/05",
+          "dataset": "Zenodo",
+          "source": "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5",
+          "start": "POOL|676608aa|99",
+          "first": "POOL|676608aa|100",
+          "remaining": [
+            "POOL|676608aa|101"
+          ],
+          "choice": "POOL|676608aa|101",
+          "retained": "POOL|676608aa|101",
+          "default_choice": "POOL|676608aa|101",
+          "optimal_hit": 1,
+          "gain": 15.907398632640628,
+          "default_hit": 1,
+          "default_gain": 15.907398632640628,
+          "oracle_gain": 15.907398632640628,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/09",
+          "dataset": "Zenodo",
+          "source": "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef",
+          "start": "POOL|5d1ac72d|15",
+          "first": "POOL|5d1ac72d|17",
+          "remaining": [
+            "POOL|5d1ac72d|16"
+          ],
+          "choice": "POOL|5d1ac72d|16",
+          "retained": "POOL|5d1ac72d|17",
+          "default_choice": "POOL|5d1ac72d|16",
+          "optimal_hit": 1,
+          "gain": 78.90069721789753,
+          "default_hit": 1,
+          "default_gain": 78.90069721789753,
+          "oracle_gain": 78.90069721789753,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/02",
+          "dataset": "Zenodo",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "POOL|c771dd22|32",
+          "first": "POOL|c771dd22|33",
+          "remaining": [
+            "POOL|c771dd22|31"
+          ],
+          "choice": "POOL|c771dd22|31",
+          "retained": "POOL|c771dd22|31",
+          "default_choice": "POOL|c771dd22|31",
+          "optimal_hit": 1,
+          "gain": 22.852501184593493,
+          "default_hit": 1,
+          "default_gain": 22.852501184593493,
+          "oracle_gain": 22.852501184593493,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/04",
+          "dataset": "Zenodo",
+          "source": "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9",
+          "start": "POOL|c1a9370c|84",
+          "first": "POOL|c1a9370c|85",
+          "remaining": [
+            "POOL|c1a9370c|83",
+            "POOL|c1a9370c|82"
+          ],
+          "choice": "POOL|c1a9370c|83",
+          "retained": "POOL|c1a9370c|83",
+          "default_choice": "POOL|c1a9370c|83",
+          "optimal_hit": 1,
+          "gain": 29.784065524944168,
+          "default_hit": 1,
+          "default_gain": 29.784065524944168,
+          "oracle_gain": 29.784065524944168,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/01",
+          "dataset": "Zenodo",
+          "source": "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7",
+          "start": "POOL|a4333bd7|10",
+          "first": "zenodo:partial:21",
+          "remaining": [
+            "POOL|a4333bd7|11"
+          ],
+          "choice": "POOL|a4333bd7|11",
+          "retained": "zenodo:partial:21",
+          "default_choice": "POOL|a4333bd7|11",
+          "optimal_hit": 1,
+          "gain": 82.58309077370879,
+          "default_hit": 1,
+          "default_gain": 82.58309077370879,
+          "oracle_gain": 82.58309077370879,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/07",
+          "dataset": "Zenodo",
+          "source": "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43",
+          "start": "POOL|fbb154b5|119",
+          "first": "zenodo:partial:370",
+          "remaining": [
+            "POOL|fbb154b5|118",
+            "zenodo:partial:369"
+          ],
+          "choice": "POOL|fbb154b5|118",
+          "retained": "zenodo:partial:370",
+          "default_choice": "POOL|fbb154b5|118",
+          "optimal_hit": 0,
+          "gain": 7.662627766872021,
+          "default_hit": 0,
+          "default_gain": 7.662627766872021,
+          "oracle_gain": 48.2637243620118,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/08",
+          "dataset": "Zenodo",
+          "source": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+          "start": "POOL|09920283|4",
+          "first": "POOL|09920283|5",
+          "remaining": [
+            "POOL|09920283|6",
+            "POOL|09920283|7"
+          ],
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
+          "default_choice": "POOL|09920283|7",
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
+          "default_hit": 1,
+          "default_gain": 138.4959046909903,
+          "oracle_gain": 138.4959046909903,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/06",
+          "dataset": "Zenodo",
+          "source": "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9",
+          "start": "POOL|f999ea17|108",
+          "first": "POOL|f999ea17|109",
+          "remaining": [
+            "POOL|f999ea17|115",
+            "POOL|f999ea17|112",
+            "POOL|f999ea17|116",
+            "POOL|f999ea17|110",
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
+          ],
+          "choice": "POOL|f999ea17|115",
+          "retained": "POOL|f999ea17|115",
+          "default_choice": "POOL|f999ea17|115",
+          "optimal_hit": 0,
+          "gain": 62.14039125431532,
+          "default_hit": 0,
+          "default_gain": 62.14039125431532,
+          "oracle_gain": 67.14952954714683,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/03",
+          "dataset": "Zenodo",
+          "source": "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e",
+          "start": "POOL|077533fc|34",
+          "first": "POOL|077533fc|36",
+          "remaining": [
+            "POOL|077533fc|35"
+          ],
+          "choice": "POOL|077533fc|35",
+          "retained": "POOL|077533fc|36",
+          "default_choice": "POOL|077533fc|35",
+          "optimal_hit": 1,
+          "gain": 83.26000135382115,
+          "default_hit": 1,
+          "default_gain": 83.26000135382115,
+          "oracle_gain": 83.26000135382115,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "LPBF/21",
+          "dataset": "LPBF",
+          "source": "archive:10.1007/s40195-025-01887-1",
+          "start": "Feng2025-TD/DA",
+          "first": "Feng2025-TD/AB",
+          "remaining": [
+            "Feng2025-TD/SA",
+            "Feng2025-TD/HA"
+          ],
+          "choice": "Feng2025-TD/HA",
+          "retained": "Feng2025-TD/AB",
+          "default_choice": "Feng2025-TD/HA",
+          "optimal_hit": 0,
+          "gain": 46.313025245267966,
+          "default_hit": 0,
+          "default_gain": 46.313025245267966,
+          "oracle_gain": 49.65315808689303,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/14",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Y/TT2",
+          "first": "Pereira2021-SLM-IN718-Y/As-built",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Y/TT1",
+            "Pereira2021-SLM-IN718-Y/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Y/TT0",
+          "retained": "Pereira2021-SLM-IN718-Y/TT0",
+          "default_choice": "Pereira2021-SLM-IN718-Y/TT1",
+          "optimal_hit": 1,
+          "gain": 23.366192040890823,
+          "default_hit": 0,
+          "default_gain": 16.064257028112408,
+          "oracle_gain": 23.366192040890823,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/15",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Z/As-built",
+          "first": "Pereira2021-SLM-IN718-Z/TT2",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Z/TT1",
+            "Pereira2021-SLM-IN718-Z/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Z/TT0",
+          "retained": "Pereira2021-SLM-IN718-Z/TT2",
+          "default_choice": "Pereira2021-SLM-IN718-Z/TT1",
+          "optimal_hit": 1,
+          "gain": 32.89481529118977,
+          "default_hit": 1,
+          "default_gain": 32.89481529118977,
+          "oracle_gain": 32.89481529118977,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/16",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/jmmp6020030",
+          "start": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+          "first": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "remaining": [
+            "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+            "Sarafan2022-LPBF-316L-BD/As-built 240 W"
+          ],
+          "choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "retained": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "default_choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "optimal_hit": 1,
+          "gain": 10.892410341951631,
+          "default_hit": 1,
+          "default_gain": 10.892410341951631,
+          "oracle_gain": 10.892410341951631,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/22",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met10010021",
+          "start": "Zhao2020-before-erosion/A",
+          "first": "Zhao2020-before-erosion/AS",
+          "remaining": [
+            "Zhao2020-before-erosion/SA",
+            "Zhao2020-before-erosion/HSA"
+          ],
+          "choice": "Zhao2020-before-erosion/SA",
+          "retained": "Zhao2020-before-erosion/AS",
+          "default_choice": "Zhao2020-before-erosion/SA",
+          "optimal_hit": 1,
+          "gain": 64.39770759434737,
+          "default_hit": 1,
+          "default_gain": 64.39770759434737,
+          "oracle_gain": 64.39770759434737,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/18",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-horizontal/SA",
+          "first": "Heo2024-IN718-horizontal/AB",
+          "remaining": [
+            "Heo2024-IN718-horizontal/HA",
+            "Heo2024-IN718-horizontal/HSA"
+          ],
+          "choice": "Heo2024-IN718-horizontal/HA",
+          "retained": "Heo2024-IN718-horizontal/AB",
+          "default_choice": "Heo2024-IN718-horizontal/HA",
+          "optimal_hit": 1,
+          "gain": 54.79130868762792,
+          "default_hit": 1,
+          "default_gain": 54.79130868762792,
+          "oracle_gain": 54.79130868762792,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/19",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-vertical/HSA",
+          "first": "Heo2024-IN718-vertical/AB",
+          "remaining": [
+            "Heo2024-IN718-vertical/SA",
+            "Heo2024-IN718-vertical/HA"
+          ],
+          "choice": "Heo2024-IN718-vertical/HA",
+          "retained": "Heo2024-IN718-vertical/HA",
+          "default_choice": "Heo2024-IN718-vertical/HA",
+          "optimal_hit": 1,
+          "gain": 26.286966046002206,
+          "default_hit": 1,
+          "default_gain": 26.286966046002206,
+          "oracle_gain": 26.286966046002206,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/20",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15060684",
+          "start": "Efremenko2025-316L/A900",
+          "first": "Efremenko2025-316L/AsB",
+          "remaining": [
+            "Efremenko2025-316L/A1050",
+            "Efremenko2025-316L/A1200"
+          ],
+          "choice": "Efremenko2025-316L/A1050",
+          "retained": "Efremenko2025-316L/AsB",
+          "default_choice": "Efremenko2025-316L/A1050",
+          "optimal_hit": 1,
+          "gain": 28.523769808173483,
+          "default_hit": 1,
+          "default_gain": 28.523769808173483,
+          "oracle_gain": 28.523769808173483,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15070789",
+          "start": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+          "first": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "remaining": [
+            "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+            "Petrousek2025-316L-Z/HR + WQ 10%",
+            "Petrousek2025-316L-Z/HR + WQ 15%",
+            "Petrousek2025-316L-Z/HR + WQ 20%",
+            "Petrousek2025-316L-Z/IS–HT1",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+            "Petrousek2025-316L-Z/IS–HT2"
+          ],
+          "choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "retained": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "default_choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "optimal_hit": 0,
+          "gain": 67.54289886820007,
+          "default_hit": 0,
+          "default_gain": 67.54289886820007,
+          "oracle_gain": 74.04832005252034,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/07",
+          "dataset": "LPBF",
+          "source": "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a",
+          "start": "lpbf:xlsx:1034",
+          "first": "lpbf:xlsx:1038",
+          "remaining": [
+            "lpbf:xlsx:1037",
+            "lpbf:xlsx:1035",
+            "lpbf:xlsx:1039",
+            "lpbf:xlsx:1040",
+            "lpbf:xlsx:1041",
+            "lpbf:xlsx:1033"
+          ],
+          "choice": "lpbf:xlsx:1035",
+          "retained": "lpbf:xlsx:1038",
+          "default_choice": "lpbf:xlsx:1035",
+          "optimal_hit": 1,
+          "gain": 63.52683461117197,
+          "default_hit": 1,
+          "default_gain": 63.52683461117197,
+          "oracle_gain": 63.52683461117197,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/12",
+          "dataset": "LPBF",
+          "source": "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a",
+          "start": "lpbf:xlsx:1932",
+          "first": "lpbf:xlsx:1926",
+          "remaining": [
+            "lpbf:xlsx:1925",
+            "lpbf:xlsx:1927",
+            "lpbf:xlsx:1928",
+            "lpbf:xlsx:1929",
+            "lpbf:xlsx:1931"
+          ],
+          "choice": "lpbf:xlsx:1925",
+          "retained": "lpbf:xlsx:1926",
+          "default_choice": "lpbf:xlsx:1925",
+          "optimal_hit": 0,
+          "gain": 22.018348623853207,
+          "default_hit": 0,
+          "default_gain": 22.018348623853207,
+          "oracle_gain": 29.19099249374478,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/03",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:606",
+          "first": "lpbf:xlsx:601",
+          "remaining": [
+            "lpbf:xlsx:602",
+            "lpbf:xlsx:603",
+            "lpbf:xlsx:604",
+            "lpbf:xlsx:605"
+          ],
+          "choice": "lpbf:xlsx:602",
+          "retained": "lpbf:xlsx:601",
+          "default_choice": "lpbf:xlsx:602",
+          "optimal_hit": 1,
+          "gain": 40.45087572977482,
+          "default_hit": 1,
+          "default_gain": 40.45087572977482,
+          "oracle_gain": 40.45087572977482,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/04",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:607",
+          "first": "lpbf:xlsx:608",
+          "remaining": [
+            "lpbf:xlsx:609",
+            "lpbf:xlsx:610",
+            "lpbf:xlsx:611",
+            "lpbf:xlsx:612"
+          ],
+          "choice": "lpbf:xlsx:609",
+          "retained": "lpbf:xlsx:608",
+          "default_choice": "lpbf:xlsx:609",
+          "optimal_hit": 1,
+          "gain": 53.92682925195361,
+          "default_hit": 1,
+          "default_gain": 53.92682925195361,
+          "oracle_gain": 53.92682925195361,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/01",
+          "dataset": "LPBF",
+          "source": "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60",
+          "start": "lpbf:xlsx:457",
+          "first": "lpbf:xlsx:480",
+          "remaining": [
+            "lpbf:xlsx:475",
+            "lpbf:xlsx:483",
+            "lpbf:xlsx:479",
+            "lpbf:xlsx:481",
+            "lpbf:xlsx:474",
+            "lpbf:xlsx:467",
+            "lpbf:xlsx:471",
+            "lpbf:xlsx:464",
+            "lpbf:xlsx:476",
+            "lpbf:xlsx:482",
+            "lpbf:xlsx:478",
+            "lpbf:xlsx:473",
+            "lpbf:xlsx:469",
+            "lpbf:xlsx:465",
+            "lpbf:xlsx:470",
+            "lpbf:xlsx:463",
+            "lpbf:xlsx:462",
+            "lpbf:xlsx:477",
+            "lpbf:xlsx:472",
+            "lpbf:xlsx:466",
+            "lpbf:xlsx:468",
+            "lpbf:xlsx:461",
+            "lpbf:xlsx:460",
+            "lpbf:xlsx:459",
+            "lpbf:xlsx:458"
+          ],
+          "choice": "lpbf:xlsx:483",
+          "retained": "lpbf:xlsx:483",
+          "default_choice": "lpbf:xlsx:483",
+          "optimal_hit": 0,
+          "gain": 4.649541284403682,
+          "default_hit": 0,
+          "default_gain": 4.649541284403682,
+          "oracle_gain": 7.599833194328625,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/10",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1961",
+          "first": "lpbf:xlsx:1959",
+          "remaining": [
+            "lpbf:xlsx:1963"
+          ],
+          "choice": "lpbf:xlsx:1963",
+          "retained": "lpbf:xlsx:1959",
+          "default_choice": "lpbf:xlsx:1963",
+          "optimal_hit": 1,
+          "gain": 29.11009174311927,
+          "default_hit": 1,
+          "default_gain": 29.11009174311927,
+          "oracle_gain": 29.11009174311927,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/11",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1962",
+          "first": "lpbf:xlsx:1960",
+          "remaining": [
+            "lpbf:xlsx:1964"
+          ],
+          "choice": "lpbf:xlsx:1964",
+          "retained": "lpbf:xlsx:1960",
+          "default_choice": "lpbf:xlsx:1964",
+          "optimal_hit": 1,
+          "gain": 37.70458715596328,
+          "default_hit": 1,
+          "default_gain": 37.70458715596328,
+          "oracle_gain": 37.70458715596328,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/05",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:817",
+          "first": "lpbf:xlsx:816",
+          "remaining": [
+            "lpbf:xlsx:802",
+            "lpbf:xlsx:809",
+            "lpbf:xlsx:821",
+            "lpbf:xlsx:814",
+            "lpbf:xlsx:807",
+            "lpbf:xlsx:819",
+            "lpbf:xlsx:812",
+            "lpbf:xlsx:804",
+            "lpbf:xlsx:811",
+            "lpbf:xlsx:801",
+            "lpbf:xlsx:796",
+            "lpbf:xlsx:792",
+            "lpbf:xlsx:794",
+            "lpbf:xlsx:806",
+            "lpbf:xlsx:797",
+            "lpbf:xlsx:799"
+          ],
+          "choice": "lpbf:xlsx:796",
+          "retained": "lpbf:xlsx:796",
+          "default_choice": "lpbf:xlsx:806",
+          "optimal_hit": 1,
+          "gain": 18.25483753194596,
+          "default_hit": 0,
+          "default_gain": 16.79445052939029,
+          "oracle_gain": 18.25483753194596,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/06",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:847",
+          "first": "lpbf:xlsx:846",
+          "remaining": [
+            "lpbf:xlsx:832",
+            "lpbf:xlsx:839",
+            "lpbf:xlsx:851",
+            "lpbf:xlsx:844",
+            "lpbf:xlsx:837",
+            "lpbf:xlsx:849",
+            "lpbf:xlsx:842",
+            "lpbf:xlsx:841",
+            "lpbf:xlsx:834",
+            "lpbf:xlsx:831",
+            "lpbf:xlsx:826",
+            "lpbf:xlsx:822",
+            "lpbf:xlsx:824",
+            "lpbf:xlsx:836",
+            "lpbf:xlsx:827",
+            "lpbf:xlsx:829"
+          ],
+          "choice": "lpbf:xlsx:836",
+          "retained": "lpbf:xlsx:836",
+          "default_choice": "lpbf:xlsx:836",
+          "optimal_hit": 0,
+          "gain": 32.1285140562249,
+          "default_hit": 0,
+          "default_gain": 32.1285140562249,
+          "oracle_gain": 32.85870755750274,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/08",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1300",
+          "first": "lpbf:xlsx:1302",
+          "remaining": [
+            "lpbf:xlsx:1301",
+            "lpbf:xlsx:1303",
+            "lpbf:xlsx:1304",
+            "lpbf:xlsx:1299"
+          ],
+          "choice": "lpbf:xlsx:1304",
+          "retained": "lpbf:xlsx:1302",
+          "default_choice": "lpbf:xlsx:1301",
+          "optimal_hit": 1,
+          "gain": 49.653158086893036,
+          "default_hit": 1,
+          "default_gain": 49.653158086893036,
+          "oracle_gain": 49.653158086893036,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/09",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1305",
+          "first": "lpbf:xlsx:1308",
+          "remaining": [
+            "lpbf:xlsx:1306",
+            "lpbf:xlsx:1307",
+            "lpbf:xlsx:1309",
+            "lpbf:xlsx:1310"
+          ],
+          "choice": "lpbf:xlsx:1310",
+          "retained": "lpbf:xlsx:1310",
+          "default_choice": "lpbf:xlsx:1307",
+          "optimal_hit": 1,
+          "gain": 45.271997079226004,
+          "default_hit": 0,
+          "default_gain": 40.160642570281134,
+          "oracle_gain": 45.271997079226004,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/13",
+          "dataset": "LPBF",
+          "source": "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f",
+          "start": "rottler_ti64/475c",
+          "first": "rottler_ti64/850c",
+          "remaining": [
+            "rottler_ti64/as-built"
+          ],
+          "choice": "rottler_ti64/as-built",
+          "retained": "rottler_ti64/850c",
+          "default_choice": "rottler_ti64/as-built",
+          "optimal_hit": 1,
+          "gain": 61.33625410733845,
+          "default_hit": 1,
+          "default_gain": 61.33625410733845,
+          "oracle_gain": 61.33625410733845,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/02",
+          "dataset": "LPBF",
+          "source": "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2",
+          "start": "lpbf:xlsx:520",
+          "first": "lpbf:xlsx:530",
+          "remaining": [
+            "lpbf:xlsx:542",
+            "lpbf:xlsx:552",
+            "lpbf:xlsx:565",
+            "lpbf:xlsx:577"
+          ],
+          "choice": "lpbf:xlsx:565",
+          "retained": "lpbf:xlsx:565",
+          "default_choice": "lpbf:xlsx:565",
+          "optimal_hit": 1,
+          "gain": 16.180150125104248,
+          "default_hit": 1,
+          "default_gain": 16.180150125104248,
+          "oracle_gain": 16.180150125104248,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        }
+      ],
+      "R11": [
+        {
+          "group": "Borg/06",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.jmrt.2023.02.066",
+          "start": "Gu2023-Ni2CoFe-CR90/A500",
+          "first": "Gu2023-Ni2CoFe-CR90/A530",
+          "remaining": [
+            "Gu2023-Ni2CoFe-CR90/A550",
+            "Gu2023-Ni2CoFe-CR90/A600",
+            "Gu2023-Ni2CoFe-CR90/A700",
+            "Gu2023-Ni2CoFe-CR90/A900",
+            "Gu2023-Ni2CoFe-CR90/CR90"
+          ],
+          "choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "retained": "Gu2023-Ni2CoFe-CR90/A600",
+          "default_choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "optimal_hit": 1,
+          "gain": 49.92050874403816,
+          "default_hit": 1,
+          "default_gain": 49.92050874403816,
+          "oracle_gain": 49.92050874403816,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/07",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.matchar.2024.114475",
+          "start": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+          "first": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+          "remaining": [
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min"
+          ],
+          "choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "retained": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "default_choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "optimal_hit": 1,
+          "gain": 82.67090620031797,
+          "default_hit": 1,
+          "default_gain": 82.67090620031797,
+          "oracle_gain": 82.67090620031797,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/08",
+          "dataset": "Borg",
+          "source": "archive:10.1038/s41598-020-63038-z",
+          "start": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+          "first": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+          "remaining": [
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/CR"
+          ],
+          "choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "retained": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "default_choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "optimal_hit": 1,
+          "gain": 48.012718600953896,
+          "default_hit": 1,
+          "default_gain": 48.012718600953896,
+          "oracle_gain": 48.012718600953896,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/05",
+          "dataset": "Borg",
+          "source": "archive:10.3390/e21090833",
+          "start": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+          "first": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+          "remaining": [
+            "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled"
+          ],
+          "choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "retained": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "default_choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "optimal_hit": 1,
+          "gain": 92.58936355710549,
+          "default_hit": 1,
+          "default_gain": 92.58936355710549,
+          "oracle_gain": 92.58936355710549,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/02",
+          "dataset": "Borg",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "borg:689",
+          "first": "borg:691",
+          "remaining": [
+            "borg:690"
+          ],
+          "choice": "borg:690",
+          "retained": "borg:690",
+          "default_choice": "borg:690",
+          "optimal_hit": 1,
+          "gain": 43.24324324324324,
+          "default_hit": 1,
+          "default_gain": 43.24324324324324,
+          "oracle_gain": 43.24324324324324,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/04",
+          "dataset": "Borg",
+          "source": "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa",
+          "start": "borg:768",
+          "first": "borg:766",
+          "remaining": [
+            "borg:767"
+          ],
+          "choice": "borg:767",
+          "retained": "borg:767",
+          "default_choice": "borg:767",
+          "optimal_hit": 1,
+          "gain": 28.616852146263923,
+          "default_hit": 1,
+          "default_gain": 28.616852146263923,
+          "oracle_gain": 28.616852146263923,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/03",
+          "dataset": "Borg",
+          "source": "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b",
+          "start": "borg:765",
+          "first": "borg:763",
+          "remaining": [
+            "borg:764"
+          ],
+          "choice": "borg:764",
+          "retained": "borg:764",
+          "default_choice": "borg:764",
+          "optimal_hit": 1,
+          "gain": 47.6280834914611,
+          "default_hit": 1,
+          "default_gain": 47.6280834914611,
+          "oracle_gain": 47.6280834914611,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/01",
+          "dataset": "Borg",
+          "source": "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13",
+          "start": "borg:631",
+          "first": "borg:634",
+          "remaining": [
+            "borg:633",
+            "borg:632"
+          ],
+          "choice": "borg:633",
+          "retained": "borg:634",
+          "default_choice": "borg:633",
+          "optimal_hit": 1,
+          "gain": 18.975332068311204,
+          "default_hit": 1,
+          "default_gain": 18.975332068311204,
+          "oracle_gain": 18.975332068311204,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/13",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2019.138803",
+          "start": "zenodo:raw:333",
+          "first": "zenodo:raw:336",
+          "remaining": [
+            "zenodo:raw:335",
+            "zenodo:raw:334"
+          ],
+          "choice": "zenodo:raw:335",
+          "retained": "zenodo:raw:336",
+          "default_choice": "zenodo:raw:335",
+          "optimal_hit": 1,
+          "gain": 76.62627766871996,
+          "default_hit": 1,
+          "default_gain": 76.62627766871996,
+          "oracle_gain": 76.62627766871996,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/12",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2021.142558",
+          "start": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+          "first": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "remaining": [
+            "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-60min"
+          ],
+          "choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "retained": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "default_choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "optimal_hit": 1,
+          "gain": 37.90699248629258,
+          "default_hit": 1,
+          "default_gain": 37.90699248629258,
+          "oracle_gain": 37.90699248629258,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/11",
+          "dataset": "Zenodo",
+          "source": "archive:10.1038/s41598-020-61538-6",
+          "start": "Dasari2020-Al0.3CoFeNi/CRSA700",
+          "first": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "remaining": [
+            "Dasari2020-Al0.3CoFeNi/CR700",
+            "Dasari2020-Al0.3CoFeNi/CRSA"
+          ],
+          "choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "retained": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "default_choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "optimal_hit": 1,
+          "gain": 94.2259527516415,
+          "default_hit": 1,
+          "default_gain": 94.2259527516415,
+          "oracle_gain": 94.2259527516415,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/10",
+          "dataset": "Zenodo",
+          "source": "archive:hal:tel-04368934",
+          "start": "peyrouzet2022/hip",
+          "first": "peyrouzet2022/ht750",
+          "remaining": [
+            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht850"
+          ],
+          "choice": "peyrouzet2022/ht620",
+          "retained": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht620",
+          "optimal_hit": 1,
+          "gain": 59.56813104988832,
+          "default_hit": 1,
+          "default_gain": 59.56813104988832,
+          "oracle_gain": 59.56813104988832,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/05",
+          "dataset": "Zenodo",
+          "source": "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5",
+          "start": "POOL|676608aa|99",
+          "first": "POOL|676608aa|100",
+          "remaining": [
+            "POOL|676608aa|101"
+          ],
+          "choice": "POOL|676608aa|101",
+          "retained": "POOL|676608aa|101",
+          "default_choice": "POOL|676608aa|101",
+          "optimal_hit": 1,
+          "gain": 15.907398632640628,
+          "default_hit": 1,
+          "default_gain": 15.907398632640628,
+          "oracle_gain": 15.907398632640628,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/09",
+          "dataset": "Zenodo",
+          "source": "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef",
+          "start": "POOL|5d1ac72d|15",
+          "first": "POOL|5d1ac72d|17",
+          "remaining": [
+            "POOL|5d1ac72d|16"
+          ],
+          "choice": "POOL|5d1ac72d|16",
+          "retained": "POOL|5d1ac72d|17",
+          "default_choice": "POOL|5d1ac72d|16",
+          "optimal_hit": 1,
+          "gain": 78.90069721789753,
+          "default_hit": 1,
+          "default_gain": 78.90069721789753,
+          "oracle_gain": 78.90069721789753,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/02",
+          "dataset": "Zenodo",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "POOL|c771dd22|32",
+          "first": "POOL|c771dd22|33",
+          "remaining": [
+            "POOL|c771dd22|31"
+          ],
+          "choice": "POOL|c771dd22|31",
+          "retained": "POOL|c771dd22|31",
+          "default_choice": "POOL|c771dd22|31",
+          "optimal_hit": 1,
+          "gain": 22.852501184593493,
+          "default_hit": 1,
+          "default_gain": 22.852501184593493,
+          "oracle_gain": 22.852501184593493,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/04",
+          "dataset": "Zenodo",
+          "source": "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9",
+          "start": "POOL|c1a9370c|84",
+          "first": "POOL|c1a9370c|85",
+          "remaining": [
+            "POOL|c1a9370c|83",
+            "POOL|c1a9370c|82"
+          ],
+          "choice": "POOL|c1a9370c|83",
+          "retained": "POOL|c1a9370c|83",
+          "default_choice": "POOL|c1a9370c|83",
+          "optimal_hit": 1,
+          "gain": 29.784065524944168,
+          "default_hit": 1,
+          "default_gain": 29.784065524944168,
+          "oracle_gain": 29.784065524944168,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/01",
+          "dataset": "Zenodo",
+          "source": "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7",
+          "start": "POOL|a4333bd7|10",
+          "first": "zenodo:partial:21",
+          "remaining": [
+            "POOL|a4333bd7|11"
+          ],
+          "choice": "POOL|a4333bd7|11",
+          "retained": "zenodo:partial:21",
+          "default_choice": "POOL|a4333bd7|11",
+          "optimal_hit": 1,
+          "gain": 82.58309077370879,
+          "default_hit": 1,
+          "default_gain": 82.58309077370879,
+          "oracle_gain": 82.58309077370879,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/07",
+          "dataset": "Zenodo",
+          "source": "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43",
+          "start": "POOL|fbb154b5|119",
+          "first": "zenodo:partial:370",
+          "remaining": [
+            "POOL|fbb154b5|118",
+            "zenodo:partial:369"
+          ],
+          "choice": "zenodo:partial:369",
+          "retained": "zenodo:partial:369",
+          "default_choice": "POOL|fbb154b5|118",
+          "optimal_hit": 1,
+          "gain": 48.2637243620118,
+          "default_hit": 0,
+          "default_gain": 7.662627766872021,
+          "oracle_gain": 48.2637243620118,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/08",
+          "dataset": "Zenodo",
+          "source": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+          "start": "POOL|09920283|4",
+          "first": "POOL|09920283|5",
+          "remaining": [
+            "POOL|09920283|6",
+            "POOL|09920283|7"
+          ],
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
+          "default_choice": "POOL|09920283|7",
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
+          "default_hit": 1,
+          "default_gain": 138.4959046909903,
+          "oracle_gain": 138.4959046909903,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/06",
+          "dataset": "Zenodo",
+          "source": "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9",
+          "start": "POOL|f999ea17|108",
+          "first": "POOL|f999ea17|109",
+          "remaining": [
+            "POOL|f999ea17|115",
+            "POOL|f999ea17|112",
+            "POOL|f999ea17|116",
+            "POOL|f999ea17|110",
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
+          ],
+          "choice": "POOL|f999ea17|113",
+          "retained": "POOL|f999ea17|113",
+          "default_choice": "POOL|f999ea17|113",
+          "optimal_hit": 1,
+          "gain": 67.14952954714683,
+          "default_hit": 1,
+          "default_gain": 67.14952954714683,
+          "oracle_gain": 67.14952954714683,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/03",
+          "dataset": "Zenodo",
+          "source": "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e",
+          "start": "POOL|077533fc|34",
+          "first": "POOL|077533fc|36",
+          "remaining": [
+            "POOL|077533fc|35"
+          ],
+          "choice": "POOL|077533fc|35",
+          "retained": "POOL|077533fc|36",
+          "default_choice": "POOL|077533fc|35",
+          "optimal_hit": 1,
+          "gain": 83.26000135382115,
+          "default_hit": 1,
+          "default_gain": 83.26000135382115,
+          "oracle_gain": 83.26000135382115,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "LPBF/21",
+          "dataset": "LPBF",
+          "source": "archive:10.1007/s40195-025-01887-1",
+          "start": "Feng2025-TD/DA",
+          "first": "Feng2025-TD/AB",
+          "remaining": [
+            "Feng2025-TD/SA",
+            "Feng2025-TD/HA"
+          ],
+          "choice": "Feng2025-TD/HA",
+          "retained": "Feng2025-TD/AB",
+          "default_choice": "Feng2025-TD/HA",
+          "optimal_hit": 0,
+          "gain": 46.313025245267966,
+          "default_hit": 0,
+          "default_gain": 46.313025245267966,
+          "oracle_gain": 49.65315808689303,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/14",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Y/TT2",
+          "first": "Pereira2021-SLM-IN718-Y/As-built",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Y/TT1",
+            "Pereira2021-SLM-IN718-Y/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Y/TT0",
+          "retained": "Pereira2021-SLM-IN718-Y/TT0",
+          "default_choice": "Pereira2021-SLM-IN718-Y/TT1",
+          "optimal_hit": 1,
+          "gain": 23.366192040890823,
+          "default_hit": 0,
+          "default_gain": 16.064257028112408,
+          "oracle_gain": 23.366192040890823,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/15",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Z/As-built",
+          "first": "Pereira2021-SLM-IN718-Z/TT2",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Z/TT1",
+            "Pereira2021-SLM-IN718-Z/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Z/TT0",
+          "retained": "Pereira2021-SLM-IN718-Z/TT2",
+          "default_choice": "Pereira2021-SLM-IN718-Z/TT1",
+          "optimal_hit": 1,
+          "gain": 32.89481529118977,
+          "default_hit": 1,
+          "default_gain": 32.89481529118977,
+          "oracle_gain": 32.89481529118977,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/16",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/jmmp6020030",
+          "start": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+          "first": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "remaining": [
+            "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+            "Sarafan2022-LPBF-316L-BD/As-built 240 W"
+          ],
+          "choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "retained": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "default_choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "optimal_hit": 1,
+          "gain": 10.892410341951631,
+          "default_hit": 1,
+          "default_gain": 10.892410341951631,
+          "oracle_gain": 10.892410341951631,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/22",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met10010021",
+          "start": "Zhao2020-before-erosion/A",
+          "first": "Zhao2020-before-erosion/AS",
+          "remaining": [
+            "Zhao2020-before-erosion/SA",
+            "Zhao2020-before-erosion/HSA"
+          ],
+          "choice": "Zhao2020-before-erosion/SA",
+          "retained": "Zhao2020-before-erosion/AS",
+          "default_choice": "Zhao2020-before-erosion/SA",
+          "optimal_hit": 1,
+          "gain": 64.39770759434737,
+          "default_hit": 1,
+          "default_gain": 64.39770759434737,
+          "oracle_gain": 64.39770759434737,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/18",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-horizontal/SA",
+          "first": "Heo2024-IN718-horizontal/AB",
+          "remaining": [
+            "Heo2024-IN718-horizontal/HA",
+            "Heo2024-IN718-horizontal/HSA"
+          ],
+          "choice": "Heo2024-IN718-horizontal/HA",
+          "retained": "Heo2024-IN718-horizontal/AB",
+          "default_choice": "Heo2024-IN718-horizontal/HA",
+          "optimal_hit": 1,
+          "gain": 54.79130868762792,
+          "default_hit": 1,
+          "default_gain": 54.79130868762792,
+          "oracle_gain": 54.79130868762792,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/19",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-vertical/HSA",
+          "first": "Heo2024-IN718-vertical/AB",
+          "remaining": [
+            "Heo2024-IN718-vertical/SA",
+            "Heo2024-IN718-vertical/HA"
+          ],
+          "choice": "Heo2024-IN718-vertical/HA",
+          "retained": "Heo2024-IN718-vertical/HA",
+          "default_choice": "Heo2024-IN718-vertical/HA",
+          "optimal_hit": 1,
+          "gain": 26.286966046002206,
+          "default_hit": 1,
+          "default_gain": 26.286966046002206,
+          "oracle_gain": 26.286966046002206,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/20",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15060684",
+          "start": "Efremenko2025-316L/A900",
+          "first": "Efremenko2025-316L/AsB",
+          "remaining": [
+            "Efremenko2025-316L/A1050",
+            "Efremenko2025-316L/A1200"
+          ],
+          "choice": "Efremenko2025-316L/A1050",
+          "retained": "Efremenko2025-316L/AsB",
+          "default_choice": "Efremenko2025-316L/A1050",
+          "optimal_hit": 1,
+          "gain": 28.523769808173483,
+          "default_hit": 1,
+          "default_gain": 28.523769808173483,
+          "oracle_gain": 28.523769808173483,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15070789",
+          "start": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+          "first": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "remaining": [
+            "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+            "Petrousek2025-316L-Z/HR + WQ 10%",
+            "Petrousek2025-316L-Z/HR + WQ 15%",
+            "Petrousek2025-316L-Z/HR + WQ 20%",
+            "Petrousek2025-316L-Z/IS–HT1",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+            "Petrousek2025-316L-Z/IS–HT2"
+          ],
+          "choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "retained": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "default_choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "optimal_hit": 0,
+          "gain": 67.54289886820007,
+          "default_hit": 0,
+          "default_gain": 67.54289886820007,
+          "oracle_gain": 74.04832005252034,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/07",
+          "dataset": "LPBF",
+          "source": "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a",
+          "start": "lpbf:xlsx:1034",
+          "first": "lpbf:xlsx:1038",
+          "remaining": [
+            "lpbf:xlsx:1037",
+            "lpbf:xlsx:1035",
+            "lpbf:xlsx:1039",
+            "lpbf:xlsx:1040",
+            "lpbf:xlsx:1041",
+            "lpbf:xlsx:1033"
+          ],
+          "choice": "lpbf:xlsx:1035",
+          "retained": "lpbf:xlsx:1038",
+          "default_choice": "lpbf:xlsx:1035",
+          "optimal_hit": 1,
+          "gain": 63.52683461117197,
+          "default_hit": 1,
+          "default_gain": 63.52683461117197,
+          "oracle_gain": 63.52683461117197,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/12",
+          "dataset": "LPBF",
+          "source": "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a",
+          "start": "lpbf:xlsx:1932",
+          "first": "lpbf:xlsx:1926",
+          "remaining": [
+            "lpbf:xlsx:1925",
+            "lpbf:xlsx:1927",
+            "lpbf:xlsx:1928",
+            "lpbf:xlsx:1929",
+            "lpbf:xlsx:1931"
+          ],
+          "choice": "lpbf:xlsx:1925",
+          "retained": "lpbf:xlsx:1926",
+          "default_choice": "lpbf:xlsx:1925",
+          "optimal_hit": 0,
+          "gain": 22.018348623853207,
+          "default_hit": 0,
+          "default_gain": 22.018348623853207,
+          "oracle_gain": 29.19099249374478,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/03",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:606",
+          "first": "lpbf:xlsx:601",
+          "remaining": [
+            "lpbf:xlsx:602",
+            "lpbf:xlsx:603",
+            "lpbf:xlsx:604",
+            "lpbf:xlsx:605"
+          ],
+          "choice": "lpbf:xlsx:602",
+          "retained": "lpbf:xlsx:601",
+          "default_choice": "lpbf:xlsx:602",
+          "optimal_hit": 1,
+          "gain": 40.45087572977482,
+          "default_hit": 1,
+          "default_gain": 40.45087572977482,
+          "oracle_gain": 40.45087572977482,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/04",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:607",
+          "first": "lpbf:xlsx:608",
+          "remaining": [
+            "lpbf:xlsx:609",
+            "lpbf:xlsx:610",
+            "lpbf:xlsx:611",
+            "lpbf:xlsx:612"
+          ],
+          "choice": "lpbf:xlsx:609",
+          "retained": "lpbf:xlsx:608",
+          "default_choice": "lpbf:xlsx:609",
+          "optimal_hit": 1,
+          "gain": 53.92682925195361,
+          "default_hit": 1,
+          "default_gain": 53.92682925195361,
+          "oracle_gain": 53.92682925195361,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/01",
+          "dataset": "LPBF",
+          "source": "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60",
+          "start": "lpbf:xlsx:457",
+          "first": "lpbf:xlsx:480",
+          "remaining": [
+            "lpbf:xlsx:475",
+            "lpbf:xlsx:483",
+            "lpbf:xlsx:479",
+            "lpbf:xlsx:481",
+            "lpbf:xlsx:474",
+            "lpbf:xlsx:467",
+            "lpbf:xlsx:471",
+            "lpbf:xlsx:464",
+            "lpbf:xlsx:476",
+            "lpbf:xlsx:482",
+            "lpbf:xlsx:478",
+            "lpbf:xlsx:473",
+            "lpbf:xlsx:469",
+            "lpbf:xlsx:465",
+            "lpbf:xlsx:470",
+            "lpbf:xlsx:463",
+            "lpbf:xlsx:462",
+            "lpbf:xlsx:477",
+            "lpbf:xlsx:472",
+            "lpbf:xlsx:466",
+            "lpbf:xlsx:468",
+            "lpbf:xlsx:461",
+            "lpbf:xlsx:460",
+            "lpbf:xlsx:459",
+            "lpbf:xlsx:458"
+          ],
+          "choice": "lpbf:xlsx:483",
+          "retained": "lpbf:xlsx:483",
+          "default_choice": "lpbf:xlsx:483",
+          "optimal_hit": 0,
+          "gain": 4.649541284403682,
+          "default_hit": 0,
+          "default_gain": 4.649541284403682,
+          "oracle_gain": 7.599833194328625,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/10",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1961",
+          "first": "lpbf:xlsx:1959",
+          "remaining": [
+            "lpbf:xlsx:1963"
+          ],
+          "choice": "lpbf:xlsx:1963",
+          "retained": "lpbf:xlsx:1959",
+          "default_choice": "lpbf:xlsx:1963",
+          "optimal_hit": 1,
+          "gain": 29.11009174311927,
+          "default_hit": 1,
+          "default_gain": 29.11009174311927,
+          "oracle_gain": 29.11009174311927,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/11",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1962",
+          "first": "lpbf:xlsx:1960",
+          "remaining": [
+            "lpbf:xlsx:1964"
+          ],
+          "choice": "lpbf:xlsx:1964",
+          "retained": "lpbf:xlsx:1960",
+          "default_choice": "lpbf:xlsx:1964",
+          "optimal_hit": 1,
+          "gain": 37.70458715596328,
+          "default_hit": 1,
+          "default_gain": 37.70458715596328,
+          "oracle_gain": 37.70458715596328,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/05",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:817",
+          "first": "lpbf:xlsx:816",
+          "remaining": [
+            "lpbf:xlsx:802",
+            "lpbf:xlsx:809",
+            "lpbf:xlsx:821",
+            "lpbf:xlsx:814",
+            "lpbf:xlsx:807",
+            "lpbf:xlsx:819",
+            "lpbf:xlsx:812",
+            "lpbf:xlsx:804",
+            "lpbf:xlsx:811",
+            "lpbf:xlsx:801",
+            "lpbf:xlsx:796",
+            "lpbf:xlsx:792",
+            "lpbf:xlsx:794",
+            "lpbf:xlsx:806",
+            "lpbf:xlsx:797",
+            "lpbf:xlsx:799"
+          ],
+          "choice": "lpbf:xlsx:796",
+          "retained": "lpbf:xlsx:796",
+          "default_choice": "lpbf:xlsx:806",
+          "optimal_hit": 1,
+          "gain": 18.25483753194596,
+          "default_hit": 0,
+          "default_gain": 16.79445052939029,
+          "oracle_gain": 18.25483753194596,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/06",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:847",
+          "first": "lpbf:xlsx:846",
+          "remaining": [
+            "lpbf:xlsx:832",
+            "lpbf:xlsx:839",
+            "lpbf:xlsx:851",
+            "lpbf:xlsx:844",
+            "lpbf:xlsx:837",
+            "lpbf:xlsx:849",
+            "lpbf:xlsx:842",
+            "lpbf:xlsx:841",
+            "lpbf:xlsx:834",
+            "lpbf:xlsx:831",
+            "lpbf:xlsx:826",
+            "lpbf:xlsx:822",
+            "lpbf:xlsx:824",
+            "lpbf:xlsx:836",
+            "lpbf:xlsx:827",
+            "lpbf:xlsx:829"
+          ],
+          "choice": "lpbf:xlsx:836",
+          "retained": "lpbf:xlsx:836",
+          "default_choice": "lpbf:xlsx:836",
+          "optimal_hit": 0,
+          "gain": 32.1285140562249,
+          "default_hit": 0,
+          "default_gain": 32.1285140562249,
+          "oracle_gain": 32.85870755750274,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/08",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1300",
+          "first": "lpbf:xlsx:1302",
+          "remaining": [
+            "lpbf:xlsx:1301",
+            "lpbf:xlsx:1303",
+            "lpbf:xlsx:1304",
+            "lpbf:xlsx:1299"
+          ],
+          "choice": "lpbf:xlsx:1304",
+          "retained": "lpbf:xlsx:1302",
+          "default_choice": "lpbf:xlsx:1304",
+          "optimal_hit": 1,
+          "gain": 49.653158086893036,
+          "default_hit": 1,
+          "default_gain": 49.653158086893036,
+          "oracle_gain": 49.653158086893036,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/09",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1305",
+          "first": "lpbf:xlsx:1308",
+          "remaining": [
+            "lpbf:xlsx:1306",
+            "lpbf:xlsx:1307",
+            "lpbf:xlsx:1309",
+            "lpbf:xlsx:1310"
+          ],
+          "choice": "lpbf:xlsx:1310",
+          "retained": "lpbf:xlsx:1310",
+          "default_choice": "lpbf:xlsx:1310",
+          "optimal_hit": 1,
+          "gain": 45.271997079226004,
+          "default_hit": 1,
+          "default_gain": 45.271997079226004,
+          "oracle_gain": 45.271997079226004,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/13",
+          "dataset": "LPBF",
+          "source": "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f",
+          "start": "rottler_ti64/475c",
+          "first": "rottler_ti64/850c",
+          "remaining": [
+            "rottler_ti64/as-built"
+          ],
+          "choice": "rottler_ti64/as-built",
+          "retained": "rottler_ti64/850c",
+          "default_choice": "rottler_ti64/as-built",
+          "optimal_hit": 1,
+          "gain": 61.33625410733845,
+          "default_hit": 1,
+          "default_gain": 61.33625410733845,
+          "oracle_gain": 61.33625410733845,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/02",
+          "dataset": "LPBF",
+          "source": "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2",
+          "start": "lpbf:xlsx:520",
+          "first": "lpbf:xlsx:530",
+          "remaining": [
+            "lpbf:xlsx:542",
+            "lpbf:xlsx:552",
+            "lpbf:xlsx:565",
+            "lpbf:xlsx:577"
+          ],
+          "choice": "lpbf:xlsx:565",
+          "retained": "lpbf:xlsx:565",
+          "default_choice": "lpbf:xlsx:565",
+          "optimal_hit": 1,
+          "gain": 16.180150125104248,
+          "default_hit": 1,
+          "default_gain": 16.180150125104248,
+          "oracle_gain": 16.180150125104248,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        }
+      ]
+    },
+    "independent": {
+      "R5": [
+        {
+          "group": "LPBF/17-4PH-AM250",
+          "dataset": "LPBF",
+          "source": "10.3390/met15101141",
+          "start": "1040-NA",
+          "first": "930-H900",
+          "remaining": [
+            "930-H1025",
+            "930-H1150",
+            "1040-H1025",
+            "1040-H1150",
+            "1040-H900",
+            "1150-H1025",
+            "1150-H1150",
+            "1150-H900",
+            "930-NA",
+            "1150-NA"
+          ],
+          "choice": "1150-NA",
+          "retained": "930-H900",
+          "default_choice": "1040-H900",
+          "optimal_hit": 0,
+          "gain": 12.413289521723257,
+          "default_hit": 0,
+          "default_gain": 12.413289521723257,
+          "oracle_gain": 48.18875167056885,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-SLM500",
+          "dataset": "LPBF",
+          "source": "10.1007/s11663-021-02365-6",
+          "start": "AB",
+          "first": "T5",
+          "remaining": [
+            "T6R",
+            "T6B"
+          ],
+          "choice": "T6R",
+          "retained": "T6R",
+          "default_choice": "T6R",
+          "optimal_hit": 1,
+          "gain": 11.930289967208285,
+          "default_hit": 1,
+          "default_gain": 11.930289967208285,
+          "oracle_gain": 11.930289967208285,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-RenAM500S",
+          "dataset": "LPBF",
+          "source": "10.1016/j.jmrt.2026.03.256",
+          "start": "AB",
+          "first": "DA",
+          "remaining": [
+            "T6-ISQ",
+            "T6-ASTM"
+          ],
+          "choice": "T6-ISQ",
+          "retained": "DA",
+          "default_choice": "T6-ISQ",
+          "optimal_hit": 1,
+          "gain": 10.222709017889741,
+          "default_hit": 1,
+          "default_gain": 10.222709017889741,
+          "oracle_gain": 10.222709017889741,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17-4PH-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.1016/j.matdes.2015.05.026",
+          "start": "AB",
+          "first": "H900",
+          "remaining": [
+            "H1025",
+            "H1150",
+            "CA-H900",
+            "CA-H1025",
+            "CA-H1150",
+            "CA"
+          ],
+          "choice": "CA-H900",
+          "retained": "H900",
+          "default_choice": "H1025",
+          "optimal_hit": 0,
+          "gain": 2.9214439074061005,
+          "default_hit": 0,
+          "default_gain": 2.9214439074061005,
+          "oracle_gain": 10.95357242146234,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/TA15-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.3390/ma16010160",
+          "start": "AB",
+          "first": "HT1",
+          "remaining": [
+            "HT3",
+            "HT4",
+            "HT5",
+            "HT6"
+          ],
+          "choice": "HT5",
+          "retained": "HT5",
+          "default_choice": "HT3",
+          "optimal_hit": 0,
+          "gain": 41.18291347207008,
+          "default_hit": 1,
+          "default_gain": 41.47499087258122,
+          "oracle_gain": 41.47499087258122,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "Borg/CrCoNi-AlTi-anneal",
+          "dataset": "Borg",
+          "source": "10.1016/j.jmst.2023.06.016",
+          "start": "CR",
+          "first": "A400",
+          "remaining": [
+            "A500",
+            "A600",
+            "A700",
+            "A800",
+            "A900"
+          ],
+          "choice": "A900",
+          "retained": "A900",
+          "default_choice": "A900",
+          "optimal_hit": 1,
+          "gain": 63.27503974562798,
+          "default_hit": 1,
+          "default_gain": 63.27503974562798,
+          "oracle_gain": 63.27503974562798,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        }
+      ],
+      "R11": [
+        {
+          "group": "LPBF/17-4PH-AM250",
+          "dataset": "LPBF",
+          "source": "10.3390/met15101141",
+          "start": "1040-NA",
+          "first": "930-H900",
+          "remaining": [
+            "930-H1025",
+            "930-H1150",
+            "1040-H1025",
+            "1040-H1150",
+            "1040-H900",
+            "1150-H1025",
+            "1150-H1150",
+            "1150-H900",
+            "930-NA",
+            "1150-NA"
+          ],
+          "choice": "1150-NA",
+          "retained": "930-H900",
+          "default_choice": "1040-H900",
+          "optimal_hit": 0,
+          "gain": 12.413289521723257,
+          "default_hit": 0,
+          "default_gain": 12.413289521723257,
+          "oracle_gain": 48.18875167056885,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-SLM500",
+          "dataset": "LPBF",
+          "source": "10.1007/s11663-021-02365-6",
+          "start": "AB",
+          "first": "T5",
+          "remaining": [
+            "T6R",
+            "T6B"
+          ],
+          "choice": "T6R",
+          "retained": "T6R",
+          "default_choice": "T6R",
+          "optimal_hit": 1,
+          "gain": 11.930289967208285,
+          "default_hit": 1,
+          "default_gain": 11.930289967208285,
+          "oracle_gain": 11.930289967208285,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-RenAM500S",
+          "dataset": "LPBF",
+          "source": "10.1016/j.jmrt.2026.03.256",
+          "start": "AB",
+          "first": "DA",
+          "remaining": [
+            "T6-ISQ",
+            "T6-ASTM"
+          ],
+          "choice": "T6-ISQ",
+          "retained": "DA",
+          "default_choice": "T6-ISQ",
+          "optimal_hit": 1,
+          "gain": 10.222709017889741,
+          "default_hit": 1,
+          "default_gain": 10.222709017889741,
+          "oracle_gain": 10.222709017889741,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17-4PH-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.1016/j.matdes.2015.05.026",
+          "start": "AB",
+          "first": "H900",
+          "remaining": [
+            "H1025",
+            "H1150",
+            "CA-H900",
+            "CA-H1025",
+            "CA-H1150",
+            "CA"
+          ],
+          "choice": "CA-H900",
+          "retained": "H900",
+          "default_choice": "H1025",
+          "optimal_hit": 0,
+          "gain": 2.9214439074061005,
+          "default_hit": 0,
+          "default_gain": 2.9214439074061005,
+          "oracle_gain": 10.95357242146234,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/TA15-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.3390/ma16010160",
+          "start": "AB",
+          "first": "HT1",
+          "remaining": [
+            "HT3",
+            "HT4",
+            "HT5",
+            "HT6"
+          ],
+          "choice": "HT5",
+          "retained": "HT5",
+          "default_choice": "HT3",
+          "optimal_hit": 0,
+          "gain": 41.18291347207008,
+          "default_hit": 1,
+          "default_gain": 41.47499087258122,
+          "oracle_gain": 41.47499087258122,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "Borg/CrCoNi-AlTi-anneal",
+          "dataset": "Borg",
+          "source": "10.1016/j.jmst.2023.06.016",
+          "start": "CR",
+          "first": "A400",
+          "remaining": [
+            "A500",
+            "A600",
+            "A700",
+            "A800",
+            "A900"
+          ],
+          "choice": "A900",
+          "retained": "A900",
+          "default_choice": "A900",
+          "optimal_hit": 1,
+          "gain": 63.27503974562798,
+          "default_hit": 1,
+          "default_gain": 63.27503974562798,
+          "oracle_gain": 63.27503974562798,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        }
+      ]
+    }
+  },
+  "mean_priority": {
+    "development": {
+      "R5": [
+        {
+          "group": "Borg/06",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.jmrt.2023.02.066",
+          "start": "Gu2023-Ni2CoFe-CR90/A500",
+          "first": "Gu2023-Ni2CoFe-CR90/A530",
+          "remaining": [
+            "Gu2023-Ni2CoFe-CR90/A550",
+            "Gu2023-Ni2CoFe-CR90/A600",
+            "Gu2023-Ni2CoFe-CR90/A700",
+            "Gu2023-Ni2CoFe-CR90/A900",
+            "Gu2023-Ni2CoFe-CR90/CR90"
+          ],
+          "choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "retained": "Gu2023-Ni2CoFe-CR90/A600",
+          "default_choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "optimal_hit": 1,
+          "gain": 49.92050874403816,
+          "default_hit": 1,
+          "default_gain": 49.92050874403816,
+          "oracle_gain": 49.92050874403816,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/07",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.matchar.2024.114475",
+          "start": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+          "first": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+          "remaining": [
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min"
+          ],
+          "choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "retained": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "default_choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "optimal_hit": 1,
+          "gain": 82.67090620031797,
+          "default_hit": 1,
+          "default_gain": 82.67090620031797,
+          "oracle_gain": 82.67090620031797,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/08",
+          "dataset": "Borg",
+          "source": "archive:10.1038/s41598-020-63038-z",
+          "start": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+          "first": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+          "remaining": [
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/CR"
+          ],
+          "choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "retained": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "default_choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR",
+          "optimal_hit": 1,
+          "gain": 48.012718600953896,
+          "default_hit": 0,
+          "default_gain": 41.65341812400636,
+          "oracle_gain": 48.012718600953896,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/05",
+          "dataset": "Borg",
+          "source": "archive:10.3390/e21090833",
+          "start": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+          "first": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+          "remaining": [
+            "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled"
+          ],
+          "choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "retained": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "default_choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "optimal_hit": 1,
+          "gain": 92.58936355710549,
+          "default_hit": 1,
+          "default_gain": 92.58936355710549,
+          "oracle_gain": 92.58936355710549,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/02",
+          "dataset": "Borg",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "borg:689",
+          "first": "borg:691",
+          "remaining": [
+            "borg:690"
+          ],
+          "choice": "borg:690",
+          "retained": "borg:690",
+          "default_choice": "borg:690",
+          "optimal_hit": 1,
+          "gain": 43.24324324324324,
+          "default_hit": 1,
+          "default_gain": 43.24324324324324,
+          "oracle_gain": 43.24324324324324,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/04",
+          "dataset": "Borg",
+          "source": "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa",
+          "start": "borg:768",
+          "first": "borg:766",
+          "remaining": [
+            "borg:767"
+          ],
+          "choice": "borg:767",
+          "retained": "borg:767",
+          "default_choice": "borg:767",
+          "optimal_hit": 1,
+          "gain": 28.616852146263923,
+          "default_hit": 1,
+          "default_gain": 28.616852146263923,
+          "oracle_gain": 28.616852146263923,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/03",
+          "dataset": "Borg",
+          "source": "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b",
+          "start": "borg:765",
+          "first": "borg:763",
+          "remaining": [
+            "borg:764"
+          ],
+          "choice": "borg:764",
+          "retained": "borg:764",
+          "default_choice": "borg:764",
+          "optimal_hit": 1,
+          "gain": 47.6280834914611,
+          "default_hit": 1,
+          "default_gain": 47.6280834914611,
+          "oracle_gain": 47.6280834914611,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/01",
+          "dataset": "Borg",
+          "source": "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13",
+          "start": "borg:631",
+          "first": "borg:634",
+          "remaining": [
+            "borg:633",
+            "borg:632"
+          ],
+          "choice": "borg:633",
+          "retained": "borg:634",
+          "default_choice": "borg:633",
+          "optimal_hit": 1,
+          "gain": 18.975332068311204,
+          "default_hit": 1,
+          "default_gain": 18.975332068311204,
+          "oracle_gain": 18.975332068311204,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/13",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2019.138803",
+          "start": "zenodo:raw:333",
+          "first": "zenodo:raw:336",
+          "remaining": [
+            "zenodo:raw:335",
+            "zenodo:raw:334"
+          ],
+          "choice": "zenodo:raw:335",
+          "retained": "zenodo:raw:336",
+          "default_choice": "zenodo:raw:335",
+          "optimal_hit": 1,
+          "gain": 76.62627766871996,
+          "default_hit": 1,
+          "default_gain": 76.62627766871996,
+          "oracle_gain": 76.62627766871996,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/12",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2021.142558",
+          "start": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+          "first": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "remaining": [
+            "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-60min"
+          ],
+          "choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "retained": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "default_choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "optimal_hit": 1,
+          "gain": 37.90699248629258,
+          "default_hit": 1,
+          "default_gain": 37.90699248629258,
+          "oracle_gain": 37.90699248629258,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/11",
+          "dataset": "Zenodo",
+          "source": "archive:10.1038/s41598-020-61538-6",
+          "start": "Dasari2020-Al0.3CoFeNi/CRSA700",
+          "first": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "remaining": [
+            "Dasari2020-Al0.3CoFeNi/CR700",
+            "Dasari2020-Al0.3CoFeNi/CRSA"
+          ],
+          "choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "retained": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "default_choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "optimal_hit": 1,
+          "gain": 94.2259527516415,
+          "default_hit": 1,
+          "default_gain": 94.2259527516415,
+          "oracle_gain": 94.2259527516415,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/10",
+          "dataset": "Zenodo",
+          "source": "archive:hal:tel-04368934",
+          "start": "peyrouzet2022/hip",
+          "first": "peyrouzet2022/ht750",
+          "remaining": [
+            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht850"
+          ],
+          "choice": "peyrouzet2022/ht620",
+          "retained": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht620",
+          "optimal_hit": 1,
+          "gain": 59.56813104988832,
+          "default_hit": 1,
+          "default_gain": 59.56813104988832,
+          "oracle_gain": 59.56813104988832,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/05",
+          "dataset": "Zenodo",
+          "source": "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5",
+          "start": "POOL|676608aa|99",
+          "first": "POOL|676608aa|100",
+          "remaining": [
+            "POOL|676608aa|101"
+          ],
+          "choice": "POOL|676608aa|101",
+          "retained": "POOL|676608aa|101",
+          "default_choice": "POOL|676608aa|101",
+          "optimal_hit": 1,
+          "gain": 15.907398632640628,
+          "default_hit": 1,
+          "default_gain": 15.907398632640628,
+          "oracle_gain": 15.907398632640628,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/09",
+          "dataset": "Zenodo",
+          "source": "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef",
+          "start": "POOL|5d1ac72d|15",
+          "first": "POOL|5d1ac72d|17",
+          "remaining": [
+            "POOL|5d1ac72d|16"
+          ],
+          "choice": "POOL|5d1ac72d|16",
+          "retained": "POOL|5d1ac72d|17",
+          "default_choice": "POOL|5d1ac72d|16",
+          "optimal_hit": 1,
+          "gain": 78.90069721789753,
+          "default_hit": 1,
+          "default_gain": 78.90069721789753,
+          "oracle_gain": 78.90069721789753,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/02",
+          "dataset": "Zenodo",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "POOL|c771dd22|32",
+          "first": "POOL|c771dd22|33",
+          "remaining": [
+            "POOL|c771dd22|31"
+          ],
+          "choice": "POOL|c771dd22|31",
+          "retained": "POOL|c771dd22|31",
+          "default_choice": "POOL|c771dd22|31",
+          "optimal_hit": 1,
+          "gain": 22.852501184593493,
+          "default_hit": 1,
+          "default_gain": 22.852501184593493,
+          "oracle_gain": 22.852501184593493,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/04",
+          "dataset": "Zenodo",
+          "source": "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9",
+          "start": "POOL|c1a9370c|84",
+          "first": "POOL|c1a9370c|85",
+          "remaining": [
+            "POOL|c1a9370c|83",
+            "POOL|c1a9370c|82"
+          ],
+          "choice": "POOL|c1a9370c|83",
+          "retained": "POOL|c1a9370c|83",
+          "default_choice": "POOL|c1a9370c|83",
+          "optimal_hit": 1,
+          "gain": 29.784065524944168,
+          "default_hit": 1,
+          "default_gain": 29.784065524944168,
+          "oracle_gain": 29.784065524944168,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/01",
+          "dataset": "Zenodo",
+          "source": "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7",
+          "start": "POOL|a4333bd7|10",
+          "first": "zenodo:partial:21",
+          "remaining": [
+            "POOL|a4333bd7|11"
+          ],
+          "choice": "POOL|a4333bd7|11",
+          "retained": "zenodo:partial:21",
+          "default_choice": "POOL|a4333bd7|11",
+          "optimal_hit": 1,
+          "gain": 82.58309077370879,
+          "default_hit": 1,
+          "default_gain": 82.58309077370879,
+          "oracle_gain": 82.58309077370879,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/07",
+          "dataset": "Zenodo",
+          "source": "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43",
+          "start": "POOL|fbb154b5|119",
+          "first": "zenodo:partial:370",
+          "remaining": [
+            "POOL|fbb154b5|118",
+            "zenodo:partial:369"
+          ],
+          "choice": "POOL|fbb154b5|118",
+          "retained": "zenodo:partial:370",
+          "default_choice": "POOL|fbb154b5|118",
+          "optimal_hit": 0,
+          "gain": 7.662627766872021,
+          "default_hit": 0,
+          "default_gain": 7.662627766872021,
+          "oracle_gain": 48.2637243620118,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/08",
+          "dataset": "Zenodo",
+          "source": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+          "start": "POOL|09920283|4",
+          "first": "POOL|09920283|5",
+          "remaining": [
+            "POOL|09920283|6",
+            "POOL|09920283|7"
+          ],
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
+          "default_choice": "POOL|09920283|7",
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
+          "default_hit": 1,
+          "default_gain": 138.4959046909903,
+          "oracle_gain": 138.4959046909903,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/06",
+          "dataset": "Zenodo",
+          "source": "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9",
+          "start": "POOL|f999ea17|108",
+          "first": "POOL|f999ea17|109",
+          "remaining": [
+            "POOL|f999ea17|115",
+            "POOL|f999ea17|112",
+            "POOL|f999ea17|116",
+            "POOL|f999ea17|110",
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
+          ],
+          "choice": "POOL|f999ea17|115",
+          "retained": "POOL|f999ea17|115",
+          "default_choice": "POOL|f999ea17|115",
+          "optimal_hit": 0,
+          "gain": 62.14039125431532,
+          "default_hit": 0,
+          "default_gain": 62.14039125431532,
+          "oracle_gain": 67.14952954714683,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/03",
+          "dataset": "Zenodo",
+          "source": "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e",
+          "start": "POOL|077533fc|34",
+          "first": "POOL|077533fc|36",
+          "remaining": [
+            "POOL|077533fc|35"
+          ],
+          "choice": "POOL|077533fc|35",
+          "retained": "POOL|077533fc|36",
+          "default_choice": "POOL|077533fc|35",
+          "optimal_hit": 1,
+          "gain": 83.26000135382115,
+          "default_hit": 1,
+          "default_gain": 83.26000135382115,
+          "oracle_gain": 83.26000135382115,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "LPBF/21",
+          "dataset": "LPBF",
+          "source": "archive:10.1007/s40195-025-01887-1",
+          "start": "Feng2025-TD/DA",
+          "first": "Feng2025-TD/AB",
+          "remaining": [
+            "Feng2025-TD/SA",
+            "Feng2025-TD/HA"
+          ],
+          "choice": "Feng2025-TD/HA",
+          "retained": "Feng2025-TD/AB",
+          "default_choice": "Feng2025-TD/HA",
+          "optimal_hit": 0,
+          "gain": 46.313025245267966,
+          "default_hit": 0,
+          "default_gain": 46.313025245267966,
+          "oracle_gain": 49.65315808689303,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/14",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Y/TT2",
+          "first": "Pereira2021-SLM-IN718-Y/As-built",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Y/TT1",
+            "Pereira2021-SLM-IN718-Y/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Y/TT0",
+          "retained": "Pereira2021-SLM-IN718-Y/TT0",
+          "default_choice": "Pereira2021-SLM-IN718-Y/TT1",
+          "optimal_hit": 1,
+          "gain": 23.366192040890823,
+          "default_hit": 0,
+          "default_gain": 16.064257028112408,
+          "oracle_gain": 23.366192040890823,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/15",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Z/As-built",
+          "first": "Pereira2021-SLM-IN718-Z/TT2",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Z/TT1",
+            "Pereira2021-SLM-IN718-Z/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Z/TT0",
+          "retained": "Pereira2021-SLM-IN718-Z/TT2",
+          "default_choice": "Pereira2021-SLM-IN718-Z/TT1",
+          "optimal_hit": 1,
+          "gain": 32.89481529118977,
+          "default_hit": 1,
+          "default_gain": 32.89481529118977,
+          "oracle_gain": 32.89481529118977,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/16",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/jmmp6020030",
+          "start": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+          "first": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "remaining": [
+            "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+            "Sarafan2022-LPBF-316L-BD/As-built 240 W"
+          ],
+          "choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "retained": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "default_choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "optimal_hit": 1,
+          "gain": 10.892410341951631,
+          "default_hit": 1,
+          "default_gain": 10.892410341951631,
+          "oracle_gain": 10.892410341951631,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/22",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met10010021",
+          "start": "Zhao2020-before-erosion/A",
+          "first": "Zhao2020-before-erosion/AS",
+          "remaining": [
+            "Zhao2020-before-erosion/SA",
+            "Zhao2020-before-erosion/HSA"
+          ],
+          "choice": "Zhao2020-before-erosion/SA",
+          "retained": "Zhao2020-before-erosion/AS",
+          "default_choice": "Zhao2020-before-erosion/SA",
+          "optimal_hit": 1,
+          "gain": 64.39770759434737,
+          "default_hit": 1,
+          "default_gain": 64.39770759434737,
+          "oracle_gain": 64.39770759434737,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/18",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-horizontal/SA",
+          "first": "Heo2024-IN718-horizontal/AB",
+          "remaining": [
+            "Heo2024-IN718-horizontal/HA",
+            "Heo2024-IN718-horizontal/HSA"
+          ],
+          "choice": "Heo2024-IN718-horizontal/HA",
+          "retained": "Heo2024-IN718-horizontal/AB",
+          "default_choice": "Heo2024-IN718-horizontal/HA",
+          "optimal_hit": 1,
+          "gain": 54.79130868762792,
+          "default_hit": 1,
+          "default_gain": 54.79130868762792,
+          "oracle_gain": 54.79130868762792,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/19",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-vertical/HSA",
+          "first": "Heo2024-IN718-vertical/AB",
+          "remaining": [
+            "Heo2024-IN718-vertical/SA",
+            "Heo2024-IN718-vertical/HA"
+          ],
+          "choice": "Heo2024-IN718-vertical/HA",
+          "retained": "Heo2024-IN718-vertical/HA",
+          "default_choice": "Heo2024-IN718-vertical/HA",
+          "optimal_hit": 1,
+          "gain": 26.286966046002206,
+          "default_hit": 1,
+          "default_gain": 26.286966046002206,
+          "oracle_gain": 26.286966046002206,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/20",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15060684",
+          "start": "Efremenko2025-316L/A900",
+          "first": "Efremenko2025-316L/AsB",
+          "remaining": [
+            "Efremenko2025-316L/A1050",
+            "Efremenko2025-316L/A1200"
+          ],
+          "choice": "Efremenko2025-316L/A1050",
+          "retained": "Efremenko2025-316L/AsB",
+          "default_choice": "Efremenko2025-316L/A1050",
+          "optimal_hit": 1,
+          "gain": 28.523769808173483,
+          "default_hit": 1,
+          "default_gain": 28.523769808173483,
+          "oracle_gain": 28.523769808173483,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15070789",
+          "start": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+          "first": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "remaining": [
+            "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+            "Petrousek2025-316L-Z/HR + WQ 10%",
+            "Petrousek2025-316L-Z/HR + WQ 15%",
+            "Petrousek2025-316L-Z/HR + WQ 20%",
+            "Petrousek2025-316L-Z/IS–HT1",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+            "Petrousek2025-316L-Z/IS–HT2"
+          ],
+          "choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "retained": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "default_choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "optimal_hit": 0,
+          "gain": 67.54289886820007,
+          "default_hit": 0,
+          "default_gain": 67.54289886820007,
+          "oracle_gain": 74.04832005252034,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/07",
+          "dataset": "LPBF",
+          "source": "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a",
+          "start": "lpbf:xlsx:1034",
+          "first": "lpbf:xlsx:1038",
+          "remaining": [
+            "lpbf:xlsx:1037",
+            "lpbf:xlsx:1035",
+            "lpbf:xlsx:1039",
+            "lpbf:xlsx:1040",
+            "lpbf:xlsx:1041",
+            "lpbf:xlsx:1033"
+          ],
+          "choice": "lpbf:xlsx:1035",
+          "retained": "lpbf:xlsx:1038",
+          "default_choice": "lpbf:xlsx:1035",
+          "optimal_hit": 1,
+          "gain": 63.52683461117197,
+          "default_hit": 1,
+          "default_gain": 63.52683461117197,
+          "oracle_gain": 63.52683461117197,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/12",
+          "dataset": "LPBF",
+          "source": "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a",
+          "start": "lpbf:xlsx:1932",
+          "first": "lpbf:xlsx:1926",
+          "remaining": [
+            "lpbf:xlsx:1925",
+            "lpbf:xlsx:1927",
+            "lpbf:xlsx:1928",
+            "lpbf:xlsx:1929",
+            "lpbf:xlsx:1931"
+          ],
+          "choice": "lpbf:xlsx:1925",
+          "retained": "lpbf:xlsx:1926",
+          "default_choice": "lpbf:xlsx:1925",
+          "optimal_hit": 0,
+          "gain": 22.018348623853207,
+          "default_hit": 0,
+          "default_gain": 22.018348623853207,
+          "oracle_gain": 29.19099249374478,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/03",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:606",
+          "first": "lpbf:xlsx:601",
+          "remaining": [
+            "lpbf:xlsx:602",
+            "lpbf:xlsx:603",
+            "lpbf:xlsx:604",
+            "lpbf:xlsx:605"
+          ],
+          "choice": "lpbf:xlsx:602",
+          "retained": "lpbf:xlsx:601",
+          "default_choice": "lpbf:xlsx:602",
+          "optimal_hit": 1,
+          "gain": 40.45087572977482,
+          "default_hit": 1,
+          "default_gain": 40.45087572977482,
+          "oracle_gain": 40.45087572977482,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/04",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:607",
+          "first": "lpbf:xlsx:608",
+          "remaining": [
+            "lpbf:xlsx:609",
+            "lpbf:xlsx:610",
+            "lpbf:xlsx:611",
+            "lpbf:xlsx:612"
+          ],
+          "choice": "lpbf:xlsx:609",
+          "retained": "lpbf:xlsx:608",
+          "default_choice": "lpbf:xlsx:609",
+          "optimal_hit": 1,
+          "gain": 53.92682925195361,
+          "default_hit": 1,
+          "default_gain": 53.92682925195361,
+          "oracle_gain": 53.92682925195361,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/01",
+          "dataset": "LPBF",
+          "source": "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60",
+          "start": "lpbf:xlsx:457",
+          "first": "lpbf:xlsx:480",
+          "remaining": [
+            "lpbf:xlsx:475",
+            "lpbf:xlsx:483",
+            "lpbf:xlsx:479",
+            "lpbf:xlsx:481",
+            "lpbf:xlsx:474",
+            "lpbf:xlsx:467",
+            "lpbf:xlsx:471",
+            "lpbf:xlsx:464",
+            "lpbf:xlsx:476",
+            "lpbf:xlsx:482",
+            "lpbf:xlsx:478",
+            "lpbf:xlsx:473",
+            "lpbf:xlsx:469",
+            "lpbf:xlsx:465",
+            "lpbf:xlsx:470",
+            "lpbf:xlsx:463",
+            "lpbf:xlsx:462",
+            "lpbf:xlsx:477",
+            "lpbf:xlsx:472",
+            "lpbf:xlsx:466",
+            "lpbf:xlsx:468",
+            "lpbf:xlsx:461",
+            "lpbf:xlsx:460",
+            "lpbf:xlsx:459",
+            "lpbf:xlsx:458"
+          ],
+          "choice": "lpbf:xlsx:483",
+          "retained": "lpbf:xlsx:483",
+          "default_choice": "lpbf:xlsx:483",
+          "optimal_hit": 0,
+          "gain": 4.649541284403682,
+          "default_hit": 0,
+          "default_gain": 4.649541284403682,
+          "oracle_gain": 7.599833194328625,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/10",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1961",
+          "first": "lpbf:xlsx:1959",
+          "remaining": [
+            "lpbf:xlsx:1963"
+          ],
+          "choice": "lpbf:xlsx:1963",
+          "retained": "lpbf:xlsx:1959",
+          "default_choice": "lpbf:xlsx:1963",
+          "optimal_hit": 1,
+          "gain": 29.11009174311927,
+          "default_hit": 1,
+          "default_gain": 29.11009174311927,
+          "oracle_gain": 29.11009174311927,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/11",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1962",
+          "first": "lpbf:xlsx:1960",
+          "remaining": [
+            "lpbf:xlsx:1964"
+          ],
+          "choice": "lpbf:xlsx:1964",
+          "retained": "lpbf:xlsx:1960",
+          "default_choice": "lpbf:xlsx:1964",
+          "optimal_hit": 1,
+          "gain": 37.70458715596328,
+          "default_hit": 1,
+          "default_gain": 37.70458715596328,
+          "oracle_gain": 37.70458715596328,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/05",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:817",
+          "first": "lpbf:xlsx:816",
+          "remaining": [
+            "lpbf:xlsx:802",
+            "lpbf:xlsx:809",
+            "lpbf:xlsx:821",
+            "lpbf:xlsx:814",
+            "lpbf:xlsx:807",
+            "lpbf:xlsx:819",
+            "lpbf:xlsx:812",
+            "lpbf:xlsx:804",
+            "lpbf:xlsx:811",
+            "lpbf:xlsx:801",
+            "lpbf:xlsx:796",
+            "lpbf:xlsx:792",
+            "lpbf:xlsx:794",
+            "lpbf:xlsx:806",
+            "lpbf:xlsx:797",
+            "lpbf:xlsx:799"
+          ],
+          "choice": "lpbf:xlsx:796",
+          "retained": "lpbf:xlsx:796",
+          "default_choice": "lpbf:xlsx:806",
+          "optimal_hit": 1,
+          "gain": 18.25483753194596,
+          "default_hit": 0,
+          "default_gain": 16.79445052939029,
+          "oracle_gain": 18.25483753194596,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/06",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:847",
+          "first": "lpbf:xlsx:846",
+          "remaining": [
+            "lpbf:xlsx:832",
+            "lpbf:xlsx:839",
+            "lpbf:xlsx:851",
+            "lpbf:xlsx:844",
+            "lpbf:xlsx:837",
+            "lpbf:xlsx:849",
+            "lpbf:xlsx:842",
+            "lpbf:xlsx:841",
+            "lpbf:xlsx:834",
+            "lpbf:xlsx:831",
+            "lpbf:xlsx:826",
+            "lpbf:xlsx:822",
+            "lpbf:xlsx:824",
+            "lpbf:xlsx:836",
+            "lpbf:xlsx:827",
+            "lpbf:xlsx:829"
+          ],
+          "choice": "lpbf:xlsx:836",
+          "retained": "lpbf:xlsx:836",
+          "default_choice": "lpbf:xlsx:836",
+          "optimal_hit": 0,
+          "gain": 32.1285140562249,
+          "default_hit": 0,
+          "default_gain": 32.1285140562249,
+          "oracle_gain": 32.85870755750274,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/08",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1300",
+          "first": "lpbf:xlsx:1302",
+          "remaining": [
+            "lpbf:xlsx:1301",
+            "lpbf:xlsx:1303",
+            "lpbf:xlsx:1304",
+            "lpbf:xlsx:1299"
+          ],
+          "choice": "lpbf:xlsx:1304",
+          "retained": "lpbf:xlsx:1302",
+          "default_choice": "lpbf:xlsx:1301",
+          "optimal_hit": 1,
+          "gain": 49.653158086893036,
+          "default_hit": 1,
+          "default_gain": 49.653158086893036,
+          "oracle_gain": 49.653158086893036,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/09",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1305",
+          "first": "lpbf:xlsx:1308",
+          "remaining": [
+            "lpbf:xlsx:1306",
+            "lpbf:xlsx:1307",
+            "lpbf:xlsx:1309",
+            "lpbf:xlsx:1310"
+          ],
+          "choice": "lpbf:xlsx:1310",
+          "retained": "lpbf:xlsx:1310",
+          "default_choice": "lpbf:xlsx:1307",
+          "optimal_hit": 1,
+          "gain": 45.271997079226004,
+          "default_hit": 0,
+          "default_gain": 40.160642570281134,
+          "oracle_gain": 45.271997079226004,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/13",
+          "dataset": "LPBF",
+          "source": "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f",
+          "start": "rottler_ti64/475c",
+          "first": "rottler_ti64/850c",
+          "remaining": [
+            "rottler_ti64/as-built"
+          ],
+          "choice": "rottler_ti64/as-built",
+          "retained": "rottler_ti64/850c",
+          "default_choice": "rottler_ti64/as-built",
+          "optimal_hit": 1,
+          "gain": 61.33625410733845,
+          "default_hit": 1,
+          "default_gain": 61.33625410733845,
+          "oracle_gain": 61.33625410733845,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/02",
+          "dataset": "LPBF",
+          "source": "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2",
+          "start": "lpbf:xlsx:520",
+          "first": "lpbf:xlsx:530",
+          "remaining": [
+            "lpbf:xlsx:542",
+            "lpbf:xlsx:552",
+            "lpbf:xlsx:565",
+            "lpbf:xlsx:577"
+          ],
+          "choice": "lpbf:xlsx:565",
+          "retained": "lpbf:xlsx:565",
+          "default_choice": "lpbf:xlsx:565",
+          "optimal_hit": 1,
+          "gain": 16.180150125104248,
+          "default_hit": 1,
+          "default_gain": 16.180150125104248,
+          "oracle_gain": 16.180150125104248,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        }
+      ],
+      "R11": [
+        {
+          "group": "Borg/06",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.jmrt.2023.02.066",
+          "start": "Gu2023-Ni2CoFe-CR90/A500",
+          "first": "Gu2023-Ni2CoFe-CR90/A530",
+          "remaining": [
+            "Gu2023-Ni2CoFe-CR90/A550",
+            "Gu2023-Ni2CoFe-CR90/A600",
+            "Gu2023-Ni2CoFe-CR90/A700",
+            "Gu2023-Ni2CoFe-CR90/A900",
+            "Gu2023-Ni2CoFe-CR90/CR90"
+          ],
+          "choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "retained": "Gu2023-Ni2CoFe-CR90/A600",
+          "default_choice": "Gu2023-Ni2CoFe-CR90/A600",
+          "optimal_hit": 1,
+          "gain": 49.92050874403816,
+          "default_hit": 1,
+          "default_gain": 49.92050874403816,
+          "oracle_gain": 49.92050874403816,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/07",
+          "dataset": "Borg",
+          "source": "archive:10.1016/j.matchar.2024.114475",
+          "start": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+          "first": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+          "remaining": [
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+            "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min"
+          ],
+          "choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "retained": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "default_choice": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "optimal_hit": 1,
+          "gain": 82.67090620031797,
+          "default_hit": 1,
+          "default_gain": 82.67090620031797,
+          "oracle_gain": 82.67090620031797,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/08",
+          "dataset": "Borg",
+          "source": "archive:10.1038/s41598-020-63038-z",
+          "start": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+          "first": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+          "remaining": [
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+            "Sunkari2020-CoCrFeNi2.1Nb0.2/CR"
+          ],
+          "choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "retained": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "default_choice": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "optimal_hit": 1,
+          "gain": 48.012718600953896,
+          "default_hit": 1,
+          "default_gain": 48.012718600953896,
+          "oracle_gain": 48.012718600953896,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/05",
+          "dataset": "Borg",
+          "source": "archive:10.3390/e21090833",
+          "start": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+          "first": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+          "remaining": [
+            "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+            "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled"
+          ],
+          "choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "retained": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "default_choice": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "optimal_hit": 1,
+          "gain": 92.58936355710549,
+          "default_hit": 1,
+          "default_gain": 92.58936355710549,
+          "oracle_gain": 92.58936355710549,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/02",
+          "dataset": "Borg",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "borg:689",
+          "first": "borg:691",
+          "remaining": [
+            "borg:690"
+          ],
+          "choice": "borg:690",
+          "retained": "borg:690",
+          "default_choice": "borg:690",
+          "optimal_hit": 1,
+          "gain": 43.24324324324324,
+          "default_hit": 1,
+          "default_gain": 43.24324324324324,
+          "oracle_gain": 43.24324324324324,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/04",
+          "dataset": "Borg",
+          "source": "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa",
+          "start": "borg:768",
+          "first": "borg:766",
+          "remaining": [
+            "borg:767"
+          ],
+          "choice": "borg:767",
+          "retained": "borg:767",
+          "default_choice": "borg:767",
+          "optimal_hit": 1,
+          "gain": 28.616852146263923,
+          "default_hit": 1,
+          "default_gain": 28.616852146263923,
+          "oracle_gain": 28.616852146263923,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/03",
+          "dataset": "Borg",
+          "source": "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b",
+          "start": "borg:765",
+          "first": "borg:763",
+          "remaining": [
+            "borg:764"
+          ],
+          "choice": "borg:764",
+          "retained": "borg:764",
+          "default_choice": "borg:764",
+          "optimal_hit": 1,
+          "gain": 47.6280834914611,
+          "default_hit": 1,
+          "default_gain": 47.6280834914611,
+          "oracle_gain": 47.6280834914611,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Borg/01",
+          "dataset": "Borg",
+          "source": "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13",
+          "start": "borg:631",
+          "first": "borg:634",
+          "remaining": [
+            "borg:633",
+            "borg:632"
+          ],
+          "choice": "borg:633",
+          "retained": "borg:634",
+          "default_choice": "borg:633",
+          "optimal_hit": 1,
+          "gain": 18.975332068311204,
+          "default_hit": 1,
+          "default_gain": 18.975332068311204,
+          "oracle_gain": 18.975332068311204,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/13",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2019.138803",
+          "start": "zenodo:raw:333",
+          "first": "zenodo:raw:336",
+          "remaining": [
+            "zenodo:raw:335",
+            "zenodo:raw:334"
+          ],
+          "choice": "zenodo:raw:335",
+          "retained": "zenodo:raw:336",
+          "default_choice": "zenodo:raw:335",
+          "optimal_hit": 1,
+          "gain": 76.62627766871996,
+          "default_hit": 1,
+          "default_gain": 76.62627766871996,
+          "oracle_gain": 76.62627766871996,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/12",
+          "dataset": "Zenodo",
+          "source": "archive:10.1016/j.msea.2021.142558",
+          "start": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+          "first": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "remaining": [
+            "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+            "Lozinko2022-AlCoCrFeNi2.1/A800-60min"
+          ],
+          "choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "retained": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "default_choice": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "optimal_hit": 1,
+          "gain": 37.90699248629258,
+          "default_hit": 1,
+          "default_gain": 37.90699248629258,
+          "oracle_gain": 37.90699248629258,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/11",
+          "dataset": "Zenodo",
+          "source": "archive:10.1038/s41598-020-61538-6",
+          "start": "Dasari2020-Al0.3CoFeNi/CRSA700",
+          "first": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "remaining": [
+            "Dasari2020-Al0.3CoFeNi/CR700",
+            "Dasari2020-Al0.3CoFeNi/CRSA"
+          ],
+          "choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "retained": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "default_choice": "Dasari2020-Al0.3CoFeNi/CR700",
+          "optimal_hit": 1,
+          "gain": 94.2259527516415,
+          "default_hit": 1,
+          "default_gain": 94.2259527516415,
+          "oracle_gain": 94.2259527516415,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/10",
+          "dataset": "Zenodo",
+          "source": "archive:hal:tel-04368934",
+          "start": "peyrouzet2022/hip",
+          "first": "peyrouzet2022/ht750",
+          "remaining": [
+            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht850"
+          ],
+          "choice": "peyrouzet2022/ht620",
+          "retained": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht620",
+          "optimal_hit": 1,
+          "gain": 59.56813104988832,
+          "default_hit": 1,
+          "default_gain": 59.56813104988832,
+          "oracle_gain": 59.56813104988832,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/05",
+          "dataset": "Zenodo",
+          "source": "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5",
+          "start": "POOL|676608aa|99",
+          "first": "POOL|676608aa|100",
+          "remaining": [
+            "POOL|676608aa|101"
+          ],
+          "choice": "POOL|676608aa|101",
+          "retained": "POOL|676608aa|101",
+          "default_choice": "POOL|676608aa|101",
+          "optimal_hit": 1,
+          "gain": 15.907398632640628,
+          "default_hit": 1,
+          "default_gain": 15.907398632640628,
+          "oracle_gain": 15.907398632640628,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/09",
+          "dataset": "Zenodo",
+          "source": "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef",
+          "start": "POOL|5d1ac72d|15",
+          "first": "POOL|5d1ac72d|17",
+          "remaining": [
+            "POOL|5d1ac72d|16"
+          ],
+          "choice": "POOL|5d1ac72d|16",
+          "retained": "POOL|5d1ac72d|17",
+          "default_choice": "POOL|5d1ac72d|16",
+          "optimal_hit": 1,
+          "gain": 78.90069721789753,
+          "default_hit": 1,
+          "default_gain": 78.90069721789753,
+          "oracle_gain": 78.90069721789753,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/02",
+          "dataset": "Zenodo",
+          "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+          "start": "POOL|c771dd22|32",
+          "first": "POOL|c771dd22|33",
+          "remaining": [
+            "POOL|c771dd22|31"
+          ],
+          "choice": "POOL|c771dd22|31",
+          "retained": "POOL|c771dd22|31",
+          "default_choice": "POOL|c771dd22|31",
+          "optimal_hit": 1,
+          "gain": 22.852501184593493,
+          "default_hit": 1,
+          "default_gain": 22.852501184593493,
+          "oracle_gain": 22.852501184593493,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/04",
+          "dataset": "Zenodo",
+          "source": "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9",
+          "start": "POOL|c1a9370c|84",
+          "first": "POOL|c1a9370c|85",
+          "remaining": [
+            "POOL|c1a9370c|83",
+            "POOL|c1a9370c|82"
+          ],
+          "choice": "POOL|c1a9370c|83",
+          "retained": "POOL|c1a9370c|83",
+          "default_choice": "POOL|c1a9370c|83",
+          "optimal_hit": 1,
+          "gain": 29.784065524944168,
+          "default_hit": 1,
+          "default_gain": 29.784065524944168,
+          "oracle_gain": 29.784065524944168,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/01",
+          "dataset": "Zenodo",
+          "source": "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7",
+          "start": "POOL|a4333bd7|10",
+          "first": "zenodo:partial:21",
+          "remaining": [
+            "POOL|a4333bd7|11"
+          ],
+          "choice": "POOL|a4333bd7|11",
+          "retained": "zenodo:partial:21",
+          "default_choice": "POOL|a4333bd7|11",
+          "optimal_hit": 1,
+          "gain": 82.58309077370879,
+          "default_hit": 1,
+          "default_gain": 82.58309077370879,
+          "oracle_gain": 82.58309077370879,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/07",
+          "dataset": "Zenodo",
+          "source": "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43",
+          "start": "POOL|fbb154b5|119",
+          "first": "zenodo:partial:370",
+          "remaining": [
+            "POOL|fbb154b5|118",
+            "zenodo:partial:369"
+          ],
+          "choice": "zenodo:partial:369",
+          "retained": "zenodo:partial:369",
+          "default_choice": "POOL|fbb154b5|118",
+          "optimal_hit": 1,
+          "gain": 48.2637243620118,
+          "default_hit": 0,
+          "default_gain": 7.662627766872021,
+          "oracle_gain": 48.2637243620118,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/08",
+          "dataset": "Zenodo",
+          "source": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+          "start": "POOL|09920283|4",
+          "first": "POOL|09920283|5",
+          "remaining": [
+            "POOL|09920283|6",
+            "POOL|09920283|7"
+          ],
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
+          "default_choice": "POOL|09920283|7",
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
+          "default_hit": 1,
+          "default_gain": 138.4959046909903,
+          "oracle_gain": 138.4959046909903,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/06",
+          "dataset": "Zenodo",
+          "source": "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9",
+          "start": "POOL|f999ea17|108",
+          "first": "POOL|f999ea17|109",
+          "remaining": [
+            "POOL|f999ea17|115",
+            "POOL|f999ea17|112",
+            "POOL|f999ea17|116",
+            "POOL|f999ea17|110",
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
+          ],
+          "choice": "POOL|f999ea17|113",
+          "retained": "POOL|f999ea17|113",
+          "default_choice": "POOL|f999ea17|113",
+          "optimal_hit": 1,
+          "gain": 67.14952954714683,
+          "default_hit": 1,
+          "default_gain": 67.14952954714683,
+          "oracle_gain": 67.14952954714683,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "Zenodo/03",
+          "dataset": "Zenodo",
+          "source": "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e",
+          "start": "POOL|077533fc|34",
+          "first": "POOL|077533fc|36",
+          "remaining": [
+            "POOL|077533fc|35"
+          ],
+          "choice": "POOL|077533fc|35",
+          "retained": "POOL|077533fc|36",
+          "default_choice": "POOL|077533fc|35",
+          "optimal_hit": 1,
+          "gain": 83.26000135382115,
+          "default_hit": 1,
+          "default_gain": 83.26000135382115,
+          "oracle_gain": 83.26000135382115,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 1.0,
+            "strength_sd": 1.0,
+            "elongation_sd": null,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        },
+        {
+          "group": "LPBF/21",
+          "dataset": "LPBF",
+          "source": "archive:10.1007/s40195-025-01887-1",
+          "start": "Feng2025-TD/DA",
+          "first": "Feng2025-TD/AB",
+          "remaining": [
+            "Feng2025-TD/SA",
+            "Feng2025-TD/HA"
+          ],
+          "choice": "Feng2025-TD/HA",
+          "retained": "Feng2025-TD/AB",
+          "default_choice": "Feng2025-TD/HA",
+          "optimal_hit": 0,
+          "gain": 46.313025245267966,
+          "default_hit": 0,
+          "default_gain": 46.313025245267966,
+          "oracle_gain": 49.65315808689303,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/14",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Y/TT2",
+          "first": "Pereira2021-SLM-IN718-Y/As-built",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Y/TT1",
+            "Pereira2021-SLM-IN718-Y/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Y/TT0",
+          "retained": "Pereira2021-SLM-IN718-Y/TT0",
+          "default_choice": "Pereira2021-SLM-IN718-Y/TT1",
+          "optimal_hit": 1,
+          "gain": 23.366192040890823,
+          "default_hit": 0,
+          "default_gain": 16.064257028112408,
+          "oracle_gain": 23.366192040890823,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/15",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/cryst11101196",
+          "start": "Pereira2021-SLM-IN718-Z/As-built",
+          "first": "Pereira2021-SLM-IN718-Z/TT2",
+          "remaining": [
+            "Pereira2021-SLM-IN718-Z/TT1",
+            "Pereira2021-SLM-IN718-Z/TT0"
+          ],
+          "choice": "Pereira2021-SLM-IN718-Z/TT0",
+          "retained": "Pereira2021-SLM-IN718-Z/TT2",
+          "default_choice": "Pereira2021-SLM-IN718-Z/TT1",
+          "optimal_hit": 1,
+          "gain": 32.89481529118977,
+          "default_hit": 1,
+          "default_gain": 32.89481529118977,
+          "oracle_gain": 32.89481529118977,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/16",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/jmmp6020030",
+          "start": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+          "first": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "remaining": [
+            "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+            "Sarafan2022-LPBF-316L-BD/As-built 240 W"
+          ],
+          "choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "retained": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "default_choice": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "optimal_hit": 1,
+          "gain": 10.892410341951631,
+          "default_hit": 1,
+          "default_gain": 10.892410341951631,
+          "oracle_gain": 10.892410341951631,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/22",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met10010021",
+          "start": "Zhao2020-before-erosion/A",
+          "first": "Zhao2020-before-erosion/AS",
+          "remaining": [
+            "Zhao2020-before-erosion/SA",
+            "Zhao2020-before-erosion/HSA"
+          ],
+          "choice": "Zhao2020-before-erosion/SA",
+          "retained": "Zhao2020-before-erosion/AS",
+          "default_choice": "Zhao2020-before-erosion/SA",
+          "optimal_hit": 1,
+          "gain": 64.39770759434737,
+          "default_hit": 1,
+          "default_gain": 64.39770759434737,
+          "oracle_gain": 64.39770759434737,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/18",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-horizontal/SA",
+          "first": "Heo2024-IN718-horizontal/AB",
+          "remaining": [
+            "Heo2024-IN718-horizontal/HA",
+            "Heo2024-IN718-horizontal/HSA"
+          ],
+          "choice": "Heo2024-IN718-horizontal/HA",
+          "retained": "Heo2024-IN718-horizontal/AB",
+          "default_choice": "Heo2024-IN718-horizontal/HA",
+          "optimal_hit": 1,
+          "gain": 54.79130868762792,
+          "default_hit": 1,
+          "default_gain": 54.79130868762792,
+          "oracle_gain": 54.79130868762792,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/19",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met14040440",
+          "start": "Heo2024-IN718-vertical/HSA",
+          "first": "Heo2024-IN718-vertical/AB",
+          "remaining": [
+            "Heo2024-IN718-vertical/SA",
+            "Heo2024-IN718-vertical/HA"
+          ],
+          "choice": "Heo2024-IN718-vertical/HA",
+          "retained": "Heo2024-IN718-vertical/HA",
+          "default_choice": "Heo2024-IN718-vertical/HA",
+          "optimal_hit": 1,
+          "gain": 26.286966046002206,
+          "default_hit": 1,
+          "default_gain": 26.286966046002206,
+          "oracle_gain": 26.286966046002206,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/20",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15060684",
+          "start": "Efremenko2025-316L/A900",
+          "first": "Efremenko2025-316L/AsB",
+          "remaining": [
+            "Efremenko2025-316L/A1050",
+            "Efremenko2025-316L/A1200"
+          ],
+          "choice": "Efremenko2025-316L/A1050",
+          "retained": "Efremenko2025-316L/AsB",
+          "default_choice": "Efremenko2025-316L/A1050",
+          "optimal_hit": 1,
+          "gain": 28.523769808173483,
+          "default_hit": 1,
+          "default_gain": 28.523769808173483,
+          "oracle_gain": 28.523769808173483,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17",
+          "dataset": "LPBF",
+          "source": "archive:10.3390/met15070789",
+          "start": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+          "first": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "remaining": [
+            "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+            "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+            "Petrousek2025-316L-Z/HR + WQ 10%",
+            "Petrousek2025-316L-Z/HR + WQ 15%",
+            "Petrousek2025-316L-Z/HR + WQ 20%",
+            "Petrousek2025-316L-Z/IS–HT1",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+            "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+            "Petrousek2025-316L-Z/IS–HT2"
+          ],
+          "choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "retained": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "default_choice": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "optimal_hit": 0,
+          "gain": 67.54289886820007,
+          "default_hit": 0,
+          "default_gain": 67.54289886820007,
+          "oracle_gain": 74.04832005252034,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/07",
+          "dataset": "LPBF",
+          "source": "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a",
+          "start": "lpbf:xlsx:1034",
+          "first": "lpbf:xlsx:1038",
+          "remaining": [
+            "lpbf:xlsx:1037",
+            "lpbf:xlsx:1035",
+            "lpbf:xlsx:1039",
+            "lpbf:xlsx:1040",
+            "lpbf:xlsx:1041",
+            "lpbf:xlsx:1033"
+          ],
+          "choice": "lpbf:xlsx:1035",
+          "retained": "lpbf:xlsx:1038",
+          "default_choice": "lpbf:xlsx:1035",
+          "optimal_hit": 1,
+          "gain": 63.52683461117197,
+          "default_hit": 1,
+          "default_gain": 63.52683461117197,
+          "oracle_gain": 63.52683461117197,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/12",
+          "dataset": "LPBF",
+          "source": "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a",
+          "start": "lpbf:xlsx:1932",
+          "first": "lpbf:xlsx:1926",
+          "remaining": [
+            "lpbf:xlsx:1925",
+            "lpbf:xlsx:1927",
+            "lpbf:xlsx:1928",
+            "lpbf:xlsx:1929",
+            "lpbf:xlsx:1931"
+          ],
+          "choice": "lpbf:xlsx:1925",
+          "retained": "lpbf:xlsx:1926",
+          "default_choice": "lpbf:xlsx:1925",
+          "optimal_hit": 0,
+          "gain": 22.018348623853207,
+          "default_hit": 0,
+          "default_gain": 22.018348623853207,
+          "oracle_gain": 29.19099249374478,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/03",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:606",
+          "first": "lpbf:xlsx:601",
+          "remaining": [
+            "lpbf:xlsx:602",
+            "lpbf:xlsx:603",
+            "lpbf:xlsx:604",
+            "lpbf:xlsx:605"
+          ],
+          "choice": "lpbf:xlsx:602",
+          "retained": "lpbf:xlsx:601",
+          "default_choice": "lpbf:xlsx:602",
+          "optimal_hit": 1,
+          "gain": 40.45087572977482,
+          "default_hit": 1,
+          "default_gain": 40.45087572977482,
+          "oracle_gain": 40.45087572977482,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/04",
+          "dataset": "LPBF",
+          "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+          "start": "lpbf:xlsx:607",
+          "first": "lpbf:xlsx:608",
+          "remaining": [
+            "lpbf:xlsx:609",
+            "lpbf:xlsx:610",
+            "lpbf:xlsx:611",
+            "lpbf:xlsx:612"
+          ],
+          "choice": "lpbf:xlsx:609",
+          "retained": "lpbf:xlsx:608",
+          "default_choice": "lpbf:xlsx:609",
+          "optimal_hit": 1,
+          "gain": 53.92682925195361,
+          "default_hit": 1,
+          "default_gain": 53.92682925195361,
+          "oracle_gain": 53.92682925195361,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/01",
+          "dataset": "LPBF",
+          "source": "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60",
+          "start": "lpbf:xlsx:457",
+          "first": "lpbf:xlsx:480",
+          "remaining": [
+            "lpbf:xlsx:475",
+            "lpbf:xlsx:483",
+            "lpbf:xlsx:479",
+            "lpbf:xlsx:481",
+            "lpbf:xlsx:474",
+            "lpbf:xlsx:467",
+            "lpbf:xlsx:471",
+            "lpbf:xlsx:464",
+            "lpbf:xlsx:476",
+            "lpbf:xlsx:482",
+            "lpbf:xlsx:478",
+            "lpbf:xlsx:473",
+            "lpbf:xlsx:469",
+            "lpbf:xlsx:465",
+            "lpbf:xlsx:470",
+            "lpbf:xlsx:463",
+            "lpbf:xlsx:462",
+            "lpbf:xlsx:477",
+            "lpbf:xlsx:472",
+            "lpbf:xlsx:466",
+            "lpbf:xlsx:468",
+            "lpbf:xlsx:461",
+            "lpbf:xlsx:460",
+            "lpbf:xlsx:459",
+            "lpbf:xlsx:458"
+          ],
+          "choice": "lpbf:xlsx:483",
+          "retained": "lpbf:xlsx:483",
+          "default_choice": "lpbf:xlsx:483",
+          "optimal_hit": 0,
+          "gain": 4.649541284403682,
+          "default_hit": 0,
+          "default_gain": 4.649541284403682,
+          "oracle_gain": 7.599833194328625,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/10",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1961",
+          "first": "lpbf:xlsx:1959",
+          "remaining": [
+            "lpbf:xlsx:1963"
+          ],
+          "choice": "lpbf:xlsx:1963",
+          "retained": "lpbf:xlsx:1959",
+          "default_choice": "lpbf:xlsx:1963",
+          "optimal_hit": 1,
+          "gain": 29.11009174311927,
+          "default_hit": 1,
+          "default_gain": 29.11009174311927,
+          "oracle_gain": 29.11009174311927,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/11",
+          "dataset": "LPBF",
+          "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+          "start": "lpbf:xlsx:1962",
+          "first": "lpbf:xlsx:1960",
+          "remaining": [
+            "lpbf:xlsx:1964"
+          ],
+          "choice": "lpbf:xlsx:1964",
+          "retained": "lpbf:xlsx:1960",
+          "default_choice": "lpbf:xlsx:1964",
+          "optimal_hit": 1,
+          "gain": 37.70458715596328,
+          "default_hit": 1,
+          "default_gain": 37.70458715596328,
+          "oracle_gain": 37.70458715596328,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/05",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:817",
+          "first": "lpbf:xlsx:816",
+          "remaining": [
+            "lpbf:xlsx:802",
+            "lpbf:xlsx:809",
+            "lpbf:xlsx:821",
+            "lpbf:xlsx:814",
+            "lpbf:xlsx:807",
+            "lpbf:xlsx:819",
+            "lpbf:xlsx:812",
+            "lpbf:xlsx:804",
+            "lpbf:xlsx:811",
+            "lpbf:xlsx:801",
+            "lpbf:xlsx:796",
+            "lpbf:xlsx:792",
+            "lpbf:xlsx:794",
+            "lpbf:xlsx:806",
+            "lpbf:xlsx:797",
+            "lpbf:xlsx:799"
+          ],
+          "choice": "lpbf:xlsx:796",
+          "retained": "lpbf:xlsx:796",
+          "default_choice": "lpbf:xlsx:806",
+          "optimal_hit": 1,
+          "gain": 18.25483753194596,
+          "default_hit": 0,
+          "default_gain": 16.79445052939029,
+          "oracle_gain": 18.25483753194596,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/06",
+          "dataset": "LPBF",
+          "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+          "start": "lpbf:xlsx:847",
+          "first": "lpbf:xlsx:846",
+          "remaining": [
+            "lpbf:xlsx:832",
+            "lpbf:xlsx:839",
+            "lpbf:xlsx:851",
+            "lpbf:xlsx:844",
+            "lpbf:xlsx:837",
+            "lpbf:xlsx:849",
+            "lpbf:xlsx:842",
+            "lpbf:xlsx:841",
+            "lpbf:xlsx:834",
+            "lpbf:xlsx:831",
+            "lpbf:xlsx:826",
+            "lpbf:xlsx:822",
+            "lpbf:xlsx:824",
+            "lpbf:xlsx:836",
+            "lpbf:xlsx:827",
+            "lpbf:xlsx:829"
+          ],
+          "choice": "lpbf:xlsx:836",
+          "retained": "lpbf:xlsx:836",
+          "default_choice": "lpbf:xlsx:836",
+          "optimal_hit": 0,
+          "gain": 32.1285140562249,
+          "default_hit": 0,
+          "default_gain": 32.1285140562249,
+          "oracle_gain": 32.85870755750274,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/08",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1300",
+          "first": "lpbf:xlsx:1302",
+          "remaining": [
+            "lpbf:xlsx:1301",
+            "lpbf:xlsx:1303",
+            "lpbf:xlsx:1304",
+            "lpbf:xlsx:1299"
+          ],
+          "choice": "lpbf:xlsx:1304",
+          "retained": "lpbf:xlsx:1302",
+          "default_choice": "lpbf:xlsx:1304",
+          "optimal_hit": 1,
+          "gain": 49.653158086893036,
+          "default_hit": 1,
+          "default_gain": 49.653158086893036,
+          "oracle_gain": 49.653158086893036,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/09",
+          "dataset": "LPBF",
+          "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+          "start": "lpbf:xlsx:1305",
+          "first": "lpbf:xlsx:1308",
+          "remaining": [
+            "lpbf:xlsx:1306",
+            "lpbf:xlsx:1307",
+            "lpbf:xlsx:1309",
+            "lpbf:xlsx:1310"
+          ],
+          "choice": "lpbf:xlsx:1310",
+          "retained": "lpbf:xlsx:1310",
+          "default_choice": "lpbf:xlsx:1310",
+          "optimal_hit": 1,
+          "gain": 45.271997079226004,
+          "default_hit": 1,
+          "default_gain": 45.271997079226004,
+          "oracle_gain": 45.271997079226004,
+          "matched_edges": 2,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/13",
+          "dataset": "LPBF",
+          "source": "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f",
+          "start": "rottler_ti64/475c",
+          "first": "rottler_ti64/850c",
+          "remaining": [
+            "rottler_ti64/as-built"
+          ],
+          "choice": "rottler_ti64/as-built",
+          "retained": "rottler_ti64/850c",
+          "default_choice": "rottler_ti64/as-built",
+          "optimal_hit": 1,
+          "gain": 61.33625410733845,
+          "default_hit": 1,
+          "default_gain": 61.33625410733845,
+          "oracle_gain": 61.33625410733845,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/02",
+          "dataset": "LPBF",
+          "source": "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2",
+          "start": "lpbf:xlsx:520",
+          "first": "lpbf:xlsx:530",
+          "remaining": [
+            "lpbf:xlsx:542",
+            "lpbf:xlsx:552",
+            "lpbf:xlsx:565",
+            "lpbf:xlsx:577"
+          ],
+          "choice": "lpbf:xlsx:565",
+          "retained": "lpbf:xlsx:565",
+          "default_choice": "lpbf:xlsx:565",
+          "optimal_hit": 1,
+          "gain": 16.180150125104248,
+          "default_hit": 1,
+          "default_gain": 16.180150125104248,
+          "oracle_gain": 16.180150125104248,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        }
+      ]
+    },
+    "independent": {
+      "R5": [
+        {
+          "group": "LPBF/17-4PH-AM250",
+          "dataset": "LPBF",
+          "source": "10.3390/met15101141",
+          "start": "1040-NA",
+          "first": "930-H900",
+          "remaining": [
+            "930-H1025",
+            "930-H1150",
+            "1040-H1025",
+            "1040-H1150",
+            "1040-H900",
+            "1150-H1025",
+            "1150-H1150",
+            "1150-H900",
+            "930-NA",
+            "1150-NA"
+          ],
+          "choice": "1150-NA",
+          "retained": "930-H900",
+          "default_choice": "1040-H900",
+          "optimal_hit": 0,
+          "gain": 12.413289521723257,
+          "default_hit": 0,
+          "default_gain": 12.413289521723257,
+          "oracle_gain": 48.18875167056885,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-SLM500",
+          "dataset": "LPBF",
+          "source": "10.1007/s11663-021-02365-6",
+          "start": "AB",
+          "first": "T5",
+          "remaining": [
+            "T6R",
+            "T6B"
+          ],
+          "choice": "T6R",
+          "retained": "T6R",
+          "default_choice": "T6R",
+          "optimal_hit": 1,
+          "gain": 11.930289967208285,
+          "default_hit": 1,
+          "default_gain": 11.930289967208285,
+          "oracle_gain": 11.930289967208285,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-RenAM500S",
+          "dataset": "LPBF",
+          "source": "10.1016/j.jmrt.2026.03.256",
+          "start": "AB",
+          "first": "DA",
+          "remaining": [
+            "T6-ISQ",
+            "T6-ASTM"
+          ],
+          "choice": "T6-ISQ",
+          "retained": "DA",
+          "default_choice": "T6-ISQ",
+          "optimal_hit": 1,
+          "gain": 10.222709017889741,
+          "default_hit": 1,
+          "default_gain": 10.222709017889741,
+          "oracle_gain": 10.222709017889741,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17-4PH-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.1016/j.matdes.2015.05.026",
+          "start": "AB",
+          "first": "H900",
+          "remaining": [
+            "H1025",
+            "H1150",
+            "CA-H900",
+            "CA-H1025",
+            "CA-H1150",
+            "CA"
+          ],
+          "choice": "CA-H900",
+          "retained": "H900",
+          "default_choice": "H1025",
+          "optimal_hit": 0,
+          "gain": 2.9214439074061005,
+          "default_hit": 0,
+          "default_gain": 2.9214439074061005,
+          "oracle_gain": 10.95357242146234,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/TA15-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.3390/ma16010160",
+          "start": "AB",
+          "first": "HT1",
+          "remaining": [
+            "HT3",
+            "HT4",
+            "HT5",
+            "HT6"
+          ],
+          "choice": "HT5",
+          "retained": "HT5",
+          "default_choice": "HT3",
+          "optimal_hit": 0,
+          "gain": 41.18291347207008,
+          "default_hit": 1,
+          "default_gain": 41.47499087258122,
+          "oracle_gain": 41.47499087258122,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "Borg/CrCoNi-AlTi-anneal",
+          "dataset": "Borg",
+          "source": "10.1016/j.jmst.2023.06.016",
+          "start": "CR",
+          "first": "A400",
+          "remaining": [
+            "A500",
+            "A600",
+            "A700",
+            "A800",
+            "A900"
+          ],
+          "choice": "A900",
+          "retained": "A900",
+          "default_choice": "A900",
+          "optimal_hit": 1,
+          "gain": 63.27503974562798,
+          "default_hit": 1,
+          "default_gain": 63.27503974562798,
+          "oracle_gain": 63.27503974562798,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 4.0,
+            "strength_sd": 0.75,
+            "elongation_sd": 1.0,
+            "literature_weight": 0.0,
+            "shortlist_band": null
+          }
+        }
+      ],
+      "R11": [
+        {
+          "group": "LPBF/17-4PH-AM250",
+          "dataset": "LPBF",
+          "source": "10.3390/met15101141",
+          "start": "1040-NA",
+          "first": "930-H900",
+          "remaining": [
+            "930-H1025",
+            "930-H1150",
+            "1040-H1025",
+            "1040-H1150",
+            "1040-H900",
+            "1150-H1025",
+            "1150-H1150",
+            "1150-H900",
+            "930-NA",
+            "1150-NA"
+          ],
+          "choice": "1150-NA",
+          "retained": "930-H900",
+          "default_choice": "1040-H900",
+          "optimal_hit": 0,
+          "gain": 12.413289521723257,
+          "default_hit": 0,
+          "default_gain": 12.413289521723257,
+          "oracle_gain": 48.18875167056885,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-SLM500",
+          "dataset": "LPBF",
+          "source": "10.1007/s11663-021-02365-6",
+          "start": "AB",
+          "first": "T5",
+          "remaining": [
+            "T6R",
+            "T6B"
+          ],
+          "choice": "T6R",
+          "retained": "T6R",
+          "default_choice": "T6R",
+          "optimal_hit": 1,
+          "gain": 11.930289967208285,
+          "default_hit": 1,
+          "default_gain": 11.930289967208285,
+          "oracle_gain": 11.930289967208285,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/AlSi10Mg-RenAM500S",
+          "dataset": "LPBF",
+          "source": "10.1016/j.jmrt.2026.03.256",
+          "start": "AB",
+          "first": "DA",
+          "remaining": [
+            "T6-ISQ",
+            "T6-ASTM"
+          ],
+          "choice": "T6-ISQ",
+          "retained": "DA",
+          "default_choice": "T6-ISQ",
+          "optimal_hit": 1,
+          "gain": 10.222709017889741,
+          "default_hit": 1,
+          "default_gain": 10.222709017889741,
+          "oracle_gain": 10.222709017889741,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/17-4PH-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.1016/j.matdes.2015.05.026",
+          "start": "AB",
+          "first": "H900",
+          "remaining": [
+            "H1025",
+            "H1150",
+            "CA-H900",
+            "CA-H1025",
+            "CA-H1150",
+            "CA"
+          ],
+          "choice": "CA-H900",
+          "retained": "H900",
+          "default_choice": "H1025",
+          "optimal_hit": 0,
+          "gain": 2.9214439074061005,
+          "default_hit": 0,
+          "default_gain": 2.9214439074061005,
+          "oracle_gain": 10.95357242146234,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "LPBF/TA15-EOSM280",
+          "dataset": "LPBF",
+          "source": "10.3390/ma16010160",
+          "start": "AB",
+          "first": "HT1",
+          "remaining": [
+            "HT3",
+            "HT4",
+            "HT5",
+            "HT6"
+          ],
+          "choice": "HT5",
+          "retained": "HT5",
+          "default_choice": "HT3",
+          "optimal_hit": 0,
+          "gain": 41.18291347207008,
+          "default_hit": 1,
+          "default_gain": 41.47499087258122,
+          "oracle_gain": 41.47499087258122,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 0.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": 0.5
+          }
+        },
+        {
+          "group": "Borg/CrCoNi-AlTi-anneal",
+          "dataset": "Borg",
+          "source": "10.1016/j.jmst.2023.06.016",
+          "start": "CR",
+          "first": "A400",
+          "remaining": [
+            "A500",
+            "A600",
+            "A700",
+            "A800",
+            "A900"
+          ],
+          "choice": "A900",
+          "retained": "A900",
+          "default_choice": "A900",
+          "optimal_hit": 1,
+          "gain": 63.27503974562798,
+          "default_hit": 1,
+          "default_gain": 63.27503974562798,
+          "oracle_gain": 63.27503974562798,
+          "matched_edges": 0,
+          "parameters": {
+            "feedback_shrinkage": 2.0,
+            "strength_sd": 1.0,
+            "elongation_sd": 1.0,
+            "literature_weight": 1.0,
+            "shortlist_band": null
+          }
+        }
+      ]
+    }
+  }
+}

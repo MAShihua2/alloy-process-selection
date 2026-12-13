@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "3dd3b1429b12e9549e79bb29049f82cf7fa8c5f4fd55279d6f0911214b5f4bfd",
+  "choices": {
+    "case_003": "C01",
+    "case_018": "C01",
+    "case_020": "C04",
+    "case_040": "C02",
+    "case_041": "C01"
+  }
+}

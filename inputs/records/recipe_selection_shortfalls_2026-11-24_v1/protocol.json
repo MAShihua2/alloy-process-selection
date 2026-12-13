@@ -1,0 +1,391 @@
+{
+  "data_version": "three_datasets_2026-11-18_v5",
+  "base_models": {
+    "Borg": {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_material_Borg_ridge.joblib",
+      "sha256": "64c8c6124a666f23604a7ef31f1b39a8f9c8cd68b26fc7e775d79dfa75c18615",
+      "model": "岭回归 · 强度加材料身份 · 延伸率用精简物理输入",
+      "n_train": 18,
+      "heads": [
+        {
+          "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_material_Borg_ridge.joblib",
+          "sha256": "64c8c6124a666f23604a7ef31f1b39a8f9c8cd68b26fc7e775d79dfa75c18615",
+          "target": "yield_strength",
+          "estimator": "ridge",
+          "representation": "physical_material",
+          "parameters": {
+            "alpha": 10.0,
+            "copy_X": true,
+            "fit_intercept": true,
+            "max_iter": null,
+            "positive": false,
+            "random_state": null,
+            "solver": "svd",
+            "tol": 0.0001
+          }
+        },
+        {
+          "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_Borg_ridge.joblib",
+          "sha256": "afe58921d3a34fd1d1aa4d7881e9dc4560d60faca89dd0ca1599d4f1cc878706",
+          "target": "fracture_elongation",
+          "estimator": "ridge",
+          "representation": "physical",
+          "parameters": {
+            "alpha": 10.0,
+            "copy_X": true,
+            "fit_intercept": true,
+            "max_iter": null,
+            "positive": false,
+            "random_state": null,
+            "solver": "svd",
+            "tol": 0.0001
+          }
+        }
+      ]
+    },
+    "LPBF": {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_sequence_LPBF_extra_trees.joblib",
+      "sha256": "abe8b005336e0e43502604b85ec83e6bcdf129f356403f473447a209ae6ba642",
+      "model": "极端随机树 · 强度加工艺顺序 · 延伸率加测试条件",
+      "n_train": 106,
+      "heads": [
+        {
+          "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_sequence_LPBF_extra_trees.joblib",
+          "sha256": "abe8b005336e0e43502604b85ec83e6bcdf129f356403f473447a209ae6ba642",
+          "target": "yield_strength",
+          "estimator": "extra_trees",
+          "representation": "physical_sequence",
+          "parameters": {
+            "bootstrap": false,
+            "ccp_alpha": 0.0,
+            "criterion": "squared_error",
+            "max_depth": null,
+            "max_features": 0.8,
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 128,
+            "n_jobs": 1,
+            "oob_score": false,
+            "random_state": 20261118,
+            "verbose": 0,
+            "warm_start": false
+          }
+        },
+        {
+          "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_test_LPBF_extra_trees.joblib",
+          "sha256": "ae9f0300fed236be2a697cca70fc78d086b764a90881fe691f1677900ac32055",
+          "target": "fracture_elongation",
+          "estimator": "extra_trees",
+          "representation": "physical_test",
+          "parameters": {
+            "bootstrap": false,
+            "ccp_alpha": 0.0,
+            "criterion": "squared_error",
+            "max_depth": null,
+            "max_features": 0.8,
+            "max_leaf_nodes": null,
+            "max_samples": null,
+            "min_impurity_decrease": 0.0,
+            "min_samples_leaf": 3,
+            "min_samples_split": 2,
+            "min_weight_fraction_leaf": 0.0,
+            "monotonic_cst": null,
+            "n_estimators": 128,
+            "n_jobs": 1,
+            "oob_score": false,
+            "random_state": 20261118,
+            "verbose": 0,
+            "warm_start": false
+          }
+        }
+      ]
+    },
+    "Zenodo": {
+      "file": "outputs/zenodo_al03_external_selection_replay_2026-11-23_v1/locked_models.joblib",
+      "sha256": "f3e202341487a39a1e6727c63900ea6594bdce3373da6b8382235f4859e59cfe",
+      "model": "极端随机树 · 25 列紧凑工艺 · 按成分选模型",
+      "n_train": 70,
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": null,
+        "max_features": 0.8,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 128,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 20261120,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "auxiliary_train_ids": [
+        "POOL|35972316|69",
+        "POOL|35972316|70",
+        "POOL|35972316|71",
+        "POOL|35972316|72",
+        "POOL|35972316|73",
+        "POOL|35972316|74"
+      ],
+      "auxiliary_weight": 0.1,
+      "route_compositions": {
+        "frozen": {
+          "element/Al": 0.070707070707,
+          "element/Co": 0.232323232323,
+          "element/Cr": 0.232323232323,
+          "element/Fe": 0.232323232323,
+          "element/Ni": 0.232323232323
+        },
+        "archive": {
+          "element/Al": 0.06976744186,
+          "element/Co": 0.232558139535,
+          "element/Cr": 0.232558139535,
+          "element/Fe": 0.232558139535,
+          "element/Ni": 0.232558139535
+        }
+      },
+      "archive_routing_basis": "Prior locked external protocol's explicitly reported nominal atomic formula.",
+      "rule_developed_on_the_same_test_set": true
+    }
+  },
+  "base_test_predictions_reproduced": 48,
+  "input_files": [
+    {
+      "file": "data/experiments/three_datasets_v5_input_matched_80_20_v3/manifest.json",
+      "sha256": "efab27700da8c4d79267c65c1e466801e503c792da857b3f93a7313df68068f5"
+    },
+    {
+      "file": "outputs/zenodo_v3_coverage_same_composition_2026-11-23_v1/protocol.json",
+      "sha256": "c5750a42da84780d65a2e62146e9137adb7ddfd79cb79a59ed48f52db2e34ebf"
+    },
+    {
+      "file": "outputs/zenodo_al03_external_selection_replay_2026-11-23_v1/model_lock.json",
+      "sha256": "636c9a393c399093d2a5c6a95912262cf819db44eb74e40cc4e5f69a16e42134"
+    },
+    {
+      "file": "outputs/independent_feedback_b2_2026-11-15/cohort.json",
+      "sha256": "5eb4656ce96c96167f9443e4b1edf2029b42e1de14b4f6a7c14b88f672d23e35"
+    },
+    {
+      "file": "outputs/independent_feedback_b2_wave2_2026-11-15/cohort.json",
+      "sha256": "06436dc0237a12b09eb14c8a5c6cb8f0a66870f899e107962a43330f947fc1b0"
+    },
+    {
+      "file": "outputs/zenodo_al03_mixed_threshold_selection_replay_2026-11-23_v1/cohort.json",
+      "sha256": "4449f990a1b082797f6de9aca14bafc8eee354cc2d6bef6a78efcb4ba0a7583a"
+    },
+    {
+      "file": "outputs/zenodo_al03_mixed_threshold_selection_replay_2026-11-23_v1/outcomes.json",
+      "sha256": "a289b786450b6b610fa2179555dd1a4be494f2a63d9277664f0d46d7f2ded9eb"
+    },
+    {
+      "file": "outputs/zenodo_al03_external_selection_replay_2026-11-23_v1/cohort.json",
+      "sha256": "0f5bf0322768db44062474c32b1149342c7763fe2b8306e3e746c1c833b2c2f1"
+    },
+    {
+      "file": "outputs/zenodo_al03_external_selection_replay_2026-11-23_v1/outcomes.json",
+      "sha256": "32537e3570f9fe7fd80230bfccd0b22fb721ec8f71f75d7c99d48d14367ce547"
+    },
+    {
+      "file": "data/frozen/three_datasets_2026-11-18_v5/manifest.json",
+      "sha256": "4bfd839bb7fe0dfefb4775aac95e632a3c188c403b0c13c8dc05aa1fc3bf5226"
+    },
+    {
+      "file": "outputs/independent_first_read_risk_b2_2026-11-15/cohort_process.json",
+      "sha256": "eeacff4a48fc6f40a47982e2941dedd9a182bb3ce41e204dd5ffcdf69afe08e6"
+    },
+    {
+      "file": "outputs/independent_first_read_risk_b2_2026-11-15/cohort_readings.json",
+      "sha256": "993296214061aa10ec77ebd3428d2aefc2c1bd44c852f377be74f3a7bc2e4b44"
+    },
+    {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_material_Borg_ridge.joblib",
+      "sha256": "64c8c6124a666f23604a7ef31f1b39a8f9c8cd68b26fc7e775d79dfa75c18615"
+    },
+    {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_Borg_ridge.joblib",
+      "sha256": "afe58921d3a34fd1d1aa4d7881e9dc4560d60faca89dd0ca1599d4f1cc878706"
+    },
+    {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_sequence_LPBF_extra_trees.joblib",
+      "sha256": "abe8b005336e0e43502604b85ec83e6bcdf129f356403f473447a209ae6ba642"
+    },
+    {
+      "file": "outputs/input_matched_baselines_2026-11-18_v1/models/physical_test_LPBF_extra_trees.joblib",
+      "sha256": "ae9f0300fed236be2a697cca70fc78d086b764a90881fe691f1677900ac32055"
+    },
+    {
+      "file": "outputs/three_dataset_paired_change_replay_2026-11-23_v1/external_plan.json",
+      "sha256": "988581bc96ef76f9d936ca48287bb93f7c6e7dd06113e59ff3c6e4c82021956c"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_three_dataset_paired_change_replay.py",
+      "sha256": "ea377406fdfdeb0fba95e71a9670001967cfbd4dad939130c4754c5d4604281f"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/in718_stage_replay_inputs.json",
+      "sha256": "80c329311d2a4dca3a88b214a72ec6ed6734253f393a8a7a2d56de749da032dd"
+    },
+    {
+      "file": "outputs/lpbf_in718_stage_replay_2026-11-23_v1/outcomes.json",
+      "sha256": "a1b03811e6b3ea83f47df238d0d51fd3cffe366e2ab3a720b8f7791f850bd2c8"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_in718_stage_replay.py",
+      "sha256": "00b9c14dde8d7ee28d97498ae86cc7db25dccecf78bcf228a37a50947f1d9cc0"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/three_policy_inputs.py",
+      "sha256": "e86490c00ee8471b98868ad3fd658fbe27dd066b0b90134b8476613b5fe45b89"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_expanded_three_policy_replay.py",
+      "sha256": "b641246a58923bcf550cd91632998af523d830f338d0d5ef9b1ddbd0b2abb061"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_three_policy_replay.py",
+      "sha256": "07e2c7b63b5708a2d9b270290dfc7bfe2ddd22fe8b3708beced256a78c35c1b1"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_single_parameter_replay_pilot.py",
+      "sha256": "edcce024fb75fd393cff513c60bee3569d287111a7f99981caa4910af639483f"
+    },
+    {
+      "file": "outputs/process_recipe_groups_2026-11-24_v1/roster.json",
+      "sha256": "ebdd7f23f864ebb2fd7ec363f2fafe48636d046b6e91dd868a6c868d778c1b70"
+    },
+    {
+      "file": "outputs/three_dataset_paired_change_replay_2026-11-23_v1/protocol.json",
+      "sha256": "13d83dde4fbbce3d53f879e29d8d4e20210cec80a2a96e57a6e7cb4b03cdb919"
+    },
+    {
+      "file": "data/raw/zenodo_18021833/ground_truth.csv",
+      "sha256": "a3b4230ff150e32ed51050a4813fc3fbad01b2bc2fc61b5d4fb8a5be3cc5e476"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_whole_recipe_shortfall_replay.py",
+      "sha256": "301558c9e629fb76bb8176e97ba530524765b3d69bfeb316704532235019d5d1"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/whole_recipe_shortfalls.py",
+      "sha256": "6f00c776a242f82f74d1db316ca5ddd1e70ec3dec653976e61d9276de061f2a0"
+    },
+    {
+      "file": "outputs/three_dataset_paired_change_replay_2026-11-23_v1/external_outcomes.json",
+      "sha256": "79c6dc25aac006cff7daaeeed0949225de80ed98c9ddc5e2afd732729cdcf0aa"
+    },
+    {
+      "file": "data/experiments/three_datasets_v5_input_matched_80_20_v3/split_protocol.json",
+      "sha256": "e4a44fd108d11f2f385a663229280c585552a54917b5db677a221da188429296"
+    },
+    {
+      "file": "outputs/whole_recipe_shortfall_replay_2026-11-24_v1/choices_before_scoring.json",
+      "sha256": "8b43c3cdc16fc739047082a99e2c609bb34fd49f532c0290829f926d3decec45"
+    },
+    {
+      "file": "outputs/whole_recipe_shortfall_replay_2026-11-24_v1/report.json",
+      "sha256": "0dacbb7ef6df14c96a54ce1ce5adbbefb2888e542b8f9402838654505d1d7a24"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_recipe_selection_shortfalls.py",
+      "sha256": "32b1015bfa047027c2262f8956cb304e6f2bd261e6296bcd0ec34c4872112ded"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/recipe_shortfall_selection.py",
+      "sha256": "c61a08ec82107817130f24544b3851308e031f7b570e53e81e5d0411b531a090"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/recipe_selection_reporting.py",
+      "sha256": "8a3665c68d1979a0c6412c0dd39388024173d45c0db973876675ec76fd8aef41"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/run_shortfall_response.py",
+      "sha256": "02ee044afe1a96d21c5ca73e87dae403589ed7cf3e28660a59fe59c5e7d2f3dc"
+    },
+    {
+      "file": "research/process_response_transfer/model.py",
+      "sha256": "85bbd919ddb780845612121117b45438873798930585d01b8194d2c9fc68c6e0"
+    }
+  ],
+  "corrected_input": {
+    "source": "10.1016/j.jallcom.2020.154707",
+    "zenodo_excel_row": 24,
+    "last_anneal_duration_h": 50.0
+  },
+  "software": {
+    "python": "3.12.12",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "scikit_learn": "1.9.0"
+  },
+  "data": "43 existing whole-recipe cases, including 32 with at least two untested recipes after trial 1.",
+  "test_design": "Retrospective leave-one-source-out replay per dataset. Candidate policies evaluated on this roster.",
+  "normalization": {
+    "Borg": [
+      527.0,
+      31.45
+    ],
+    "Zenodo": [
+      738.65
+    ],
+    "LPBF": [
+      599.5,
+      13.695
+    ]
+  },
+  "utility": "100 times the smallest measured property divided by its fixed historical reference scale.",
+  "start": "Use the previously recorded lowest-scoring measured recipe in each group.",
+  "baseline": "Use the locked predictors' encoders, architecture and parameters. Refit after excluding the held-out source and equivalent inputs whenever they overlap.",
+  "response_training": "Exclude the outer held-out source and matching inputs. Base predictions on each remaining training source exclude its source and equivalent inputs too.",
+  "trial_1": "All versions take the highest baseline score excluding the start.",
+  "trial_2": "Each version takes one remaining recipe. Feedback versions see only the start and trial-1 measurements.",
+  "selection_ties": "Point utility ranks break ties by the mean normalized predicted endpoints then recipe ID. Probabilistic scores rounded to 9 decimals use the baseline order for ties.",
+  "optimal_hit": "Retained measured utility equals the best available measured utility within 1e-08 points.",
+  "gain": "Retained measured utility minus the starting measured utility. Each recipe series contributes equally.",
+  "budget": 2,
+  "iterations": {
+    "R0": "仅按预测固定排序",
+    "R1": "按距离传播实测残差",
+    "R2": "岭回归残差，按点预测排序",
+    "R3": "联合残差更新，按期望综合分排序",
+    "R4": "岭回归残差，按期望增益排序",
+    "R5": "岭回归残差，按期望综合分排序"
+  },
+  "primary": "R5",
+  "ridge_alpha": 3.0,
+  "ridge_support_shrinkage": 2.0,
+  "ridge_property_scales": [
+    300.0,
+    15.0
+  ],
+  "covariance": {
+    "terms": [
+      "task_offset",
+      "short_range",
+      "long_range",
+      "state_local"
+    ],
+    "length_multipliers": [
+      0.5,
+      2.0
+    ],
+    "fixed_measurement_sd": [
+      25.0,
+      1.25
+    ],
+    "estimated_from": "Source-equal cross-fitted baseline residual second moments.",
+    "conditioning": "Gaussian covariance update on the two revealed endpoint vectors."
+  },
+  "uncertainty_intervals": "Illustrative paired 95% bootstrap intervals from resampling papers 2000 times."
+}

@@ -1,0 +1,5 @@
+subset,series,R0_hits,R5_hits,R11_hits
+First trial optimal,19,19,19,19
+First trial suboptimal and one route left,5,5,5,5
+First trial suboptimal and at least two routes left,19,5,8,11
+All series,43,29,32,35

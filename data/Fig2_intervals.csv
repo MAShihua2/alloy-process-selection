@@ -1,0 +1,4 @@
+cohort,contrast,series,sources,measure,unit,difference,lower_95,upper_95
+main,R11 minus R0,43,36,hit,percentage points,13.953488372093023,2.3255813953488373,26.002173913043467
+main,R11 minus R0,43,36,cumulative_gain,points,4.665997337400844,1.0843401508290493,9.705038862926305
+main,R5 minus pure,43,36,cumulative_gain,points,0.964949789402931,-0.4800834543336987,2.9216965443615677

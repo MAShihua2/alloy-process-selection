@@ -1,0 +1,8 @@
+{
+  "records/process_recipe_groups_2026-11-24_v1/roster.json": "ebdd7f23f864ebb2fd7ec363f2fafe48636d046b6e91dd868a6c868d778c1b70",
+  "records/recipe_selection_shortfalls_2026-11-24_v1/choices_before_scoring.json": "2cb4fe9b6a8b0c73e84dd04c0b081764cb91b562be8b6229f8a8bfb412ff9cc5",
+  "records/recipe_selection_knowledge_2026-11-24_v2/choices_before_scoring.json": "034bc4d69dc54a7adef41c41bbbc866ab32fcc3ff373e8d32e105fef15449547",
+  "records/recipe_selection_shortfalls_2026-11-24_v1/fit_audit.json": "82906e95cddf5356cee9474a670bea2fc6efa1159e428396b32f3bb04028b763",
+  "records/recipe_selection_shortfalls_2026-11-24_v1/trajectories.json": "329c09140e992a311d82414e983ee3ef54b31658145c60df2b82b3c524bc8f50",
+  "records/recipe_selection_knowledge_2026-11-24_v2/trajectories.json": "5fbe67351c3d194ce3fbce083e00262421d17d5e351de78bc7c58221a8a1c187"
+}

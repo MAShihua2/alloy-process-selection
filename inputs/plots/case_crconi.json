@@ -1,0 +1,90 @@
+{
+  "measured": {
+    "CR": [
+      1800,
+      5.4
+    ],
+    "A400": [
+      2000,
+      4.5
+    ],
+    "A500": [
+      2300,
+      1.1
+    ],
+    "A600": [
+      2340,
+      1
+    ],
+    "A700": [
+      2220,
+      1.1
+    ],
+    "A800": [
+      1790,
+      4.2
+    ],
+    "A900": [
+      1211,
+      25.3
+    ]
+  },
+  "trajectory": {
+    "group": "Borg/CrCoNi-AlTi-anneal",
+    "start": "CR",
+    "first": "A400",
+    "arms": {
+      "pure": {
+        "chosen": "A800",
+        "retained": "CR"
+      },
+      "R1": {
+        "chosen": "A900",
+        "retained": "A900"
+      },
+      "R5": {
+        "chosen": "A900",
+        "retained": "A900"
+      }
+    }
+  },
+  "source_table": {
+    "url": "https://theses.lib.polyu.edu.hk/bitstream/200/12740/3/7191.pdf#page=125",
+    "table": "3.1",
+    "annealing_h": 1,
+    "columns": [
+      "yield strength (MPa)",
+      "failure elongation (%)"
+    ],
+    "reported_plus_minus": {
+      "CR": [
+        11,
+        0.8
+      ],
+      "A400": [
+        10,
+        0.4
+      ],
+      "A500": [
+        15,
+        0.2
+      ],
+      "A600": [
+        18,
+        0.1
+      ],
+      "A700": [
+        16,
+        0.2
+      ],
+      "A800": [
+        15,
+        0.4
+      ],
+      "A900": [
+        12,
+        1.2
+      ]
+    }
+  }
+}

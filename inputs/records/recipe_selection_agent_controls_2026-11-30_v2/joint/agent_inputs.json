@@ -1,0 +1,1779 @@
+{
+  "case_003": {
+    "endpoints": [
+      "yield_strength_MPa",
+      "fracture_elongation_percent"
+    ],
+    "normalizers": [
+      527.0,
+      31.45
+    ],
+    "measured": [
+      {
+        "role": "start",
+        "recipe": {
+          "material": [
+            [
+              "element/Co",
+              0.18867925
+            ],
+            [
+              "element/Cr",
+              0.18867925
+            ],
+            [
+              "element/Fe",
+              0.18867925
+            ],
+            [
+              "element/Nb",
+              0.03773585
+            ],
+            [
+              "element/Ni",
+              0.39622642
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/argon": 1.0,
+              "kind/arc_melt": 1.0,
+              "operation/arc_melt": 1.0
+            },
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1200.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "medium/other": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/direction/rd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "test/strain_rate_s_inv": 1.0
+          }
+        },
+        "base_prediction": [
+          258.89411453966153,
+          56.98217849845159
+        ],
+        "observed": [
+          1510.0,
+          6.9
+        ]
+      },
+      {
+        "role": "first_trial",
+        "recipe": {
+          "material": [
+            [
+              "element/Co",
+              0.18867925
+            ],
+            [
+              "element/Cr",
+              0.18867925
+            ],
+            [
+              "element/Fe",
+              0.18867925
+            ],
+            [
+              "element/Nb",
+              0.03773585
+            ],
+            [
+              "element/Ni",
+              0.39622642
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/argon": 1.0,
+              "kind/arc_melt": 1.0,
+              "operation/arc_melt": 1.0
+            },
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1200.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0
+            },
+            {
+              "cooling/water_quench": 1.0,
+              "hold_h": 1.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/direction/rd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "test/strain_rate_s_inv": 1.0
+          }
+        },
+        "base_prediction": [
+          597.2106933067375,
+          50.89687978880786
+        ],
+        "observed": [
+          774.0,
+          20.0
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "C01",
+        "recipe": {
+          "material": [
+            [
+              "element/Co",
+              0.18867925
+            ],
+            [
+              "element/Cr",
+              0.18867925
+            ],
+            [
+              "element/Fe",
+              0.18867925
+            ],
+            [
+              "element/Nb",
+              0.03773585
+            ],
+            [
+              "element/Ni",
+              0.39622642
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/argon": 1.0,
+              "kind/arc_melt": 1.0,
+              "operation/arc_melt": 1.0
+            },
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1200.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "medium/other": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0
+            },
+            {
+              "cooling/water_quench": 1.0,
+              "hold_h": 1.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/direction/rd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "test/strain_rate_s_inv": 1.0
+          }
+        },
+        "base_prediction": [
+          597.2106933067375,
+          50.89687978880786
+        ],
+        "feedback_mean": [
+          1013.8036217325559,
+          21.250781944329937
+        ],
+        "feedback_covariance": [
+          [
+            255926.74964821176,
+            -9530.15646076636
+          ],
+          [
+            -9530.15646076636,
+            524.2735042502331
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C02",
+        "recipe": {
+          "material": [
+            [
+              "element/Co",
+              0.18867925
+            ],
+            [
+              "element/Cr",
+              0.18867925
+            ],
+            [
+              "element/Fe",
+              0.18867925
+            ],
+            [
+              "element/Nb",
+              0.03773585
+            ],
+            [
+              "element/Ni",
+              0.39622642
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/argon": 1.0,
+              "kind/arc_melt": 1.0,
+              "operation/arc_melt": 1.0
+            },
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1200.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/direction/rd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "test/strain_rate_s_inv": 1.0
+          }
+        },
+        "base_prediction": [
+          258.89411453966153,
+          56.98217849845159
+        ],
+        "feedback_mean": [
+          946.2526265375848,
+          23.164009302122132
+        ],
+        "feedback_covariance": [
+          [
+            255926.74964821176,
+            -9530.15646076636
+          ],
+          [
+            -9530.15646076636,
+            524.2735042502331
+          ]
+        ]
+      }
+    ],
+    "literature_contrasts": [
+      {
+        "source_doi": "10.1016/j.msea.2021.141964",
+        "source_table_or_section": "Experimental procedure, abstract and conclusions on the authors' own cryo-rolled and annealed specimens",
+        "from_recipe": "C02",
+        "to_recipe": "first_trial",
+        "endpoint": "fracture_elongation_percent",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Direction only for heavy cold or cryogenic rolling followed by a reported anneal in the nearby recrystallization range. Composition, reduction, temperature and precipitation can differ."
+      },
+      {
+        "source_doi": "10.1016/j.msea.2021.141964",
+        "source_table_or_section": "Experimental procedure, abstract and conclusions on the authors' own cryo-rolled and annealed specimens",
+        "from_recipe": "start",
+        "to_recipe": "C01",
+        "endpoint": "fracture_elongation_percent",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Direction only for heavy cold or cryogenic rolling followed by a reported anneal in the nearby recrystallization range. Composition, reduction, temperature and precipitation can differ."
+      }
+    ]
+  },
+  "case_018": {
+    "endpoints": [
+      "yield_strength_MPa"
+    ],
+    "normalizers": [
+      738.65
+    ],
+    "measured": [
+      {
+        "role": "start",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.05
+            ],
+            [
+              "element/Cr",
+              0.05
+            ],
+            [
+              "element/Ti",
+              0.45
+            ],
+            [
+              "element/V",
+              0.45
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 87.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 1.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 1000.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          1686.5390625
+        ],
+        "observed": [
+          970.3
+        ]
+      },
+      {
+        "role": "first_trial",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.05
+            ],
+            [
+              "element/Cr",
+              0.05
+            ],
+            [
+              "element/Ti",
+              0.45
+            ],
+            [
+              "element/V",
+              0.45
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 87.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 1.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 700.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          1957.39375
+        ],
+        "observed": [
+          1026.9
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "C01",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.05
+            ],
+            [
+              "element/Cr",
+              0.05
+            ],
+            [
+              "element/Ti",
+              0.45
+            ],
+            [
+              "element/V",
+              0.45
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 87.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 1.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          1872.7265625
+        ],
+        "feedback_mean": [
+          1147.63229464191
+        ],
+        "feedback_covariance": [
+          [
+            1084.8418410181184
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C02",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.05
+            ],
+            [
+              "element/Cr",
+              0.05
+            ],
+            [
+              "element/Ti",
+              0.45
+            ],
+            [
+              "element/V",
+              0.45
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 87.0,
+              "temp_c": 20.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          1845.9624999999999
+        ],
+        "feedback_mean": [
+          1054.9981370737933
+        ],
+        "feedback_covariance": [
+          [
+            74776.42128029012
+          ]
+        ]
+      }
+    ],
+    "literature_contrasts": [
+      {
+        "source_doi": "10.46813/2023-147-059",
+        "source_table_or_section": "Figure 6 and Table 6, printed p. 64, first alloy Ti60Cr11Al7Nb11V11 at 20 C",
+        "from_recipe": "C01",
+        "to_recipe": "first_trial",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": 1,
+        "transfer_context": "The source composition includes Nb and contains less V. Treat this as a weak Ti/V-rich refractory alloy analog. A quantitative update requires a local decrease in the observed yield across same-history anneals.",
+        "external_effect_to_minus_from": 35.700000000000045,
+        "transfer_sd": 120.0
+      },
+      {
+        "source_doi": "10.46813/2023-147-059",
+        "source_table_or_section": "Figure 6 and Table 6, printed p. 64, first alloy Ti60Cr11Al7Nb11V11 at 20 C",
+        "from_recipe": "C02",
+        "to_recipe": "first_trial",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": -1,
+        "transfer_context": "The source composition includes Nb and contains less V. Treat this as a weak Ti/V-rich refractory alloy analog. A quantitative update requires a local decrease in the observed yield across same-history anneals.",
+        "external_effect_to_minus_from": -104.0,
+        "transfer_sd": 120.0
+      }
+    ]
+  },
+  "case_020": {
+    "endpoints": [
+      "yield_strength_MPa"
+    ],
+    "normalizers": [
+      738.65
+    ],
+    "measured": [
+      {
+        "role": "start",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 0.0833333,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 1100.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          392.3226562499999
+        ],
+        "observed": [
+          263.0
+        ]
+      },
+      {
+        "role": "first_trial",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/roll": 1.0,
+              "operation/roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 96.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 750.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          733.321875
+        ],
+        "observed": [
+          705.0
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "C01",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 0.0833333,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 1100.0
+            },
+            {
+              "hold_h": 48.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 650.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          638.6257812499999
+        ],
+        "feedback_mean": [
+          550.0268154542118
+        ],
+        "feedback_covariance": [
+          [
+            124109.43581298219
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C02",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 96.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 750.0
+            },
+            {
+              "hold_h": 48.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 500.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          621.1328124999999
+        ],
+        "feedback_mean": [
+          572.0729398001699
+        ],
+        "feedback_covariance": [
+          [
+            123674.40334984174
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C03",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 96.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 750.0
+            },
+            {
+              "hold_h": 144.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 500.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          606.4765624999999
+        ],
+        "feedback_mean": [
+          567.4364613950344
+        ],
+        "feedback_covariance": [
+          [
+            124763.31164559841
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C04",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 96.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 750.0
+            },
+            {
+              "hold_h": 48.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 600.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          668.3234375
+        ],
+        "feedback_mean": [
+          603.279487058479
+        ],
+        "feedback_covariance": [
+          [
+            123872.1897475028
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C05",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 0.0833333,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 1100.0
+            },
+            {
+              "hold_h": 48.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 500.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          621.1328124999999
+        ],
+        "feedback_mean": [
+          537.816964077664
+        ],
+        "feedback_covariance": [
+          [
+            123906.41017694332
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C06",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 96.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 750.0
+            },
+            {
+              "hold_h": 48.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 650.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          638.6257812499999
+        ],
+        "feedback_mean": [
+          584.2795608507935
+        ],
+        "feedback_covariance": [
+          [
+            123987.45588920923
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C07",
+        "recipe": {
+          "material": [
+            [
+              "element/Al",
+              0.07070707
+            ],
+            [
+              "element/Co",
+              0.23232323
+            ],
+            [
+              "element/Cr",
+              0.23232323
+            ],
+            [
+              "element/Fe",
+              0.23232323
+            ],
+            [
+              "element/Ni",
+              0.23232323
+            ]
+          ],
+          "ordered_process_steps": [
+            {
+              "hold_h": 24.0,
+              "kind/homogenize": 1.0,
+              "operation/homogenize": 1.0,
+              "temp_c": 1150.0
+            },
+            {
+              "kind/cold_roll": 1.0,
+              "operation/cold_roll": 1.0,
+              "reduction_pct": 90.0,
+              "temp_c": 20.0
+            },
+            {
+              "hold_h": 0.0833333,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "purpose/recrystallization": 1.0,
+              "temp_c": 1100.0
+            },
+            {
+              "hold_h": 144.0,
+              "kind/age": 1.0,
+              "operation/age": 1.0,
+              "temp_c": 500.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "test/test_mode/T": 1.0
+          }
+        },
+        "base_prediction": [
+          606.4765624999999
+        ],
+        "feedback_mean": [
+          537.4181246607935
+        ],
+        "feedback_covariance": [
+          [
+            125102.78794713091
+          ]
+        ]
+      }
+    ],
+    "literature_contrasts": [
+      {
+        "source_doi": "10.1016/j.msea.2019.138526",
+        "source_table_or_section": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
+        "from_recipe": "start",
+        "to_recipe": "C05",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Use the sign of strengthening only for a documented low-temperature added age in Al0.3CoCrFeNi. Al content and prior annealing differ. No hardness-to-strength numerical conversion is used. The authors' separate CoCrFeMnNi report used a different alloy batch."
+      },
+      {
+        "source_doi": "10.1016/j.msea.2019.138526",
+        "source_table_or_section": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
+        "from_recipe": "first_trial",
+        "to_recipe": "C02",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Use the sign of strengthening only for a documented low-temperature added age in Al0.3CoCrFeNi. Al content and prior annealing differ. No hardness-to-strength numerical conversion is used. The authors' separate CoCrFeMnNi report used a different alloy batch."
+      }
+    ]
+  },
+  "case_040": {
+    "endpoints": [
+      "yield_strength_MPa",
+      "fracture_elongation_percent"
+    ],
+    "normalizers": [
+      599.5,
+      13.695
+    ],
+    "measured": [
+      {
+        "role": "start",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 650.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          962.1059421326178,
+          9.517491727022994
+        ],
+        "observed": [
+          1150.0,
+          7.0
+        ]
+      },
+      {
+        "role": "first_trial",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 4.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          944.6606296326178,
+          9.656483204295721
+        ],
+        "observed": [
+          985.0,
+          13.8
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "C01",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          944.6606296326178,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1032.0148505080863,
+          10.60957871169779
+        ],
+        "feedback_covariance": [
+          [
+            98485.14245555176,
+            -2567.8722999198803
+          ],
+          [
+            -2567.8722999198803,
+            81.02656729501388
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C02",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          1056.568256519644,
+          7.722442987063234
+        ],
+        "feedback_mean": [
+          1091.0695632802815,
+          9.67262061003512
+        ],
+        "feedback_covariance": [
+          [
+            105639.79395912073,
+            -1345.1428796583016
+          ],
+          [
+            -1345.1428796583016,
+            315.347168798931
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C03",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "cooling/furnace": 1.0,
+              "hold_h": 2.0,
+              "kind/hip": 1.0,
+              "operation/hip": 1.0,
+              "pressure_bar": 1000.0,
+              "temp_c": 920.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          915.1992778333753,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1014.0392158973441,
+          11.822099331344065
+        ],
+        "feedback_covariance": [
+          [
+            105655.09311388864,
+            -1343.946860045031
+          ],
+          [
+            -1343.946860045031,
+            313.8411110740292
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C04",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 900.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/bd": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          923.4770358826178,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1003.7222370901184,
+          10.838503784088829
+        ],
+        "feedback_covariance": [
+          [
+            98951.49440000861,
+            -2498.8313685756184
+          ],
+          [
+            -2498.8313685756184,
+            91.25066236636576
+          ]
+        ]
+      }
+    ],
+    "literature_contrasts": [
+      {
+        "source_doi": "10.3390/met11111671",
+        "source_table_or_section": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
+        "from_recipe": "start",
+        "to_recipe": "C03",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": -1,
+        "transfer_context": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty.",
+        "external_effect_to_minus_from": -213.0,
+        "transfer_sd": 105.62196741208714
+      },
+      {
+        "source_doi": "10.3390/met11111671",
+        "source_table_or_section": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
+        "from_recipe": "start",
+        "to_recipe": "C03",
+        "endpoint": "fracture_elongation_percent",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty.",
+        "external_effect_to_minus_from": 9.2,
+        "transfer_sd": 4.94064773081425
+      }
+    ]
+  },
+  "case_041": {
+    "endpoints": [
+      "yield_strength_MPa",
+      "fracture_elongation_percent"
+    ],
+    "normalizers": [
+      599.5,
+      13.695
+    ],
+    "measured": [
+      {
+        "role": "start",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          1064.9758832230898,
+          7.722442987063234
+        ],
+        "observed": [
+          1190.0,
+          6.8
+        ]
+      },
+      {
+        "role": "first_trial",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 4.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          945.6573744242844,
+          9.656483204295721
+        ],
+        "observed": [
+          974.0,
+          12.3
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "C01",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "cooling/furnace": 1.0,
+              "hold_h": 2.0,
+              "kind/hip": 1.0,
+              "operation/hip": 1.0,
+              "pressure_bar": 1000.0,
+              "temp_c": 920.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          915.1530538750419,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1009.0697715089697,
+          11.416760242878196
+        ],
+        "feedback_covariance": [
+          [
+            105408.64834336599,
+            -1378.9166018231726
+          ],
+          [
+            -1378.9166018231726,
+            297.28178642439934
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C02",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 800.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          945.6573744242844,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1000.8503980153238,
+          11.049239303507886
+        ],
+        "feedback_covariance": [
+          [
+            99721.21334276946,
+            -2369.9158586566373
+          ],
+          [
+            -2369.9158586566373,
+            112.04269053914402
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C03",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 650.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          963.1026869242844,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          1029.525719341234,
+          10.759081099392468
+        ],
+        "feedback_covariance": [
+          [
+            100586.13124037453,
+            -2234.4955016390086
+          ],
+          [
+            -2234.4955016390086,
+            131.85973097983185
+          ]
+        ]
+      },
+      {
+        "candidate_id": "C04",
+        "recipe": {
+          "material": [
+            "grade/TI6AL4V"
+          ],
+          "ordered_process_steps": [
+            {
+              "atmosphere/vacuum": 1.0,
+              "cooling/furnace": 1.0,
+              "heating_rate_c_min": 10.0,
+              "hold_h": 2.0,
+              "kind/anneal": 1.0,
+              "operation/anneal": 1.0,
+              "temp_c": 900.0
+            }
+          ],
+          "other_process_and_test_settings": {
+            "build/scan/bidirectional": 1.0,
+            "test/direction/td": 1.0,
+            "test/test_mode/T": 1.0,
+            "test/ambient": 1.0,
+            "build/power_w": 280.0,
+            "build/speed_mm_s": 1200.0,
+            "build/rotation_deg": 67.0,
+            "build/beam_um": 100.0,
+            "build/build_plate_c": 35.0,
+            "build/hatch_um": 140.0,
+            "build/layer_um": 30.0,
+            "test/crosshead_speed_mm_min": 1.5
+          }
+        },
+        "base_prediction": [
+          924.4737806742844,
+          9.517491727022994
+        ],
+        "feedback_mean": [
+          974.0609766298198,
+          11.197169374653503
+        ],
+        "feedback_covariance": [
+          [
+            99549.7684716405,
+            -2396.830184230379
+          ],
+          [
+            -2396.830184230379,
+            108.59716613092883
+          ]
+        ]
+      }
+    ],
+    "literature_contrasts": [
+      {
+        "source_doi": "10.1016/j.msea.2013.04.099",
+        "source_table_or_section": "Abstract and authors' tensile comparison before and after HIP",
+        "from_recipe": "start",
+        "to_recipe": "C01",
+        "endpoint": "yield_strength_MPa",
+        "direction_to_minus_from": -1,
+        "transfer_context": "Direction only for as-built to subtransus HIP with matched recipient build and tensile direction."
+      },
+      {
+        "source_doi": "10.1016/j.msea.2013.04.099",
+        "source_table_or_section": "Abstract and authors' tensile comparison before and after HIP",
+        "from_recipe": "start",
+        "to_recipe": "C01",
+        "endpoint": "fracture_elongation_percent",
+        "direction_to_minus_from": 1,
+        "transfer_context": "Direction only for as-built to subtransus HIP with matched recipient build and tensile direction."
+      }
+    ]
+  }
+}

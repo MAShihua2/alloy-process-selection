@@ -1,0 +1,74 @@
+[
+  {
+    "cohort": "development",
+    "policy": "1/1/1/2",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "development",
+    "policy": "1/1/1/0",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "development",
+    "policy": "1/1/1/1",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "development",
+    "policy": "1/1/1/4",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "development",
+    "policy": "1/1/1/8",
+    "hit_delta_pp": 4.545454545454546,
+    "gain_delta_points": 0.15182422007386653
+  },
+  {
+    "cohort": "development",
+    "policy": "1/1/1/16",
+    "hit_delta_pp": -4.545454545454546,
+    "gain_delta_points": -0.6703894964192187
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/2",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/0",
+    "hit_delta_pp": 20.0,
+    "gain_delta_points": 7.155092429769118
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/1",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/4",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/8",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  },
+  {
+    "cohort": "independent",
+    "policy": "1/1/1/16",
+    "hit_delta_pp": 0.0,
+    "gain_delta_points": 0.0
+  }
+]

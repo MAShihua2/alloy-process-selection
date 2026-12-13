@@ -1,0 +1,7 @@
+Feedback + literature,15/22 (68.18\%),37.29
+One-point candidate filter,16/22 (72.73\%),37.63
+Fixed feedback amplitude $k=8$,16/22 (72.73\%),37.45
+Latent predictive standard deviation halved,14/22 (63.64\%),37.27
+"Target paper held out, tune feedback amplitude",15/22 (68.18\%),37.29
+"Target paper held out, tune standard-deviation multiplier",14/22 (63.64\%),37.27
+"Target paper held out, select between tuning amplitude and tuning the standard-deviation multiplier",14/22 (63.64\%),37.27

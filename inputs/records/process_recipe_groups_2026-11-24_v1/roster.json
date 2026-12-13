@@ -1,0 +1,2534 @@
+{
+  "scope": "Whole process recipes within the same paper, material and recorded test conditions. Archived source-reviewed series retain their experiment boundaries.",
+  "endpoints": {
+    "Borg": "Tensile yield strength and fracture elongation",
+    "Zenodo": "Tensile yield strength",
+    "LPBF": "Tensile yield strength and fracture elongation"
+  },
+  "admission": "Current process requirements with at least three distinct measured recipes. Group eligibility is independent of measured strength thresholds.",
+  "recipe_identity": "Ordered process and build settings. Identical measured inputs count once. Records with the same inputs and conflicting outcomes require review.",
+  "sources": {
+    "v5_manifest_sha256": "4bfd839bb7fe0dfefb4775aac95e632a3c188c403b0c13c8dc05aa1fc3bf5226",
+    "archived_replay_protocol_sha256": "13d83dde4fbbce3d53f879e29d8d4e20210cec80a2a96e57a6e7cb4b03cdb919",
+    "zenodo_raw_csv_sha256": "a3b4230ff150e32ed51050a4813fc3fbad01b2bc2fc61b5d4fb8a5be3cc5e476"
+  },
+  "source_fact_for_grouping": {
+    "source": "10.1016/j.jallcom.2020.154707",
+    "zenodo_excel_row": 24,
+    "last_anneal_duration_h": 50.0
+  },
+  "summary": {
+    "Borg": {
+      "v5_endpoint_and_process_states": 23,
+      "v5_groups_at_least_3_recipes": 4,
+      "additional_groups_at_least_3_recipes": 4,
+      "groups_at_least_3_recipes": 8,
+      "groups_at_least_4_recipes": 5,
+      "states_included": 35,
+      "histogram": {
+        "3": 3,
+        "4": 2,
+        "5": 1,
+        "6": 1,
+        "7": 1
+      }
+    },
+    "Zenodo": {
+      "v5_endpoint_and_process_states": 87,
+      "v5_groups_at_least_3_recipes": 9,
+      "additional_groups_at_least_3_recipes": 4,
+      "groups_at_least_3_recipes": 13,
+      "groups_at_least_4_recipes": 8,
+      "states_included": 55,
+      "histogram": {
+        "3": 5,
+        "4": 6,
+        "7": 1,
+        "9": 1
+      }
+    },
+    "LPBF": {
+      "v5_endpoint_and_process_states": 136,
+      "v5_groups_at_least_3_recipes": 13,
+      "additional_groups_at_least_3_recipes": 9,
+      "groups_at_least_3_recipes": 22,
+      "groups_at_least_4_recipes": 19,
+      "states_included": 164,
+      "histogram": {
+        "3": 3,
+        "4": 8,
+        "6": 5,
+        "7": 1,
+        "8": 1,
+        "15": 1,
+        "18": 2,
+        "27": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "dataset": "Borg",
+      "origin": "v5",
+      "source": "10.1016/j.actamat.2017.03.069",
+      "series": null,
+      "material": [
+        [
+          "element/Co",
+          0.1
+        ],
+        [
+          "element/Cr",
+          0.1
+        ],
+        [
+          "element/Fe",
+          0.5
+        ],
+        [
+          "element/Mn",
+          0.3
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "borg:631",
+          "yield_strength_mpa": 250.0,
+          "fracture_elongation_pct": 50.0
+        },
+        {
+          "state_id": "borg:632",
+          "yield_strength_mpa": 330.0,
+          "fracture_elongation_pct": 75.0
+        },
+        {
+          "state_id": "borg:633",
+          "yield_strength_mpa": 280.0,
+          "fracture_elongation_pct": 65.0
+        },
+        {
+          "state_id": "borg:634",
+          "yield_strength_mpa": 350.0,
+          "fracture_elongation_pct": 63.0
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "v5",
+      "source": "10.1016/j.actamat.2016.06.063",
+      "series": null,
+      "material": [
+        [
+          "element/Co",
+          0.23234201
+        ],
+        [
+          "element/Cr",
+          0.23234201
+        ],
+        [
+          "element/Fe",
+          0.23234201
+        ],
+        [
+          "element/Mo",
+          0.07063197
+        ],
+        [
+          "element/Ni",
+          0.23234201
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/strain_rate_s_inv": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "borg:689",
+          "yield_strength_mpa": 815.5,
+          "fracture_elongation_pct": 18.9
+        },
+        {
+          "state_id": "borg:690",
+          "yield_strength_mpa": 646.7,
+          "fracture_elongation_pct": 32.5
+        },
+        {
+          "state_id": "borg:691",
+          "yield_strength_mpa": 683.7,
+          "fracture_elongation_pct": 30.4
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "v5",
+      "source": "10.1016/j.actamat.2018.12.015",
+      "series": null,
+      "material": [
+        [
+          "element/Co",
+          0.33333333
+        ],
+        [
+          "element/Cr",
+          0.33333333
+        ],
+        [
+          "element/Ni",
+          0.33333333
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "borg:763",
+          "yield_strength_mpa": 1100.0,
+          "fracture_elongation_pct": 23.0
+        },
+        {
+          "state_id": "borg:764",
+          "yield_strength_mpa": 597.0,
+          "fracture_elongation_pct": 53.0
+        },
+        {
+          "state_id": "borg:765",
+          "yield_strength_mpa": 346.0,
+          "fracture_elongation_pct": 76.0
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "v5",
+      "source": "10.1038/s41467-019-08460-2",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.16391185
+        ],
+        [
+          "element/Co",
+          0.16391185
+        ],
+        [
+          "element/Cr",
+          0.16391185
+        ],
+        [
+          "element/Fe",
+          0.16391185
+        ],
+        [
+          "element/Ni",
+          0.34435262
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "borg:766",
+          "yield_strength_mpa": 1263.0,
+          "fracture_elongation_pct": 21.4
+        },
+        {
+          "state_id": "borg:767",
+          "yield_strength_mpa": 1154.0,
+          "fracture_elongation_pct": 25.0
+        },
+        {
+          "state_id": "borg:768",
+          "yield_strength_mpa": 1490.0,
+          "fracture_elongation_pct": 16.0
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Engineering multi-scale B2 precipitation in a heterogeneous FCC based microstructure to enhance the mechanical properties of a Al0.5Co1.5CrFeNi1.5 high entropy alloy",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.091
+        ],
+        [
+          "element/Co",
+          0.2727
+        ],
+        [
+          "element/Cr",
+          0.1818
+        ],
+        [
+          "element/Fe",
+          0.1818
+        ],
+        [
+          "element/Ni",
+          0.2727
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "POOL|a4333bd7|10",
+          "yield_strength_mpa": 180.0,
+          "zenodo_excel_rows": [
+            22
+          ]
+        },
+        {
+          "state_id": "POOL|a4333bd7|11",
+          "yield_strength_mpa": 360.0,
+          "zenodo_excel_rows": [
+            23
+          ]
+        },
+        {
+          "state_id": "zenodo:partial:21",
+          "yield_strength_mpa": 790.0,
+          "zenodo_excel_rows": [
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases",
+      "series": null,
+      "material": [
+        [
+          "element/Co",
+          0.2326
+        ],
+        [
+          "element/Cr",
+          0.2326
+        ],
+        [
+          "element/Fe",
+          0.2326
+        ],
+        [
+          "element/Mo",
+          0.0696
+        ],
+        [
+          "element/Ni",
+          0.2326
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "POOL|c771dd22|31",
+          "yield_strength_mpa": 815.5,
+          "zenodo_excel_rows": [
+            100
+          ]
+        },
+        {
+          "state_id": "POOL|c771dd22|32",
+          "yield_strength_mpa": 646.7,
+          "zenodo_excel_rows": [
+            101
+          ]
+        },
+        {
+          "state_id": "POOL|c771dd22|33",
+          "yield_strength_mpa": 683.7,
+          "zenodo_excel_rows": [
+            102
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Fully Recrystallized Al0.5CoCrFeNi High-Entropy alloy Strengthened by nanoscale precipitates",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.11111111
+        ],
+        [
+          "element/Co",
+          0.22222222
+        ],
+        [
+          "element/Cr",
+          0.22222222
+        ],
+        [
+          "element/Fe",
+          0.22222222
+        ],
+        [
+          "element/Ni",
+          0.22222222
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "POOL|077533fc|34",
+          "yield_strength_mpa": 365.0,
+          "zenodo_excel_rows": [
+            103
+          ]
+        },
+        {
+          "state_id": "POOL|077533fc|35",
+          "yield_strength_mpa": 725.0,
+          "zenodo_excel_rows": [
+            104
+          ]
+        },
+        {
+          "state_id": "POOL|077533fc|36",
+          "yield_strength_mpa": 980.0,
+          "zenodo_excel_rows": [
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.18181818
+        ],
+        [
+          "element/Co",
+          0.27272727
+        ],
+        [
+          "element/Cu",
+          0.05494505
+        ],
+        [
+          "element/Fe",
+          0.18181818
+        ],
+        [
+          "element/Ni",
+          0.27272727
+        ],
+        [
+          "element/Ti",
+          0.03596404
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "POOL|c1a9370c|82",
+          "yield_strength_mpa": 745.0,
+          "zenodo_excel_rows": [
+            242
+          ]
+        },
+        {
+          "state_id": "POOL|c1a9370c|83",
+          "yield_strength_mpa": 760.0,
+          "zenodo_excel_rows": [
+            243
+          ]
+        },
+        {
+          "state_id": "POOL|c1a9370c|84",
+          "yield_strength_mpa": 540.0,
+          "zenodo_excel_rows": [
+            245
+          ]
+        },
+        {
+          "state_id": "POOL|c1a9370c|85",
+          "yield_strength_mpa": 750.0,
+          "zenodo_excel_rows": [
+            247
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Nano-precipitates in severely deformed and low-temperature aged CoCrFeMnNi high-entropy alloy studied by synchrotorn small-angle x-ray scattering",
+      "series": null,
+      "material": [
+        [
+          "element/Co",
+          0.20222022
+        ],
+        [
+          "element/Cr",
+          0.20462046
+        ],
+        [
+          "element/Fe",
+          0.19981998
+        ],
+        [
+          "element/Mn",
+          0.19791979
+        ],
+        [
+          "element/Ni",
+          0.19541954
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "POOL|676608aa|99",
+          "yield_strength_mpa": 372.4,
+          "zenodo_excel_rows": [
+            315
+          ]
+        },
+        {
+          "state_id": "POOL|676608aa|100",
+          "yield_strength_mpa": 468.3,
+          "zenodo_excel_rows": [
+            316
+          ]
+        },
+        {
+          "state_id": "POOL|676608aa|101",
+          "yield_strength_mpa": 489.9,
+          "zenodo_excel_rows": [
+            317
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Investigation on effect of L12 and B2 phases",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.07070707
+        ],
+        [
+          "element/Co",
+          0.23232323
+        ],
+        [
+          "element/Cr",
+          0.23232323
+        ],
+        [
+          "element/Fe",
+          0.23232323
+        ],
+        [
+          "element/Ni",
+          0.23232323
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 9,
+      "states": [
+        {
+          "state_id": "POOL|f999ea17|108",
+          "yield_strength_mpa": 263.0,
+          "zenodo_excel_rows": [
+            362
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|109",
+          "yield_strength_mpa": 705.0,
+          "zenodo_excel_rows": [
+            363
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|110",
+          "yield_strength_mpa": 352.0,
+          "zenodo_excel_rows": [
+            364
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|111",
+          "yield_strength_mpa": 365.0,
+          "zenodo_excel_rows": [
+            365
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|112",
+          "yield_strength_mpa": 433.0,
+          "zenodo_excel_rows": [
+            366
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|113",
+          "yield_strength_mpa": 759.0,
+          "zenodo_excel_rows": [
+            367
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|114",
+          "yield_strength_mpa": 747.0,
+          "zenodo_excel_rows": [
+            368
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|115",
+          "yield_strength_mpa": 722.0,
+          "zenodo_excel_rows": [
+            369
+          ]
+        },
+        {
+          "state_id": "POOL|f999ea17|116",
+          "yield_strength_mpa": 725.0,
+          "zenodo_excel_rows": [
+            370
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Mechanical properties and microstructure evolution of lightweight",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.05
+        ],
+        [
+          "element/Cr",
+          0.05
+        ],
+        [
+          "element/Ti",
+          0.45
+        ],
+        [
+          "element/V",
+          0.45
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "POOL|fbb154b5|118",
+          "yield_strength_mpa": 993.7,
+          "zenodo_excel_rows": [
+            374
+          ]
+        },
+        {
+          "state_id": "POOL|fbb154b5|119",
+          "yield_strength_mpa": 970.3,
+          "zenodo_excel_rows": [
+            375
+          ]
+        },
+        {
+          "state_id": "zenodo:partial:369",
+          "yield_strength_mpa": 1326.8,
+          "zenodo_excel_rows": [
+            372
+          ]
+        },
+        {
+          "state_id": "zenodo:partial:370",
+          "yield_strength_mpa": 1026.9,
+          "zenodo_excel_rows": [
+            373
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.jmatprotec.2018.11.006",
+      "series": null,
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/gauge_diameter_mm": 0.04,
+        "test/gauge_length_mm": 0.16,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 27,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:457",
+          "yield_strength_mpa": 467.126,
+          "fracture_elongation_pct": 16.337
+        },
+        {
+          "state_id": "lpbf:xlsx:458",
+          "yield_strength_mpa": 493.798,
+          "fracture_elongation_pct": 39.769
+        },
+        {
+          "state_id": "lpbf:xlsx:459",
+          "yield_strength_mpa": 506.252,
+          "fracture_elongation_pct": 50.825
+        },
+        {
+          "state_id": "lpbf:xlsx:460",
+          "yield_strength_mpa": 501.063,
+          "fracture_elongation_pct": 50.825
+        },
+        {
+          "state_id": "lpbf:xlsx:461",
+          "yield_strength_mpa": 503.139,
+          "fracture_elongation_pct": 71.287
+        },
+        {
+          "state_id": "lpbf:xlsx:462",
+          "yield_strength_mpa": 512.687,
+          "fracture_elongation_pct": 67.822
+        },
+        {
+          "state_id": "lpbf:xlsx:463",
+          "yield_strength_mpa": 507.809,
+          "fracture_elongation_pct": 64.191
+        },
+        {
+          "state_id": "lpbf:xlsx:464",
+          "yield_strength_mpa": 511.0,
+          "fracture_elongation_pct": 65.842
+        },
+        {
+          "state_id": "lpbf:xlsx:465",
+          "yield_strength_mpa": 505.837,
+          "fracture_elongation_pct": 74.092
+        },
+        {
+          "state_id": "lpbf:xlsx:466",
+          "yield_strength_mpa": 499.506,
+          "fracture_elongation_pct": 78.383
+        },
+        {
+          "state_id": "lpbf:xlsx:467",
+          "yield_strength_mpa": 493.072,
+          "fracture_elongation_pct": 79.043
+        },
+        {
+          "state_id": "lpbf:xlsx:468",
+          "yield_strength_mpa": 487.26,
+          "fracture_elongation_pct": 78.548
+        },
+        {
+          "state_id": "lpbf:xlsx:469",
+          "yield_strength_mpa": 490.477,
+          "fracture_elongation_pct": 80.858
+        },
+        {
+          "state_id": "lpbf:xlsx:470",
+          "yield_strength_mpa": 487.26,
+          "fracture_elongation_pct": 81.353
+        },
+        {
+          "state_id": "lpbf:xlsx:471",
+          "yield_strength_mpa": 490.477,
+          "fracture_elongation_pct": 80.858
+        },
+        {
+          "state_id": "lpbf:xlsx:472",
+          "yield_strength_mpa": 488.817,
+          "fracture_elongation_pct": 82.343
+        },
+        {
+          "state_id": "lpbf:xlsx:473",
+          "yield_strength_mpa": 487.156,
+          "fracture_elongation_pct": 82.673
+        },
+        {
+          "state_id": "lpbf:xlsx:474",
+          "yield_strength_mpa": 482.797,
+          "fracture_elongation_pct": 84.158
+        },
+        {
+          "state_id": "lpbf:xlsx:475",
+          "yield_strength_mpa": 484.665,
+          "fracture_elongation_pct": 82.838
+        },
+        {
+          "state_id": "lpbf:xlsx:476",
+          "yield_strength_mpa": 483.005,
+          "fracture_elongation_pct": 84.488
+        },
+        {
+          "state_id": "lpbf:xlsx:477",
+          "yield_strength_mpa": 482.382,
+          "fracture_elongation_pct": 87.459
+        },
+        {
+          "state_id": "lpbf:xlsx:478",
+          "yield_strength_mpa": 480.514,
+          "fracture_elongation_pct": 85.149
+        },
+        {
+          "state_id": "lpbf:xlsx:479",
+          "yield_strength_mpa": 480.514,
+          "fracture_elongation_pct": 82.838
+        },
+        {
+          "state_id": "lpbf:xlsx:480",
+          "yield_strength_mpa": 486.1,
+          "fracture_elongation_pct": 81.023
+        },
+        {
+          "state_id": "lpbf:xlsx:481",
+          "yield_strength_mpa": 490.5,
+          "fracture_elongation_pct": 74.752
+        },
+        {
+          "state_id": "lpbf:xlsx:482",
+          "yield_strength_mpa": 489.5,
+          "fracture_elongation_pct": 73.267
+        },
+        {
+          "state_id": "lpbf:xlsx:483",
+          "yield_strength_mpa": 495.0,
+          "fracture_elongation_pct": 71.122
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1038/s41427-018-0018-5",
+      "series": null,
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:520",
+          "yield_strength_mpa": 466.0,
+          "fracture_elongation_pct": 23.0
+        },
+        {
+          "state_id": "lpbf:xlsx:530",
+          "yield_strength_mpa": 525.0,
+          "fracture_elongation_pct": 40.5
+        },
+        {
+          "state_id": "lpbf:xlsx:542",
+          "yield_strength_mpa": 535.0,
+          "fracture_elongation_pct": 40.0
+        },
+        {
+          "state_id": "lpbf:xlsx:552",
+          "yield_strength_mpa": 557.0,
+          "fracture_elongation_pct": 57.4
+        },
+        {
+          "state_id": "lpbf:xlsx:565",
+          "yield_strength_mpa": 563.0,
+          "fracture_elongation_pct": 57.0
+        },
+        {
+          "state_id": "lpbf:xlsx:577",
+          "yield_strength_mpa": 560.0,
+          "fracture_elongation_pct": 56.1
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.matdes.2020.108481",
+      "series": null,
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:601",
+          "yield_strength_mpa": 537.849,
+          "fracture_elongation_pct": 26.3028
+        },
+        {
+          "state_id": "lpbf:xlsx:602",
+          "yield_strength_mpa": 481.386,
+          "fracture_elongation_pct": 24.5632
+        },
+        {
+          "state_id": "lpbf:xlsx:603",
+          "yield_strength_mpa": 445.191,
+          "fracture_elongation_pct": 29.2558
+        },
+        {
+          "state_id": "lpbf:xlsx:604",
+          "yield_strength_mpa": 413.34,
+          "fracture_elongation_pct": 30.3871
+        },
+        {
+          "state_id": "lpbf:xlsx:605",
+          "yield_strength_mpa": 401.758,
+          "fracture_elongation_pct": 27.7085
+        },
+        {
+          "state_id": "lpbf:xlsx:606",
+          "yield_strength_mpa": 295.346,
+          "fracture_elongation_pct": 24.145
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.matdes.2020.108481",
+      "series": null,
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:607",
+          "yield_strength_mpa": 477.026,
+          "fracture_elongation_pct": 2.9993
+        },
+        {
+          "state_id": "lpbf:xlsx:608",
+          "yield_strength_mpa": 454.586,
+          "fracture_elongation_pct": 14.777
+        },
+        {
+          "state_id": "lpbf:xlsx:609",
+          "yield_strength_mpa": 427.802,
+          "fracture_elongation_pct": 12.6249
+        },
+        {
+          "state_id": "lpbf:xlsx:610",
+          "yield_strength_mpa": 403.191,
+          "fracture_elongation_pct": 6.61
+        },
+        {
+          "state_id": "lpbf:xlsx:611",
+          "yield_strength_mpa": 364.104,
+          "fracture_elongation_pct": 4.7328
+        },
+        {
+          "state_id": "lpbf:xlsx:612",
+          "yield_strength_mpa": 290.989,
+          "fracture_elongation_pct": 16.0429
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.3390/ma12142331",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 18,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:792",
+          "yield_strength_mpa": 1162.0,
+          "fracture_elongation_pct": 4.7
+        },
+        {
+          "state_id": "lpbf:xlsx:794",
+          "yield_strength_mpa": 1140.0,
+          "fracture_elongation_pct": 4.4
+        },
+        {
+          "state_id": "lpbf:xlsx:796",
+          "yield_strength_mpa": 1140.0,
+          "fracture_elongation_pct": 5.1
+        },
+        {
+          "state_id": "lpbf:xlsx:797",
+          "yield_strength_mpa": 1204.0,
+          "fracture_elongation_pct": 5.0
+        },
+        {
+          "state_id": "lpbf:xlsx:799",
+          "yield_strength_mpa": 1240.0,
+          "fracture_elongation_pct": 5.0
+        },
+        {
+          "state_id": "lpbf:xlsx:801",
+          "yield_strength_mpa": 1160.0,
+          "fracture_elongation_pct": 4.7
+        },
+        {
+          "state_id": "lpbf:xlsx:802",
+          "yield_strength_mpa": 979.0,
+          "fracture_elongation_pct": 4.3
+        },
+        {
+          "state_id": "lpbf:xlsx:804",
+          "yield_strength_mpa": 1200.0,
+          "fracture_elongation_pct": 4.9
+        },
+        {
+          "state_id": "lpbf:xlsx:806",
+          "yield_strength_mpa": 1220.0,
+          "fracture_elongation_pct": 4.9
+        },
+        {
+          "state_id": "lpbf:xlsx:807",
+          "yield_strength_mpa": 944.0,
+          "fracture_elongation_pct": 3.5
+        },
+        {
+          "state_id": "lpbf:xlsx:809",
+          "yield_strength_mpa": 990.0,
+          "fracture_elongation_pct": 4.3
+        },
+        {
+          "state_id": "lpbf:xlsx:811",
+          "yield_strength_mpa": 1200.0,
+          "fracture_elongation_pct": 4.9
+        },
+        {
+          "state_id": "lpbf:xlsx:812",
+          "yield_strength_mpa": 902.0,
+          "fracture_elongation_pct": 2.9
+        },
+        {
+          "state_id": "lpbf:xlsx:814",
+          "yield_strength_mpa": 950.0,
+          "fracture_elongation_pct": 3.7
+        },
+        {
+          "state_id": "lpbf:xlsx:816",
+          "yield_strength_mpa": 990.0,
+          "fracture_elongation_pct": 4.3
+        },
+        {
+          "state_id": "lpbf:xlsx:817",
+          "yield_strength_mpa": 889.0,
+          "fracture_elongation_pct": 2.6
+        },
+        {
+          "state_id": "lpbf:xlsx:819",
+          "yield_strength_mpa": 940.0,
+          "fracture_elongation_pct": 3.2
+        },
+        {
+          "state_id": "lpbf:xlsx:821",
+          "yield_strength_mpa": 960.0,
+          "fracture_elongation_pct": 3.9
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.3390/ma12142331",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 18,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:822",
+          "yield_strength_mpa": 1178.0,
+          "fracture_elongation_pct": 5.8
+        },
+        {
+          "state_id": "lpbf:xlsx:824",
+          "yield_strength_mpa": 1150.0,
+          "fracture_elongation_pct": 5.3
+        },
+        {
+          "state_id": "lpbf:xlsx:826",
+          "yield_strength_mpa": 1120.0,
+          "fracture_elongation_pct": 4.3
+        },
+        {
+          "state_id": "lpbf:xlsx:827",
+          "yield_strength_mpa": 1216.0,
+          "fracture_elongation_pct": 6.1
+        },
+        {
+          "state_id": "lpbf:xlsx:829",
+          "yield_strength_mpa": 1260.0,
+          "fracture_elongation_pct": 6.3
+        },
+        {
+          "state_id": "lpbf:xlsx:831",
+          "yield_strength_mpa": 1180.0,
+          "fracture_elongation_pct": 5.8
+        },
+        {
+          "state_id": "lpbf:xlsx:832",
+          "yield_strength_mpa": 972.0,
+          "fracture_elongation_pct": 3.3
+        },
+        {
+          "state_id": "lpbf:xlsx:834",
+          "yield_strength_mpa": 1210.0,
+          "fracture_elongation_pct": 6.1
+        },
+        {
+          "state_id": "lpbf:xlsx:836",
+          "yield_strength_mpa": 1240.0,
+          "fracture_elongation_pct": 6.2
+        },
+        {
+          "state_id": "lpbf:xlsx:837",
+          "yield_strength_mpa": 935.0,
+          "fracture_elongation_pct": 2.5
+        },
+        {
+          "state_id": "lpbf:xlsx:839",
+          "yield_strength_mpa": 970.0,
+          "fracture_elongation_pct": 3.5
+        },
+        {
+          "state_id": "lpbf:xlsx:841",
+          "yield_strength_mpa": 1200.0,
+          "fracture_elongation_pct": 6.1
+        },
+        {
+          "state_id": "lpbf:xlsx:842",
+          "yield_strength_mpa": 891.0,
+          "fracture_elongation_pct": 2.2
+        },
+        {
+          "state_id": "lpbf:xlsx:844",
+          "yield_strength_mpa": 940.0,
+          "fracture_elongation_pct": 2.9
+        },
+        {
+          "state_id": "lpbf:xlsx:846",
+          "yield_strength_mpa": 970.0,
+          "fracture_elongation_pct": 3.5
+        },
+        {
+          "state_id": "lpbf:xlsx:847",
+          "yield_strength_mpa": 879.0,
+          "fracture_elongation_pct": 1.8
+        },
+        {
+          "state_id": "lpbf:xlsx:849",
+          "yield_strength_mpa": 920.0,
+          "fracture_elongation_pct": 2.4
+        },
+        {
+          "state_id": "lpbf:xlsx:851",
+          "yield_strength_mpa": 950.0,
+          "fracture_elongation_pct": 3.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.jallcom.2012.07.022",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 8,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1033",
+          "yield_strength_mpa": 1110.0,
+          "fracture_elongation_pct": 7.28
+        },
+        {
+          "state_id": "lpbf:xlsx:1034",
+          "yield_strength_mpa": 1118.0,
+          "fracture_elongation_pct": 5.36
+        },
+        {
+          "state_id": "lpbf:xlsx:1035",
+          "yield_strength_mpa": 955.0,
+          "fracture_elongation_pct": 12.84
+        },
+        {
+          "state_id": "lpbf:xlsx:1037",
+          "yield_strength_mpa": 801.0,
+          "fracture_elongation_pct": 13.45
+        },
+        {
+          "state_id": "lpbf:xlsx:1038",
+          "yield_strength_mpa": 760.0,
+          "fracture_elongation_pct": 14.06
+        },
+        {
+          "state_id": "lpbf:xlsx:1039",
+          "yield_strength_mpa": 1026.0,
+          "fracture_elongation_pct": 9.04
+        },
+        {
+          "state_id": "lpbf:xlsx:1040",
+          "yield_strength_mpa": 899.0,
+          "fracture_elongation_pct": 13.59
+        },
+        {
+          "state_id": "lpbf:xlsx:1041",
+          "yield_strength_mpa": 822.0,
+          "fracture_elongation_pct": 12.74
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1007/s41230-018-8064-8",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/crosshead_speed_mm_min": 1.5,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1299",
+          "yield_strength_mpa": 1040.0,
+          "fracture_elongation_pct": 8.7
+        },
+        {
+          "state_id": "lpbf:xlsx:1300",
+          "yield_strength_mpa": 1150.0,
+          "fracture_elongation_pct": 7.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1301",
+          "yield_strength_mpa": 1060.0,
+          "fracture_elongation_pct": 11.7
+        },
+        {
+          "state_id": "lpbf:xlsx:1302",
+          "yield_strength_mpa": 985.0,
+          "fracture_elongation_pct": 13.8
+        },
+        {
+          "state_id": "lpbf:xlsx:1303",
+          "yield_strength_mpa": 936.0,
+          "fracture_elongation_pct": 12.8
+        },
+        {
+          "state_id": "lpbf:xlsx:1304",
+          "yield_strength_mpa": 858.0,
+          "fracture_elongation_pct": 12.9
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1007/s41230-018-8064-8",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/crosshead_speed_mm_min": 1.5,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1305",
+          "yield_strength_mpa": 1190.0,
+          "fracture_elongation_pct": 6.8
+        },
+        {
+          "state_id": "lpbf:xlsx:1306",
+          "yield_strength_mpa": 1190.0,
+          "fracture_elongation_pct": 7.6
+        },
+        {
+          "state_id": "lpbf:xlsx:1307",
+          "yield_strength_mpa": 947.0,
+          "fracture_elongation_pct": 9.8
+        },
+        {
+          "state_id": "lpbf:xlsx:1308",
+          "yield_strength_mpa": 974.0,
+          "fracture_elongation_pct": 12.3
+        },
+        {
+          "state_id": "lpbf:xlsx:1309",
+          "yield_strength_mpa": 974.0,
+          "fracture_elongation_pct": 12.3
+        },
+        {
+          "state_id": "lpbf:xlsx:1310",
+          "yield_strength_mpa": 861.0,
+          "fracture_elongation_pct": 13.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.addma.2019.100995",
+      "series": null,
+      "material": [
+        "grade/HASTELLOY X"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1959",
+          "yield_strength_mpa": 493.629,
+          "fracture_elongation_pct": 36.889
+        },
+        {
+          "state_id": "lpbf:xlsx:1961",
+          "yield_strength_mpa": 319.114,
+          "fracture_elongation_pct": 44.734
+        },
+        {
+          "state_id": "lpbf:xlsx:1963",
+          "yield_strength_mpa": 482.825,
+          "fracture_elongation_pct": 36.166
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.addma.2019.100995",
+      "series": null,
+      "material": [
+        "grade/HASTELLOY X"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1960",
+          "yield_strength_mpa": 552.632,
+          "fracture_elongation_pct": 31.325
+        },
+        {
+          "state_id": "lpbf:xlsx:1962",
+          "yield_strength_mpa": 326.593,
+          "fracture_elongation_pct": 44.011
+        },
+        {
+          "state_id": "lpbf:xlsx:1964",
+          "yield_strength_mpa": 506.925,
+          "fracture_elongation_pct": 31.547
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.036
+        ],
+        [
+          "element/Co",
+          0.273
+        ],
+        [
+          "element/Cr",
+          0.182
+        ],
+        [
+          "element/Fe",
+          0.182
+        ],
+        [
+          "element/Ni",
+          0.273
+        ],
+        [
+          "element/Ti",
+          0.054
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "POOL|09920283|4",
+          "yield_strength_mpa": 373.0,
+          "zenodo_excel_rows": [
+            16
+          ]
+        },
+        {
+          "state_id": "POOL|09920283|5",
+          "yield_strength_mpa": 796.0,
+          "zenodo_excel_rows": [
+            17
+          ]
+        },
+        {
+          "state_id": "POOL|09920283|6",
+          "yield_strength_mpa": 1142.0,
+          "zenodo_excel_rows": [
+            18
+          ]
+        },
+        {
+          "state_id": "POOL|09920283|7",
+          "yield_strength_mpa": 1396.0,
+          "zenodo_excel_rows": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "v5",
+      "source": "Improving mechanical properties of an FCC high-entropy alloy by γ′ and B2 precipitates strengthening",
+      "series": null,
+      "material": [
+        [
+          "element/Al",
+          0.0813
+        ],
+        [
+          "element/Co",
+          0.2664
+        ],
+        [
+          "element/Cr",
+          0.0925
+        ],
+        [
+          "element/Fe",
+          0.2723
+        ],
+        [
+          "element/Nb",
+          0.0089
+        ],
+        [
+          "element/Ni",
+          0.2683
+        ],
+        [
+          "element/Ti",
+          0.0103
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "POOL|5d1ac72d|15",
+          "yield_strength_mpa": 280.7,
+          "zenodo_excel_rows": [
+            39
+          ]
+        },
+        {
+          "state_id": "POOL|5d1ac72d|16",
+          "yield_strength_mpa": 491.5,
+          "zenodo_excel_rows": [
+            40
+          ]
+        },
+        {
+          "state_id": "POOL|5d1ac72d|17",
+          "yield_strength_mpa": 863.5,
+          "zenodo_excel_rows": [
+            41
+          ]
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1016/j.jallcom.2019.152097",
+      "series": null,
+      "material": [
+        "grade/HASTELLOY X"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/crosshead_speed_mm_min": 0.45,
+        "test/direction/bd": 1.0,
+        "test/extensometer_gauge_length_mm": 0.08,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 7,
+      "states": [
+        {
+          "state_id": "lpbf:xlsx:1925",
+          "yield_strength_mpa": 386.0,
+          "fracture_elongation_pct": 47.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1926",
+          "yield_strength_mpa": 438.0,
+          "fracture_elongation_pct": 64.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1927",
+          "yield_strength_mpa": 435.0,
+          "fracture_elongation_pct": 60.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1928",
+          "yield_strength_mpa": 467.0,
+          "fracture_elongation_pct": 55.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1929",
+          "yield_strength_mpa": 481.0,
+          "fracture_elongation_pct": 50.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1931",
+          "yield_strength_mpa": 384.0,
+          "fracture_elongation_pct": 9.0
+        },
+        {
+          "state_id": "lpbf:xlsx:1932",
+          "yield_strength_mpa": 306.0,
+          "fracture_elongation_pct": 7.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "v5",
+      "source": "10.1007/s40964-025-01472-z",
+      "series": null,
+      "material": [
+        "grade/TI6AL4V"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "distinct_recipes": 3,
+      "states": [
+        {
+          "state_id": "rottler_ti64/as-built",
+          "yield_strength_mpa": 1014.0,
+          "fracture_elongation_pct": 2.0
+        },
+        {
+          "state_id": "rottler_ti64/475c",
+          "yield_strength_mpa": 1197.0,
+          "fracture_elongation_pct": 0.7
+        },
+        {
+          "state_id": "rottler_ti64/850c",
+          "yield_strength_mpa": 850.0,
+          "fracture_elongation_pct": 9.1
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "archived_literature",
+      "source": "10.3390/e21090833",
+      "series": "Li2019-CoCrFeNiMo0.2-RD",
+      "material": [
+        [
+          "element/Co",
+          0.23809524
+        ],
+        [
+          "element/Cr",
+          0.23809524
+        ],
+        [
+          "element/Fe",
+          0.23809524
+        ],
+        [
+          "element/Mo",
+          0.04761905
+        ],
+        [
+          "element/Ni",
+          0.23809524
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Section 2, Figure 9, Table 3 (PMC anchor entropy-21-00833-t003).",
+      "distinct_recipes": 6,
+      "states": [
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled",
+          "yield_strength_mpa": 1392.0,
+          "fracture_elongation_pct": 13.5
+        },
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+          "yield_strength_mpa": 1624.0,
+          "fracture_elongation_pct": 9.5
+        },
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+          "yield_strength_mpa": 1631.0,
+          "fracture_elongation_pct": 8.0
+        },
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+          "yield_strength_mpa": 1448.0,
+          "fracture_elongation_pct": 10.0
+        },
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+          "yield_strength_mpa": 834.0,
+          "fracture_elongation_pct": 31.0
+        },
+        {
+          "state_id": "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+          "yield_strength_mpa": 622.0,
+          "fracture_elongation_pct": 46.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/cryst11101196",
+      "series": "Pereira2021-SLM-IN718-Y",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2 and 3.2 (build and tensile protocols), Table 3 (heat schedules) and Table 4 (per-direction means, elongation at rupture)",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Pereira2021-SLM-IN718-Y/As-built",
+          "yield_strength_mpa": 756.1,
+          "fracture_elongation_pct": 30.1
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Y/TT0",
+          "yield_strength_mpa": 1243.1,
+          "fracture_elongation_pct": 18.9
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Y/TT1",
+          "yield_strength_mpa": 1300.1,
+          "fracture_elongation_pct": 17.9
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Y/TT2",
+          "yield_strength_mpa": 1420.1,
+          "fracture_elongation_pct": 15.7
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/cryst11101196",
+      "series": "Pereira2021-SLM-IN718-Z",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2 and 3.2 (build and tensile protocols), Table 3 (heat schedules) and Table 4 (per-direction means, elongation at rupture)",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Pereira2021-SLM-IN718-Z/As-built",
+          "yield_strength_mpa": 638.9,
+          "fracture_elongation_pct": 31.1
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Z/TT0",
+          "yield_strength_mpa": 1235.6,
+          "fracture_elongation_pct": 17.6
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Z/TT1",
+          "yield_strength_mpa": 1236.7,
+          "fracture_elongation_pct": 18.0
+        },
+        {
+          "state_id": "Pereira2021-SLM-IN718-Z/TT2",
+          "yield_strength_mpa": 1267.6,
+          "fracture_elongation_pct": 19.1
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/jmmp6020030",
+      "series": "Sarafan2022-LPBF-316L-BD",
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2.2–2.3 and Fig. 4 (matched processing and tensile protocol), Section 3.4/Table 6 (average as-built tensile properties)",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+          "yield_strength_mpa": 493.8,
+          "fracture_elongation_pct": 17.3
+        },
+        {
+          "state_id": "Sarafan2022-LPBF-316L-BD/As-built 240 W",
+          "yield_strength_mpa": 551.3,
+          "fracture_elongation_pct": 56.9
+        },
+        {
+          "state_id": "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+          "yield_strength_mpa": 554.9,
+          "fracture_elongation_pct": 53.4
+        },
+        {
+          "state_id": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+          "yield_strength_mpa": 559.1,
+          "fracture_elongation_pct": 52.5
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/met15070789",
+      "series": "Petrousek2025-316L-Z",
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "§§2.1–2.3 and Fig. 2 (routes), Table 3 (LPBF), Tables 4 and 5 (Z-only results). Table 5 used for the hot-rolled row labeled 10% A5 = 40%; the surrounding prose rounds/describes upper elongation as 40.6%.",
+      "distinct_recipes": 15,
+      "states": [
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+          "yield_strength_mpa": 545.0,
+          "fracture_elongation_pct": 21.4
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT1",
+          "yield_strength_mpa": 485.0,
+          "fracture_elongation_pct": 14.9
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT2",
+          "yield_strength_mpa": 384.0,
+          "fracture_elongation_pct": 17.7
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+          "yield_strength_mpa": 519.0,
+          "fracture_elongation_pct": 5.1
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+          "yield_strength_mpa": 479.0,
+          "fracture_elongation_pct": 5.0
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+          "yield_strength_mpa": 550.0,
+          "fracture_elongation_pct": 6.5
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+          "yield_strength_mpa": 484.0,
+          "fracture_elongation_pct": 3.3
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+          "yield_strength_mpa": 539.0,
+          "fracture_elongation_pct": 6.2
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+          "yield_strength_mpa": 562.0,
+          "fracture_elongation_pct": 3.2
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+          "yield_strength_mpa": 464.0,
+          "fracture_elongation_pct": 16.9
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+          "yield_strength_mpa": 493.0,
+          "fracture_elongation_pct": 12.3
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+          "yield_strength_mpa": 584.0,
+          "fracture_elongation_pct": 14.7
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HR + WQ 10%",
+          "yield_strength_mpa": 253.0,
+          "fracture_elongation_pct": 40.0
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HR + WQ 15%",
+          "yield_strength_mpa": 357.0,
+          "fracture_elongation_pct": 37.5
+        },
+        {
+          "state_id": "Petrousek2025-316L-Z/HR + WQ 20%",
+          "yield_strength_mpa": 370.0,
+          "fracture_elongation_pct": 29.3
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "archived_literature",
+      "source": "10.1016/j.jmrt.2023.02.066",
+      "series": "Gu2023-Ni2CoFe-CR90",
+      "material": [
+        [
+          "element/Co",
+          0.25
+        ],
+        [
+          "element/Fe",
+          0.25
+        ],
+        [
+          "element/Ni",
+          0.5
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2.1–2.2 and Table 1 on page 4265. Publisher-layout article mirrored at https://zhaogroup.hhu.edu.cn/_upload/article/files/f0/25/cb937aa3495a83c78568e06d26e8/9f5d0027-2530-4db5-b915-a7c1682920d9.pdf",
+      "distinct_recipes": 7,
+      "states": [
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/CR90",
+          "yield_strength_mpa": 913.0,
+          "fracture_elongation_pct": 7.9
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A500",
+          "yield_strength_mpa": 900.0,
+          "fracture_elongation_pct": 7.2
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A530",
+          "yield_strength_mpa": 880.0,
+          "fracture_elongation_pct": 8.8
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A550",
+          "yield_strength_mpa": 776.0,
+          "fracture_elongation_pct": 13.6
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A600",
+          "yield_strength_mpa": 519.0,
+          "fracture_elongation_pct": 22.9
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A700",
+          "yield_strength_mpa": 288.0,
+          "fracture_elongation_pct": 40.7
+        },
+        {
+          "state_id": "Gu2023-Ni2CoFe-CR90/A900",
+          "yield_strength_mpa": 214.0,
+          "fracture_elongation_pct": 53.4
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "archived_literature",
+      "source": "10.1016/j.matchar.2024.114475",
+      "series": "Werner2024-CoCrFeNi-CR80-RD",
+      "material": [
+        [
+          "element/Co",
+          0.25
+        ],
+        [
+          "element/Cr",
+          0.25
+        ],
+        [
+          "element/Fe",
+          0.25
+        ],
+        [
+          "element/Ni",
+          0.25
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Section 2 (material, process and test), Section 3.3 and Table 1 (0.2% offset yield strength and total elongation to failure); the 6 h condition covers microstructure only",
+      "distinct_recipes": 5,
+      "states": [
+        {
+          "state_id": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+          "yield_strength_mpa": 1188.0,
+          "fracture_elongation_pct": 11.0
+        },
+        {
+          "state_id": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min",
+          "yield_strength_mpa": 1046.0,
+          "fracture_elongation_pct": 12.0
+        },
+        {
+          "state_id": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+          "yield_strength_mpa": 850.0,
+          "fracture_elongation_pct": 25.0
+        },
+        {
+          "state_id": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+          "yield_strength_mpa": 732.0,
+          "fracture_elongation_pct": 37.0
+        },
+        {
+          "state_id": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+          "yield_strength_mpa": 574.0,
+          "fracture_elongation_pct": 46.0
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "archived_literature",
+      "source": "hal:tel-04368934",
+      "series": "peyrouzet2022-lpbf-heat",
+      "material": [
+        [
+          "element/Al",
+          0.06976744
+        ],
+        [
+          "element/Co",
+          0.23255814
+        ],
+        [
+          "element/Cr",
+          0.23255814
+        ],
+        [
+          "element/Fe",
+          0.23255814
+        ],
+        [
+          "element/Ni",
+          0.23255814
+        ]
+      ],
+      "test_conditions": {},
+      "locator": "https://theses.hal.science/tel-04368934/document",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "peyrouzet2022/ht850",
+          "yield_strength_mpa": 665.0
+        },
+        {
+          "state_id": "peyrouzet2022/ht620",
+          "yield_strength_mpa": 780.0
+        },
+        {
+          "state_id": "peyrouzet2022/ht750",
+          "yield_strength_mpa": 750.0
+        },
+        {
+          "state_id": "peyrouzet2022/hip",
+          "yield_strength_mpa": 340.0
+        }
+      ]
+    },
+    {
+      "dataset": "Borg",
+      "origin": "archived_literature",
+      "source": "10.1038/s41598-020-63038-z",
+      "series": "Sunkari2020-CoCrFeNi2.1Nb0.2",
+      "material": [
+        [
+          "element/Co",
+          0.18867925
+        ],
+        [
+          "element/Cr",
+          0.18867925
+        ],
+        [
+          "element/Fe",
+          0.18867925
+        ],
+        [
+          "element/Nb",
+          0.03773585
+        ],
+        [
+          "element/Ni",
+          0.39622642
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/rd": 1.0,
+        "test/strain_rate_s_inv": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Methods, Mechanical properties, and Fig. 4a.",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR",
+          "yield_strength_mpa": 1300.0,
+          "fracture_elongation_pct": 7.6
+        },
+        {
+          "state_id": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+          "yield_strength_mpa": 1510.0,
+          "fracture_elongation_pct": 6.9
+        },
+        {
+          "state_id": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+          "yield_strength_mpa": 774.0,
+          "fracture_elongation_pct": 20.0
+        },
+        {
+          "state_id": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+          "yield_strength_mpa": 1219.0,
+          "fracture_elongation_pct": 22.0
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "archived_literature",
+      "source": "10.1038/s41598-020-61538-6",
+      "series": "Dasari2020-Al0.3CoFeNi",
+      "material": [
+        [
+          "element/Al",
+          0.09090909
+        ],
+        [
+          "element/Co",
+          0.3030303
+        ],
+        [
+          "element/Fe",
+          0.3030303
+        ],
+        [
+          "element/Ni",
+          0.3030303
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/strain_rate_s_inv": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Methods, Supplementary Table S1 and primary article Fig. 7(b) tensile-yield column.",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Dasari2020-Al0.3CoFeNi/CRSA",
+          "yield_strength_mpa": 457.0
+        },
+        {
+          "state_id": "Dasari2020-Al0.3CoFeNi/CRSA600",
+          "yield_strength_mpa": 1074.0
+        },
+        {
+          "state_id": "Dasari2020-Al0.3CoFeNi/CRSA700",
+          "yield_strength_mpa": 378.0
+        },
+        {
+          "state_id": "Dasari2020-Al0.3CoFeNi/CR700",
+          "yield_strength_mpa": 893.0
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "archived_literature",
+      "source": "10.1016/j.msea.2021.142558",
+      "series": "Lozinko2022-AlCoCrFeNi2.1",
+      "material": [
+        [
+          "element/Al",
+          0.16393443
+        ],
+        [
+          "element/Co",
+          0.16393443
+        ],
+        [
+          "element/Cr",
+          0.16393443
+        ],
+        [
+          "element/Fe",
+          0.16393443
+        ],
+        [
+          "element/Ni",
+          0.3442623
+        ]
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/rd": 1.0,
+        "test/strain_rate_s_inv": 0.83,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2, 3.3, 4.3, Fig. 10c and Table 1. Use only the study's own 0.2% proof stress.",
+      "distinct_recipes": 7,
+      "states": [
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+          "yield_strength_mpa": 1517.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+          "yield_strength_mpa": 1507.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+          "yield_strength_mpa": 1430.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+          "yield_strength_mpa": 1372.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+          "yield_strength_mpa": 1260.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+          "yield_strength_mpa": 1249.0
+        },
+        {
+          "state_id": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+          "yield_strength_mpa": 1237.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/met14040440",
+      "series": "Heo2024-IN718-horizontal",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Section 2, Tables 1–2 and Fig. 7 (ambient tests only).",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Heo2024-IN718-horizontal/AB",
+          "yield_strength_mpa": 810.0,
+          "fracture_elongation_pct": 29.3
+        },
+        {
+          "state_id": "Heo2024-IN718-horizontal/HSA",
+          "yield_strength_mpa": 1095.0,
+          "fracture_elongation_pct": 16.7
+        },
+        {
+          "state_id": "Heo2024-IN718-horizontal/HA",
+          "yield_strength_mpa": 1055.0,
+          "fracture_elongation_pct": 17.8
+        },
+        {
+          "state_id": "Heo2024-IN718-horizontal/SA",
+          "yield_strength_mpa": 1236.0,
+          "fracture_elongation_pct": 11.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/met14040440",
+      "series": "Heo2024-IN718-vertical",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Section 2, Tables 1–2 and Fig. 7 (ambient tests only).",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Heo2024-IN718-vertical/AB",
+          "yield_strength_mpa": 690.0,
+          "fracture_elongation_pct": 29.7
+        },
+        {
+          "state_id": "Heo2024-IN718-vertical/HSA",
+          "yield_strength_mpa": 1091.6,
+          "fracture_elongation_pct": 14.0
+        },
+        {
+          "state_id": "Heo2024-IN718-vertical/HA",
+          "yield_strength_mpa": 1045.0,
+          "fracture_elongation_pct": 17.6
+        },
+        {
+          "state_id": "Heo2024-IN718-vertical/SA",
+          "yield_strength_mpa": 1126.3,
+          "fracture_elongation_pct": 14.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/met15060684",
+      "series": "Efremenko2025-316L",
+      "material": [
+        "grade/316L"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/crosshead_speed_mm_min": 1.5,
+        "test/direction/bd": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Sections 2.1–2.2 and 3.1, Fig. 2(b,c), YTS and TEL.",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Efremenko2025-316L/AsB",
+          "yield_strength_mpa": 564.0,
+          "fracture_elongation_pct": 57.0
+        },
+        {
+          "state_id": "Efremenko2025-316L/A900",
+          "yield_strength_mpa": 393.0,
+          "fracture_elongation_pct": 68.0
+        },
+        {
+          "state_id": "Efremenko2025-316L/A1050",
+          "yield_strength_mpa": 394.0,
+          "fracture_elongation_pct": 48.0
+        },
+        {
+          "state_id": "Efremenko2025-316L/A1200",
+          "yield_strength_mpa": 434.0,
+          "fracture_elongation_pct": 49.0
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.1007/s40195-025-01887-1",
+      "series": "Feng2025-TD",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/direction/td": 1.0,
+        "test/strain_rate_s_inv": 1.0,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Section 2, Table 2, Fig. 1b (load along Y/TD) and Fig. 4c (conventional tensile endpoints)",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Feng2025-TD/AB",
+          "yield_strength_mpa": 676,
+          "fracture_elongation_pct": 25.7
+        },
+        {
+          "state_id": "Feng2025-TD/DA",
+          "yield_strength_mpa": 1186,
+          "fracture_elongation_pct": 9.1
+        },
+        {
+          "state_id": "Feng2025-TD/SA",
+          "yield_strength_mpa": 1205,
+          "fracture_elongation_pct": 15.9
+        },
+        {
+          "state_id": "Feng2025-TD/HA",
+          "yield_strength_mpa": 1231,
+          "fracture_elongation_pct": 14.1
+        }
+      ]
+    },
+    {
+      "dataset": "LPBF",
+      "origin": "archived_literature",
+      "source": "10.3390/met10010021",
+      "series": "Zhao2020-before-erosion",
+      "material": [
+        "grade/IN718"
+      ],
+      "test_conditions": {
+        "test/ambient": 1.0,
+        "test/crosshead_speed_mm_min": 1.0,
+        "test/strain_rate_s_inv": 0.833,
+        "test/test_mode/T": 1.0
+      },
+      "locator": "Table 1, Section 2 and Fig. 14a/b, AS/A/SA/HSA before erosion; yield strength and total elongation (TE)",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "Zhao2020-before-erosion/AS",
+          "yield_strength_mpa": 710,
+          "fracture_elongation_pct": 28.0
+        },
+        {
+          "state_id": "Zhao2020-before-erosion/A",
+          "yield_strength_mpa": 1370,
+          "fracture_elongation_pct": 7.4
+        },
+        {
+          "state_id": "Zhao2020-before-erosion/SA",
+          "yield_strength_mpa": 1240,
+          "fracture_elongation_pct": 15.6
+        },
+        {
+          "state_id": "Zhao2020-before-erosion/HSA",
+          "yield_strength_mpa": 1240,
+          "fracture_elongation_pct": 13.3
+        }
+      ]
+    },
+    {
+      "dataset": "Zenodo",
+      "origin": "rechecked_raw_source",
+      "source": "10.1016/j.msea.2019.138803",
+      "series": "Peng2020-Ni28Co28Fe21Cr15Al4Ti4",
+      "material": [
+        [
+          "element/Al",
+          0.04
+        ],
+        [
+          "element/Co",
+          0.28
+        ],
+        [
+          "element/Cr",
+          0.15
+        ],
+        [
+          "element/Fe",
+          0.21
+        ],
+        [
+          "element/Ni",
+          0.28
+        ],
+        [
+          "element/Ti",
+          0.04
+        ]
+      ],
+      "test_conditions": {
+        "test/test_mode/T": 1.0
+      },
+      "locator": "https://doi.org/10.1016/j.msea.2019.138803",
+      "distinct_recipes": 4,
+      "states": [
+        {
+          "state_id": "zenodo:raw:333",
+          "yield_strength_mpa": 289.0,
+          "zenodo_excel_rows": [
+            336
+          ]
+        },
+        {
+          "state_id": "zenodo:raw:334",
+          "yield_strength_mpa": 634.0,
+          "zenodo_excel_rows": [
+            337
+          ]
+        },
+        {
+          "state_id": "zenodo:raw:335",
+          "yield_strength_mpa": 703.0,
+          "zenodo_excel_rows": [
+            338
+          ]
+        },
+        {
+          "state_id": "zenodo:raw:336",
+          "yield_strength_mpa": 855.0,
+          "zenodo_excel_rows": [
+            339
+          ]
+        }
+      ]
+    }
+  ],
+  "unresolved_recipe_duplicates": [
+    {
+      "dataset": "Zenodo",
+      "origin": "archived_literature",
+      "source": "saviot2026-sps",
+      "series": "saviot2026-powder-sps",
+      "state_ids": [
+        "saviot2026/MAA-4h",
+        "saviot2026/MAA-8h",
+        "saviot2026/MAA-16h",
+        "saviot2026/MAA-28h",
+        "saviot2026/MAP-28h"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "definition": "A source cluster is an original experimental series. Papers and dissertations reporting the same experiments count once. Source independence was checked against the frozen DOI block, encoded training/development signatures and the available records of earlier project experiments.",
+  "search_scope": "Targeted searches for public original comparative tensile data and their primary tables, including author dissertations. The accepted set is a literature replay cohort.",
+  "endpoint_order": [
+    "0.2% yield/proof strength where specified (MPa)",
+    "engineering elongation at failure (%)"
+  ],
+  "observations": "Use tabulated point estimates from the authors. Standard limits and non-tensile, unmeasured or unmatched conditions are outside the pool.",
+  "files": {
+    "candidates": "Process inputs and author reference only",
+    "readings": "Tabulated numerical outcomes, supplied to the reveal and score stages"
+  },
+  "sources": [
+    {
+      "group": "LPBF/17-4PH-AM250",
+      "dataset": "LPBF",
+      "doi": "10.3390/met15101141",
+      "related_publications": [],
+      "urls": [
+        "https://www.mdpi.com/2075-4701/15/10/1141"
+      ],
+      "count": 12,
+      "locators": "Section 2 and Tables 1–3 and 5–6. Table 5 provides 0.2% offset yield strength and strain at failure.",
+      "comparability": "AM250; argon-atomized 17-4 PH powder; vertical cylinders and the same machined ASTM E8 specimen and tensile protocol; 12 conditions from the common three-by-four factorial.",
+      "reference": "The 1040 °C solution treatment without aging is the Condition A reference identified in Table 6 and measured in Table 5.",
+      "omissions": "Table 4 as-built data are from microscopy. Table 6 contains standard limit values. Neither source provides another measured tensile condition. The pulsed machine reports point distance and exposure time; continuous scan speed is left unreported."
+    },
+    {
+      "group": "LPBF/AlSi10Mg-SLM500",
+      "dataset": "LPBF",
+      "doi": "10.1007/s11663-021-02365-6",
+      "related_publications": [
+        "10.3390/ma16052006"
+      ],
+      "urls": [
+        "https://doi.org/10.1007/s11663-021-02365-6",
+        "https://cris.unibo.it/retrieve/7861873c-858e-46d7-bb5d-5e06f8826cbb/Post-print_A%20novel%20T6%20rapid%20heat%20treatment.pdf",
+        "https://www.mdpi.com/1996-1944/16/5/2006"
+      ],
+      "count": 4,
+      "locators": "Original paper Sections 2.1 and 2.4, Tables 3–4 and Figure 12. The same team tabulates the exact original tensile means in the later Materials paper Table 2.",
+      "comparability": "Common SLM500 settings and vertical rod geometry; at least four room-temperature conventional tensile replicates per condition. The later article's miniature in-situ H/V specimens are separate.",
+      "reference": "The authors use the as-built state alongside their benchmark thermal treatment.",
+      "omissions": "The two related publications constitute one experimental source. The method requires both endpoints, so preliminary hardness or microscopy-only thermal conditions are outside the pool."
+    },
+    {
+      "group": "LPBF/AlSi10Mg-RenAM500S",
+      "dataset": "LPBF",
+      "doi": "10.1016/j.jmrt.2026.03.256",
+      "related_publications": [],
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2238785426007489"
+      ],
+      "count": 4,
+      "locators": "Sections 2.1–2.2 and 2.5, Tables 1 and 4; use the V-labeled 0.2% yield stress and engineering total elongation means.",
+      "comparability": "RenAM 500S Flex, same commercial print settings and V room-temperature tensile geometry. Select the explicitly labeled V stratum to use the common build-direction protocol across the aluminum series.",
+      "reference": "The authors designated AB as the untreated reference.",
+      "omissions": "Horizontal tests are a different loading direction. Table 4 labels the solution-only rows ST ASTM and ST ISQ without a loading direction; neither enters an orientation-matched pool. Build plate and natural-aging temperatures are only reported as room temperature; no numerical value is imputed."
+    },
+    {
+      "group": "LPBF/17-4PH-EOSM280",
+      "dataset": "LPBF",
+      "doi": "10.1016/j.matdes.2015.05.026",
+      "related_publications": [],
+      "urls": [
+        "https://doi.org/10.1016/j.matdes.2015.05.026",
+        "https://www.academia.edu/82517953/Effect_of_retained_austenite_on_subsequent_thermal_processing_and_resultant_mechanical_properties_of_selective_laser_melted_17_4_PH_stainless_steel"
+      ],
+      "count": 8,
+      "locators": "Accepted manuscript Sections 2–3 and Table 3, 0.2% offset proof stress and total elongation columns.",
+      "comparability": "Common EOS M280 and machined tensile geometry, all load axes in the build plane and same quasi-static tensile protocol. Independent measurements separate from the later AM250 paper, which cites it for comparison.",
+      "reference": "As-Fabricated is the measured subset without subsequent thermal processing.",
+      "omissions": "ASTM limit values in parentheses and the separate uniform elongation column are excluded. Numeric test temperature is not stated."
+    },
+    {
+      "group": "LPBF/TA15-EOSM280",
+      "dataset": "LPBF",
+      "doi": "10.3390/ma16010160",
+      "related_publications": [
+        "10.1016/j.jallcom.2021.159639 (process-method reference)"
+      ],
+      "urls": [
+        "https://www.mdpi.com/1996-1944/16/1/160"
+      ],
+      "count": 6,
+      "locators": "Sections 2.1 and 2.3, Tables 2 and 4, and Figure 7 caption.",
+      "comparability": "TA15 powder and EOS M280 process, cylinders parallel to the build direction, same room-temperature ISO 6892-1 tensile protocol. Five treated states and the as-built reference have both endpoints.",
+      "reference": "The original paper compares heat treatments with its L-PBF as-built control.",
+      "omissions": "HT2 (750 °C) came from a different build batch and failed prematurely. Table 4 provides no usable yield or elongation for this state."
+    },
+    {
+      "group": "Borg/CrCoNi-AlTi-anneal",
+      "dataset": "Borg",
+      "doi": "10.1016/j.jmst.2023.06.016",
+      "related_publications": [],
+      "urls": [
+        "https://www.jmst.org/EN/10.1016/j.jmst.2023.06.016",
+        "https://theses.lib.polyu.edu.hk/bitstream/200/12740/3/7191.pdf"
+      ],
+      "count": 7,
+      "locators": "Author dissertation Chapter 3, Sections 3.2–3.3, Table 3.1, printed p. 98. The thesis chapter and the corresponding journal article are a single series.",
+      "comparability": "Same Cr32Co32Ni33.4Al0.8Ti1.8 (at.%), pre-anneal cold-rolled route, tensile direction and geometry. Three room-temperature tensile repeats per condition.",
+      "reference": "The authors use the severely cold-rolled sample as the before-anneal reference.",
+      "omissions": "The undoped comparison alloy is outside the composition-matched pool. The failure elongation column is used instead of the uniform elongation column."
+    }
+  ],
+  "screened_examples": [
+    {
+      "doi": "10.1016/j.jmrt.2023.02.066",
+      "status": "Excluded",
+      "reason": "Ni2CoFe already contributes to the existing development/replay artifacts."
+    },
+    {
+      "doi": "10.3390/ma19030502",
+      "status": "Excluded",
+      "reason": "Al0.4CrFe2Ni2 already appears in model development."
+    },
+    {
+      "doi": "10.3390/met15091037",
+      "status": "Excluded",
+      "reason": "A previous independent-feedback cohort included FeCoNiCrTi0.2; this follow-up does not reuse its measurements."
+    },
+    {
+      "doi": "10.3390/ma19122644",
+      "status": "Excluded",
+      "reason": "Ti(AlCrZrV) series already appears in project evidence and prior trajectories."
+    },
+    {
+      "doi": "10.3390/met12091537",
+      "status": "Excluded",
+      "reason": "The project's prior replay included FeCrMnNi process evidence."
+    },
+    {
+      "doi": "10.3390/met11060940",
+      "status": "Excluded",
+      "reason": "Al0.3CoCrFeNi already appears in prior cohort and protocol records."
+    },
+    {
+      "doi": "10.3390/met16101074",
+      "status": "Excluded",
+      "reason": "Reviewed in earlier project work and has only three reported tensile states."
+    },
+    {
+      "doi": "10.3390/ma18133167",
+      "status": "Excluded",
+      "reason": "The 316L series was used in an earlier project replay."
+    },
+    {
+      "doi": "10.3390/ma18051102",
+      "status": "Excluded",
+      "reason": "The prestrained 316L study already appears in prior project evaluation."
+    },
+    {
+      "doi": "10.3390/met16070792",
+      "status": "Excluded",
+      "reason": "The Ti–6Al–4V series was used in an earlier project replay."
+    },
+    {
+      "doi": "10.3390/ma16010001",
+      "status": "Excluded",
+      "reason": "The IN718 experimental series appears in prior project work."
+    },
+    {
+      "doi": "10.1002/adem.202400202",
+      "status": "Excluded",
+      "reason": "LPBF AlSi10Mg Table 3 does not assign each reading to the preheated or non-preheated batch; it also appears in earlier project screening."
+    },
+    {
+      "doi": "10.3390/ma19061174",
+      "status": "Excluded",
+      "reason": "Prior process evidence and unreliable or missing yield measurements for brittle laser-printed states."
+    },
+    {
+      "doi": "10.1016/j.heliyon.2025.e41791",
+      "status": "Excluded",
+      "reason": "Small-punch shear yield is outside the tensile-yield outcome definition; the study also appears in earlier project evidence."
+    },
+    {
+      "doi": "10.3390/e20090646",
+      "status": "Excluded",
+      "reason": "Kept outside the independent sample because the room-temperature rows have incomplete tabulated comparable measured endpoints and the paper is archived in previous work."
+    },
+    {
+      "doi": "10.62051/ijmsts.v5n5.03",
+      "status": "Excluded",
+      "reason": "Fe60Ni20V20 Table 2 has only three tensile recipes."
+    },
+    {
+      "doi": "10.1007/s12598-025-03585-4",
+      "status": "Excluded",
+      "reason": "Only three documented tensile recipes."
+    },
+    {
+      "doi": "10.3390/met12081311",
+      "status": "Excluded",
+      "reason": "Only three verified original compatible tensile recipes."
+    },
+    {
+      "doi": "10.3390/ma14206157",
+      "status": "Excluded",
+      "reason": "The additional candidate values are cited comparators; only three matched original measured recipes."
+    },
+    {
+      "doi": "10.3390/met15080854",
+      "status": "Excluded",
+      "reason": "Only three measured tensile temperatures per composition; no matching measured control was verified."
+    },
+    {
+      "doi": "10.1038/s43246-024-00450-2",
+      "status": "Excluded",
+      "reason": "Fewer than four exact yield estimates were verifiable in the accessible reports; plotted stress–strain curves alone were not digitized."
+    },
+    {
+      "doi": "10.1016/j.msea.2024.146512",
+      "status": "Excluded",
+      "reason": "The accessible original abstract and methods did not provide a four-recipe set of exact yield measurements."
+    },
+    {
+      "doi": "10.11868/j.issn.1001-4381.2022.000965",
+      "status": "Excluded",
+      "reason": "The comparable four-state plot does not provide all tabulated yield and elongation values; values were not digitized."
+    }
+  ]
+}

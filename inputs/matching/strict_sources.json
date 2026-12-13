@@ -1,0 +1,20 @@
+[
+  {
+    "dataset": "LPBF",
+    "doi": [
+      "10.1016/j.msea.2020.140474"
+    ],
+    "series": "lpbf-series:lpbf:xlsx:1933",
+    "left": "lpbf:xlsx:1933",
+    "right": "lpbf:xlsx:1934"
+  },
+  {
+    "dataset": "LPBF",
+    "doi": [
+      "10.1016/j.msea.2020.140474"
+    ],
+    "series": "lpbf-series:lpbf:xlsx:1933",
+    "left": "lpbf:xlsx:1934",
+    "right": "lpbf:xlsx:1933"
+  }
+]

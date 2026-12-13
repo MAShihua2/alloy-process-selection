@@ -1,0 +1,67 @@
+{
+  "frozen_inputs": [
+    "recipe_selection_shortfalls_2026-11-24_v1",
+    "recipe_selection_knowledge_2026-11-24_v2",
+    "independent_recipe_replay_2026-11-24_v1"
+  ],
+  "fixed": "Candidate pool, order, start, shared first trial, fitted models, and literature eligibility remain unchanged.",
+  "grid": {
+    "feedback_shrinkage": [
+      0.0,
+      1.0,
+      2.0,
+      4.0,
+      8.0,
+      16.0
+    ],
+    "latent_sd_per_endpoint": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0
+    ],
+    "literature_weights": {
+      "R5": [
+        0.0
+      ],
+      "R11": [
+        0.25,
+        0.5,
+        1.0,
+        2.0,
+        4.0
+      ]
+    },
+    "shortlist_bands": [
+      null,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "Zenodo_SD": [
+      1.0
+    ],
+    "grid_sizes": {
+      "Borg/R5": 1176,
+      "Borg/R11": 5880,
+      "Zenodo/R5": 24,
+      "Zenodo/R11": 120,
+      "LPBF/R5": 1176,
+      "LPBF/R11": 5880
+    }
+  },
+  "selection": "Group-weighted development optimal hits, then mean cumulative gain, then summed absolute log ratios to default SD, nonzero evidence weight and k+1, plus shortlist band (off = 0). Mean-priority results swap the first two criteria; both preserve grid order for exact ties.",
+  "independent": "Apply development-selected settings by data family without retuning. The five LPBF series and one Borg-family series are previously examined literature replays without matched evidence.",
+  "inference": "Retrospective development sweep. Development maxima are conditional on the tested data and grid. Paired source-bootstrap intervals are descriptive and do not adjust for selection. Combined summaries pool individual groups using settings chosen separately by dataset.",
+  "defaults_verified": {
+    "development_groups": 43,
+    "independent_groups": 6,
+    "archived_shortlist_choices": 258,
+    "archived_lpbf_parameter_choices": 1298
+  },
+  "script_sha256": "4cc5de782e31da7494d3ad8ec5924fc49febad405f8b2ecdfb86877ea5346dfa",
+  "reused_calibration_script_sha256": "0fa13637f5a03b54f23742147a6eb18add3d3e6d46e755019f167f59473588a4"
+}

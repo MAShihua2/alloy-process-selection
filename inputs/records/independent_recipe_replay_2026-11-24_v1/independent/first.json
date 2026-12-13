@@ -1,0 +1,70 @@
+{
+  "inputs_sha256": "43677cb501c4f3dd8cb45e75ceb2a26df93c30b57361638048ff3bf5862f29a0",
+  "groups": {
+    "LPBF/17-4PH-AM250": {
+      "start": "1040-NA",
+      "first": "930-H900",
+      "remaining": [
+        "930-H1025",
+        "930-H1150",
+        "1040-H1025",
+        "1040-H1150",
+        "1040-H900",
+        "1150-H1025",
+        "1150-H1150",
+        "1150-H900",
+        "930-NA",
+        "1150-NA"
+      ]
+    },
+    "LPBF/AlSi10Mg-SLM500": {
+      "start": "AB",
+      "first": "T5",
+      "remaining": [
+        "T6R",
+        "T6B"
+      ]
+    },
+    "LPBF/AlSi10Mg-RenAM500S": {
+      "start": "AB",
+      "first": "DA",
+      "remaining": [
+        "T6-ISQ",
+        "T6-ASTM"
+      ]
+    },
+    "LPBF/17-4PH-EOSM280": {
+      "start": "AB",
+      "first": "H900",
+      "remaining": [
+        "H1025",
+        "H1150",
+        "CA-H900",
+        "CA-H1025",
+        "CA-H1150",
+        "CA"
+      ]
+    },
+    "LPBF/TA15-EOSM280": {
+      "start": "AB",
+      "first": "HT1",
+      "remaining": [
+        "HT3",
+        "HT4",
+        "HT5",
+        "HT6"
+      ]
+    },
+    "Borg/CrCoNi-AlTi-anneal": {
+      "start": "CR",
+      "first": "A400",
+      "remaining": [
+        "A500",
+        "A600",
+        "A700",
+        "A800",
+        "A900"
+      ]
+    }
+  }
+}

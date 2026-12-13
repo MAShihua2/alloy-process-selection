@@ -1,0 +1,1915 @@
+{
+  "groups": {
+    "Borg/01": {
+      "source": "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13",
+      "states": [
+        "borg:631",
+        "borg:632",
+        "borg:633",
+        "borg:634"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1016/j.actamat.2017.03.069"
+    },
+    "Borg/02": {
+      "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+      "states": [
+        "borg:689",
+        "borg:690",
+        "borg:691"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1016/j.actamat.2016.06.063"
+    },
+    "Borg/03": {
+      "source": "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b",
+      "states": [
+        "borg:763",
+        "borg:764",
+        "borg:765"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1016/j.actamat.2018.12.015"
+    },
+    "Borg/04": {
+      "source": "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa",
+      "states": [
+        "borg:766",
+        "borg:767",
+        "borg:768"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1038/s41467-019-08460-2"
+    },
+    "Zenodo/01": {
+      "source": "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7",
+      "states": [
+        "POOL|a4333bd7|10",
+        "POOL|a4333bd7|11",
+        "zenodo:partial:21"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Engineering multi-scale B2 precipitation in a heterogeneous FCC based microstructure to enhance the mechanical properties of a Al0.5Co1.5CrFeNi1.5 high entropy alloy"
+    },
+    "Zenodo/02": {
+      "source": "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d",
+      "states": [
+        "POOL|c771dd22|31",
+        "POOL|c771dd22|32",
+        "POOL|c771dd22|33"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases"
+    },
+    "Zenodo/03": {
+      "source": "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e",
+      "states": [
+        "POOL|077533fc|34",
+        "POOL|077533fc|35",
+        "POOL|077533fc|36"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Fully Recrystallized Al0.5CoCrFeNi High-Entropy alloy Strengthened by nanoscale precipitates"
+    },
+    "Zenodo/04": {
+      "source": "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9",
+      "states": [
+        "POOL|c1a9370c|82",
+        "POOL|c1a9370c|83",
+        "POOL|c1a9370c|84",
+        "POOL|c1a9370c|85"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates"
+    },
+    "Zenodo/05": {
+      "source": "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5",
+      "states": [
+        "POOL|676608aa|99",
+        "POOL|676608aa|100",
+        "POOL|676608aa|101"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Nano-precipitates in severely deformed and low-temperature aged CoCrFeMnNi high-entropy alloy studied by synchrotorn small-angle x-ray scattering"
+    },
+    "Zenodo/06": {
+      "source": "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9",
+      "states": [
+        "POOL|f999ea17|108",
+        "POOL|f999ea17|109",
+        "POOL|f999ea17|110",
+        "POOL|f999ea17|111",
+        "POOL|f999ea17|112",
+        "POOL|f999ea17|113",
+        "POOL|f999ea17|114",
+        "POOL|f999ea17|115",
+        "POOL|f999ea17|116"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Investigation on effect of L12 and B2 phases"
+    },
+    "Zenodo/07": {
+      "source": "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43",
+      "states": [
+        "POOL|fbb154b5|118",
+        "POOL|fbb154b5|119",
+        "zenodo:partial:369",
+        "zenodo:partial:370"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Mechanical properties and microstructure evolution of lightweight"
+    },
+    "LPBF/01": {
+      "source": "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60",
+      "states": [
+        "lpbf:xlsx:457",
+        "lpbf:xlsx:458",
+        "lpbf:xlsx:459",
+        "lpbf:xlsx:460",
+        "lpbf:xlsx:461",
+        "lpbf:xlsx:462",
+        "lpbf:xlsx:463",
+        "lpbf:xlsx:464",
+        "lpbf:xlsx:465",
+        "lpbf:xlsx:466",
+        "lpbf:xlsx:467",
+        "lpbf:xlsx:468",
+        "lpbf:xlsx:469",
+        "lpbf:xlsx:470",
+        "lpbf:xlsx:471",
+        "lpbf:xlsx:472",
+        "lpbf:xlsx:473",
+        "lpbf:xlsx:474",
+        "lpbf:xlsx:475",
+        "lpbf:xlsx:476",
+        "lpbf:xlsx:477",
+        "lpbf:xlsx:478",
+        "lpbf:xlsx:479",
+        "lpbf:xlsx:480",
+        "lpbf:xlsx:481",
+        "lpbf:xlsx:482",
+        "lpbf:xlsx:483"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.jmatprotec.2018.11.006"
+    },
+    "LPBF/02": {
+      "source": "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2",
+      "states": [
+        "lpbf:xlsx:520",
+        "lpbf:xlsx:530",
+        "lpbf:xlsx:542",
+        "lpbf:xlsx:552",
+        "lpbf:xlsx:565",
+        "lpbf:xlsx:577"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1038/s41427-018-0018-5"
+    },
+    "LPBF/03": {
+      "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+      "states": [
+        "lpbf:xlsx:601",
+        "lpbf:xlsx:602",
+        "lpbf:xlsx:603",
+        "lpbf:xlsx:604",
+        "lpbf:xlsx:605",
+        "lpbf:xlsx:606"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.matdes.2020.108481"
+    },
+    "LPBF/04": {
+      "source": "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b",
+      "states": [
+        "lpbf:xlsx:607",
+        "lpbf:xlsx:608",
+        "lpbf:xlsx:609",
+        "lpbf:xlsx:610",
+        "lpbf:xlsx:611",
+        "lpbf:xlsx:612"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.matdes.2020.108481"
+    },
+    "LPBF/05": {
+      "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+      "states": [
+        "lpbf:xlsx:792",
+        "lpbf:xlsx:794",
+        "lpbf:xlsx:796",
+        "lpbf:xlsx:797",
+        "lpbf:xlsx:799",
+        "lpbf:xlsx:801",
+        "lpbf:xlsx:802",
+        "lpbf:xlsx:804",
+        "lpbf:xlsx:806",
+        "lpbf:xlsx:807",
+        "lpbf:xlsx:809",
+        "lpbf:xlsx:811",
+        "lpbf:xlsx:812",
+        "lpbf:xlsx:814",
+        "lpbf:xlsx:816",
+        "lpbf:xlsx:817",
+        "lpbf:xlsx:819",
+        "lpbf:xlsx:821"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/ma12142331"
+    },
+    "LPBF/06": {
+      "source": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+      "states": [
+        "lpbf:xlsx:822",
+        "lpbf:xlsx:824",
+        "lpbf:xlsx:826",
+        "lpbf:xlsx:827",
+        "lpbf:xlsx:829",
+        "lpbf:xlsx:831",
+        "lpbf:xlsx:832",
+        "lpbf:xlsx:834",
+        "lpbf:xlsx:836",
+        "lpbf:xlsx:837",
+        "lpbf:xlsx:839",
+        "lpbf:xlsx:841",
+        "lpbf:xlsx:842",
+        "lpbf:xlsx:844",
+        "lpbf:xlsx:846",
+        "lpbf:xlsx:847",
+        "lpbf:xlsx:849",
+        "lpbf:xlsx:851"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/ma12142331"
+    },
+    "LPBF/07": {
+      "source": "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a",
+      "states": [
+        "lpbf:xlsx:1033",
+        "lpbf:xlsx:1034",
+        "lpbf:xlsx:1035",
+        "lpbf:xlsx:1037",
+        "lpbf:xlsx:1038",
+        "lpbf:xlsx:1039",
+        "lpbf:xlsx:1040",
+        "lpbf:xlsx:1041"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.jallcom.2012.07.022"
+    },
+    "LPBF/08": {
+      "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+      "states": [
+        "lpbf:xlsx:1299",
+        "lpbf:xlsx:1300",
+        "lpbf:xlsx:1301",
+        "lpbf:xlsx:1302",
+        "lpbf:xlsx:1303",
+        "lpbf:xlsx:1304"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1007/s41230-018-8064-8"
+    },
+    "LPBF/09": {
+      "source": "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7",
+      "states": [
+        "lpbf:xlsx:1305",
+        "lpbf:xlsx:1306",
+        "lpbf:xlsx:1307",
+        "lpbf:xlsx:1308",
+        "lpbf:xlsx:1309",
+        "lpbf:xlsx:1310"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1007/s41230-018-8064-8"
+    },
+    "LPBF/10": {
+      "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+      "states": [
+        "lpbf:xlsx:1959",
+        "lpbf:xlsx:1961",
+        "lpbf:xlsx:1963"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.addma.2019.100995"
+    },
+    "LPBF/11": {
+      "source": "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf",
+      "states": [
+        "lpbf:xlsx:1960",
+        "lpbf:xlsx:1962",
+        "lpbf:xlsx:1964"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.addma.2019.100995"
+    },
+    "Zenodo/08": {
+      "source": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+      "states": [
+        "POOL|09920283|4",
+        "POOL|09920283|5",
+        "POOL|09920283|6",
+        "POOL|09920283|7"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit"
+    },
+    "Zenodo/09": {
+      "source": "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef",
+      "states": [
+        "POOL|5d1ac72d|15",
+        "POOL|5d1ac72d|16",
+        "POOL|5d1ac72d|17"
+      ],
+      "dataset": "Zenodo",
+      "paper": "Improving mechanical properties of an FCC high-entropy alloy by γ′ and B2 precipitates strengthening"
+    },
+    "LPBF/12": {
+      "source": "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a",
+      "states": [
+        "lpbf:xlsx:1925",
+        "lpbf:xlsx:1926",
+        "lpbf:xlsx:1927",
+        "lpbf:xlsx:1928",
+        "lpbf:xlsx:1929",
+        "lpbf:xlsx:1931",
+        "lpbf:xlsx:1932"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1016/j.jallcom.2019.152097"
+    },
+    "LPBF/13": {
+      "source": "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f",
+      "states": [
+        "rottler_ti64/as-built",
+        "rottler_ti64/475c",
+        "rottler_ti64/850c"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1007/s40964-025-01472-z"
+    },
+    "Borg/05": {
+      "source": "archive:10.3390/e21090833",
+      "states": [
+        "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled",
+        "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+        "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+        "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+        "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+        "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)"
+      ],
+      "dataset": "Borg",
+      "paper": "10.3390/e21090833"
+    },
+    "LPBF/14": {
+      "source": "archive:10.3390/cryst11101196",
+      "states": [
+        "Pereira2021-SLM-IN718-Y/As-built",
+        "Pereira2021-SLM-IN718-Y/TT0",
+        "Pereira2021-SLM-IN718-Y/TT1",
+        "Pereira2021-SLM-IN718-Y/TT2"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/cryst11101196"
+    },
+    "LPBF/15": {
+      "source": "archive:10.3390/cryst11101196",
+      "states": [
+        "Pereira2021-SLM-IN718-Z/As-built",
+        "Pereira2021-SLM-IN718-Z/TT0",
+        "Pereira2021-SLM-IN718-Z/TT1",
+        "Pereira2021-SLM-IN718-Z/TT2"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/cryst11101196"
+    },
+    "LPBF/16": {
+      "source": "archive:10.3390/jmmp6020030",
+      "states": [
+        "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+        "Sarafan2022-LPBF-316L-BD/As-built 240 W",
+        "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+        "Sarafan2022-LPBF-316L-BD/As-built 380 W"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/jmmp6020030"
+    },
+    "LPBF/17": {
+      "source": "archive:10.3390/met15070789",
+      "states": [
+        "Petrousek2025-316L-Z/IS–HT0 (as built)",
+        "Petrousek2025-316L-Z/IS–HT1",
+        "Petrousek2025-316L-Z/IS–HT2",
+        "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+        "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+        "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+        "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+        "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+        "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+        "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+        "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+        "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+        "Petrousek2025-316L-Z/HR + WQ 10%",
+        "Petrousek2025-316L-Z/HR + WQ 15%",
+        "Petrousek2025-316L-Z/HR + WQ 20%"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/met15070789"
+    },
+    "Borg/06": {
+      "source": "archive:10.1016/j.jmrt.2023.02.066",
+      "states": [
+        "Gu2023-Ni2CoFe-CR90/CR90",
+        "Gu2023-Ni2CoFe-CR90/A500",
+        "Gu2023-Ni2CoFe-CR90/A530",
+        "Gu2023-Ni2CoFe-CR90/A550",
+        "Gu2023-Ni2CoFe-CR90/A600",
+        "Gu2023-Ni2CoFe-CR90/A700",
+        "Gu2023-Ni2CoFe-CR90/A900"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1016/j.jmrt.2023.02.066"
+    },
+    "Borg/07": {
+      "source": "archive:10.1016/j.matchar.2024.114475",
+      "states": [
+        "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+        "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min",
+        "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+        "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+        "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1016/j.matchar.2024.114475"
+    },
+    "Zenodo/10": {
+      "source": "archive:hal:tel-04368934",
+      "states": [
+        "peyrouzet2022/ht850",
+        "peyrouzet2022/ht620",
+        "peyrouzet2022/ht750",
+        "peyrouzet2022/hip"
+      ],
+      "dataset": "Zenodo",
+      "paper": "hal:tel-04368934"
+    },
+    "Borg/08": {
+      "source": "archive:10.1038/s41598-020-63038-z",
+      "states": [
+        "Sunkari2020-CoCrFeNi2.1Nb0.2/CR",
+        "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+        "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+        "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A"
+      ],
+      "dataset": "Borg",
+      "paper": "10.1038/s41598-020-63038-z"
+    },
+    "Zenodo/11": {
+      "source": "archive:10.1038/s41598-020-61538-6",
+      "states": [
+        "Dasari2020-Al0.3CoFeNi/CRSA",
+        "Dasari2020-Al0.3CoFeNi/CRSA600",
+        "Dasari2020-Al0.3CoFeNi/CRSA700",
+        "Dasari2020-Al0.3CoFeNi/CR700"
+      ],
+      "dataset": "Zenodo",
+      "paper": "10.1038/s41598-020-61538-6"
+    },
+    "Zenodo/12": {
+      "source": "archive:10.1016/j.msea.2021.142558",
+      "states": [
+        "Lozinko2022-AlCoCrFeNi2.1/CR90",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-60min",
+        "Lozinko2022-AlCoCrFeNi2.1/A800-120min"
+      ],
+      "dataset": "Zenodo",
+      "paper": "10.1016/j.msea.2021.142558"
+    },
+    "LPBF/18": {
+      "source": "archive:10.3390/met14040440",
+      "states": [
+        "Heo2024-IN718-horizontal/AB",
+        "Heo2024-IN718-horizontal/HSA",
+        "Heo2024-IN718-horizontal/HA",
+        "Heo2024-IN718-horizontal/SA"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/met14040440"
+    },
+    "LPBF/19": {
+      "source": "archive:10.3390/met14040440",
+      "states": [
+        "Heo2024-IN718-vertical/AB",
+        "Heo2024-IN718-vertical/HSA",
+        "Heo2024-IN718-vertical/HA",
+        "Heo2024-IN718-vertical/SA"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/met14040440"
+    },
+    "LPBF/20": {
+      "source": "archive:10.3390/met15060684",
+      "states": [
+        "Efremenko2025-316L/AsB",
+        "Efremenko2025-316L/A900",
+        "Efremenko2025-316L/A1050",
+        "Efremenko2025-316L/A1200"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/met15060684"
+    },
+    "LPBF/21": {
+      "source": "archive:10.1007/s40195-025-01887-1",
+      "states": [
+        "Feng2025-TD/AB",
+        "Feng2025-TD/DA",
+        "Feng2025-TD/SA",
+        "Feng2025-TD/HA"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.1007/s40195-025-01887-1"
+    },
+    "LPBF/22": {
+      "source": "archive:10.3390/met10010021",
+      "states": [
+        "Zhao2020-before-erosion/AS",
+        "Zhao2020-before-erosion/A",
+        "Zhao2020-before-erosion/SA",
+        "Zhao2020-before-erosion/HSA"
+      ],
+      "dataset": "LPBF",
+      "paper": "10.3390/met10010021"
+    },
+    "Zenodo/13": {
+      "source": "archive:10.1016/j.msea.2019.138803",
+      "states": [
+        "zenodo:raw:333",
+        "zenodo:raw:334",
+        "zenodo:raw:335",
+        "zenodo:raw:336"
+      ],
+      "dataset": "Zenodo",
+      "paper": "10.1016/j.msea.2019.138803"
+    }
+  },
+  "states": {
+    "borg:631": {
+      "track": "frozen",
+      "signature": "eeb9db91a08ec8c75312e97358c264d6e6b2632a126af94aba9e3f803773bfda"
+    },
+    "borg:632": {
+      "track": "frozen",
+      "signature": "3cf12a3ae630787fe561c2381c573b07d50f71647165174102149cee8cba1da3"
+    },
+    "borg:633": {
+      "track": "frozen",
+      "signature": "faad71b24e6d63c7e0176a1709150ee0ea46a28413cbbfced8e6b6b8f1ca7eb4"
+    },
+    "borg:634": {
+      "track": "frozen",
+      "signature": "3a3270b46e0f67f64f092df9ef08b260146d52690519de6925eef5d1e7f43e05"
+    },
+    "borg:689": {
+      "track": "frozen",
+      "signature": "14fccc5d9080a5a7e2db3d16121a85c54928e6f28848c43d7da20e4763cac908"
+    },
+    "borg:690": {
+      "track": "frozen",
+      "signature": "a2eac2ca956179413232d26df950b672f9ee157e3870fd24d4e430e9c8b7d542"
+    },
+    "borg:691": {
+      "track": "frozen",
+      "signature": "b8018fe57b61f777649df62aac5ca73f4ff3eef423c1709dc8dc34571b4bf6d8"
+    },
+    "borg:763": {
+      "track": "frozen",
+      "signature": "033deb65aea18251bc3511579e060e87a4935829b87fc46ecc51539ec9192da1"
+    },
+    "borg:764": {
+      "track": "frozen",
+      "signature": "9926e9ef8592aa74545607dc9f63de50532ca92ab10689340c6cdff8ca4f0196"
+    },
+    "borg:765": {
+      "track": "frozen",
+      "signature": "7734900963a35ca30b7b258b175fbf018eda3296720dcf2581064600a26f977a"
+    },
+    "borg:766": {
+      "track": "frozen",
+      "signature": "a5d4316c8467b9cbca365dc4fe2c949beaf0075e8a4f9a97405607e04ac7b94f"
+    },
+    "borg:767": {
+      "track": "frozen",
+      "signature": "8977ceb2a573bc8dc23cd102a80b15de65dd91b6a19e3455981af098e5845c7c"
+    },
+    "borg:768": {
+      "track": "frozen",
+      "signature": "2b0df4d9f2b064569d578d0291931d02ee666c8e07e886216800976ab7c00d10"
+    },
+    "POOL|a4333bd7|10": {
+      "track": "frozen",
+      "signature": "6c3da254445bf3682c804060e615c7328b74a7b4a16b8c42a1d4f72d2d2fdb20"
+    },
+    "POOL|a4333bd7|11": {
+      "track": "frozen",
+      "signature": "9abfba816d847469c6c7c301ceb7cf13c62e33bfbc577d88774050e72539bd13"
+    },
+    "zenodo:partial:21": {
+      "track": "frozen",
+      "signature": "4aecec25406390f2c1fa87be35f778f2c3c852c21fc8cd7903ab84687e0faf90"
+    },
+    "POOL|c771dd22|31": {
+      "track": "frozen",
+      "signature": "fe85352e5dfe71014f2571b2a0be3d151f3399cbd90c74b746e107cb3072d443"
+    },
+    "POOL|c771dd22|32": {
+      "track": "frozen",
+      "signature": "1c78e093c9f57e7048f10cb5902d7ce0496bc03f6e6122a268fa507db8a77821"
+    },
+    "POOL|c771dd22|33": {
+      "track": "frozen",
+      "signature": "f0aabb1a4375d9f4e80dde248de4060f17f100045a03c2b224e85c3f16b66196"
+    },
+    "POOL|077533fc|34": {
+      "track": "frozen",
+      "signature": "c519e14cedc755191ba1a5e4982a16e25196193ad6398cfc71942aef74797a8d"
+    },
+    "POOL|077533fc|35": {
+      "track": "frozen",
+      "signature": "2a55c03cca5840d081984a93ad5d013a1273ce24deb652a3742c2fa3fd50b4c5"
+    },
+    "POOL|077533fc|36": {
+      "track": "frozen",
+      "signature": "64f5fbb4e8267e8df46ad546fdaf90bc6ed90d882bf958e86393ea051ab07b86"
+    },
+    "POOL|c1a9370c|82": {
+      "track": "frozen",
+      "signature": "673a4a1f5214fabea688a76e857970a45f4dc27dddb1cd0e30e10b2ca0e75b13"
+    },
+    "POOL|c1a9370c|83": {
+      "track": "frozen",
+      "signature": "1a27b27203df4c5a98284aabc405b68c684f07aa72e70680bba8be232aaed6dc"
+    },
+    "POOL|c1a9370c|84": {
+      "track": "frozen",
+      "signature": "482354daeca5d0b632fecbb71ddab7a701a67446c2b2afb836b984d12430c7f9"
+    },
+    "POOL|c1a9370c|85": {
+      "track": "frozen",
+      "signature": "4ce90cdf511860b23ee1b9b83fc963fdf46619e6d04df9fbdc5aba96ce155618"
+    },
+    "POOL|676608aa|99": {
+      "track": "frozen",
+      "signature": "4642c573df24a75331abe1edfe56fbbd06fae0b8d6ca227e8bd675f134dff862"
+    },
+    "POOL|676608aa|100": {
+      "track": "frozen",
+      "signature": "263cc66b376e0712c4a6d248cc0ca52b8f6039b2895c6a4110be15401863a5ee"
+    },
+    "POOL|676608aa|101": {
+      "track": "frozen",
+      "signature": "63f43506201e7d32a90b898b4bb51e1610c332b195ea762249608df4d987565f"
+    },
+    "POOL|f999ea17|108": {
+      "track": "frozen",
+      "signature": "823334d88af923fbc2ce475f67903bf325f574c5d64756b712a6c52f0a1dca92"
+    },
+    "POOL|f999ea17|109": {
+      "track": "frozen",
+      "signature": "c70b8c670ff00a8d99f7543bf4f8f57af66b0d16334afae67595f174d802f6e5"
+    },
+    "POOL|f999ea17|110": {
+      "track": "frozen",
+      "signature": "0e0ac7b510123137a8b110de0e12c9239dc2037b38eeecb1e496a99fe581c5bc"
+    },
+    "POOL|f999ea17|111": {
+      "track": "frozen",
+      "signature": "455b5cd6144a806423c5675e5c89d90723583d1e6b9b7e8c0ca3aa7be584df6b"
+    },
+    "POOL|f999ea17|112": {
+      "track": "frozen",
+      "signature": "5128ed753dcbdc6e0a21e7b615917dc3a0d68b43620009a56ec8b5d02b654a3f"
+    },
+    "POOL|f999ea17|113": {
+      "track": "frozen",
+      "signature": "0efd86655b1b1808c26ca05c45d655ef93abfd00a6bacd88c166586be9376bc9"
+    },
+    "POOL|f999ea17|114": {
+      "track": "frozen",
+      "signature": "17ad08034aa72bfdcef1adf7067ec87dd45f89718e76bc44bde182c446a21ab5"
+    },
+    "POOL|f999ea17|115": {
+      "track": "frozen",
+      "signature": "54e47208dfcf46d474384aa9f023e825491d2d001ebcfc76331e41216ff39f7b"
+    },
+    "POOL|f999ea17|116": {
+      "track": "frozen",
+      "signature": "67f8f1296471b181dfa693e1a6339855e12d86dcbce9c8f8cc1c98b002fc7545"
+    },
+    "POOL|fbb154b5|118": {
+      "track": "frozen",
+      "signature": "b1b8f7bcb03ff520ea34f8b7295add232b133ec3a1518a835308f88c119e3785"
+    },
+    "POOL|fbb154b5|119": {
+      "track": "frozen",
+      "signature": "aa753c4d0487b49ff8ecf37b3e0402f52b65cde3ea9ee375859fb6eef58ca1da"
+    },
+    "zenodo:partial:369": {
+      "track": "frozen",
+      "signature": "171dcf050f9a888295f0fdeb24e4a95f80f2d6e97c6615d70ccbc30ab5d99c5f"
+    },
+    "zenodo:partial:370": {
+      "track": "frozen",
+      "signature": "1b2277d1a27c6814f1034ee408e902fb17341c69147908b5780b8fe684108694"
+    },
+    "lpbf:xlsx:457": {
+      "track": "frozen",
+      "signature": "a85c03273d2ebba84a71c6f042e1d6289b9dc520e4c1259817ddd6013e136fe1"
+    },
+    "lpbf:xlsx:458": {
+      "track": "frozen",
+      "signature": "d973d9172ef88a48368c9e114c5fcb71e4f1792190f9a352673c237e3aa3b12f"
+    },
+    "lpbf:xlsx:459": {
+      "track": "frozen",
+      "signature": "0551054f12e959138d6bbef9bff6b7a6acb65399484ae1f2e236a7a70be14046"
+    },
+    "lpbf:xlsx:460": {
+      "track": "frozen",
+      "signature": "1788a6734d698abc714605f48399e18124ce0f57fcd96e491cd68374736262c3"
+    },
+    "lpbf:xlsx:461": {
+      "track": "frozen",
+      "signature": "388a9ce5630597902ab17f5918a4a0255ceb97df9b59a99b37ada7976d410cc6"
+    },
+    "lpbf:xlsx:462": {
+      "track": "frozen",
+      "signature": "09942b9109e80bbfc94897a79bde029f5b445235ef568d2776c7b0ad8fb224ed"
+    },
+    "lpbf:xlsx:463": {
+      "track": "frozen",
+      "signature": "ea13964ee22ac7c45e3dad15ec8b13e978391ebfb308d436a74fbd96a35e58fd"
+    },
+    "lpbf:xlsx:464": {
+      "track": "frozen",
+      "signature": "51b46945d3b1f1d173c27b371653dabf1ed58671eeebf01c36de1e6dea567a10"
+    },
+    "lpbf:xlsx:465": {
+      "track": "frozen",
+      "signature": "7ef1a6a21100d55346786507c14cada77f5d5c5b571ac195eb2d3e30e456ee86"
+    },
+    "lpbf:xlsx:466": {
+      "track": "frozen",
+      "signature": "e9c03c35be11f2f57030343d4f3dd33a82a1a7274685d198d17056f885883f57"
+    },
+    "lpbf:xlsx:467": {
+      "track": "frozen",
+      "signature": "9926fab4c0737ba394de2450271a67ef5b44423815fa130e088bf347c07dafbb"
+    },
+    "lpbf:xlsx:468": {
+      "track": "frozen",
+      "signature": "9a55d79d1384b504b4dd5f6071c3162b83ac5e333b0351f1b2c40f8e3d9a3b75"
+    },
+    "lpbf:xlsx:469": {
+      "track": "frozen",
+      "signature": "89a006d12b959d5054ea3f37c3fd5137435e3b99a5b12d844f0c6f6e8028b01e"
+    },
+    "lpbf:xlsx:470": {
+      "track": "frozen",
+      "signature": "d1a46cd3bf767972ba2052679d605eb43e4c2aa184914befc0c773da30914d53"
+    },
+    "lpbf:xlsx:471": {
+      "track": "frozen",
+      "signature": "96e3a270336aa6411557aed25b7140b1daa609aafa01c8f44314471bdd971751"
+    },
+    "lpbf:xlsx:472": {
+      "track": "frozen",
+      "signature": "94ba4168836c72cdfdd91b0cb5ed567547685269a5cdd4e485cfec06dcb555f3"
+    },
+    "lpbf:xlsx:473": {
+      "track": "frozen",
+      "signature": "da9f2cd9d81d9af4616b6b2c0c81307c367e7fc55091488f7340a4eafb713dc2"
+    },
+    "lpbf:xlsx:474": {
+      "track": "frozen",
+      "signature": "f8c827c08dbaad4bc4e97d639219a33084ad699e53135ae7cfbc09d67b12fa05"
+    },
+    "lpbf:xlsx:475": {
+      "track": "frozen",
+      "signature": "e3daef74ddbd7238b31b425561f3227a5dc5288c13b08cd88df215f7b7d9c3d6"
+    },
+    "lpbf:xlsx:476": {
+      "track": "frozen",
+      "signature": "7d17bba9734ae0214e7a43d43abc122c79c3f464176dd412b47afe0bf239a3fc"
+    },
+    "lpbf:xlsx:477": {
+      "track": "frozen",
+      "signature": "bf2dac1fa5c9cc005e15619cf71930e6a910425c5b8cb21995eedc6387b84634"
+    },
+    "lpbf:xlsx:478": {
+      "track": "frozen",
+      "signature": "2b84a14cf639560a80f9dc6a2832c5e7f86273377985f6310ab5e03c64bc8a16"
+    },
+    "lpbf:xlsx:479": {
+      "track": "frozen",
+      "signature": "18494f4bf5bc0494d4da8a5b9a9409679f325c1026454eacbff92e4327c336b8"
+    },
+    "lpbf:xlsx:480": {
+      "track": "frozen",
+      "signature": "1fda85c03492e6b9abe0a9f5c8130c43159266c68ac7b24d964905b280e56ae7"
+    },
+    "lpbf:xlsx:481": {
+      "track": "frozen",
+      "signature": "fee8254786ec3645eb56a1c38bacae3289adead340e0939213034456e2cc3aa1"
+    },
+    "lpbf:xlsx:482": {
+      "track": "frozen",
+      "signature": "8743eed68fff696a8da642ad5a7b1370d902b01ee33cb95e7e753ad7921f0503"
+    },
+    "lpbf:xlsx:483": {
+      "track": "frozen",
+      "signature": "1592b15a516fd984180a631e299ce16203a077d5fc13804d6d57a2a3b904d129"
+    },
+    "lpbf:xlsx:520": {
+      "track": "frozen",
+      "signature": "a1c92ec85db8b423895100dbc78defd798dbccbce3ef2c3e7a95289b29efa9d9"
+    },
+    "lpbf:xlsx:530": {
+      "track": "frozen",
+      "signature": "650adb9ea86a470079724e7e2429002b7218b977be772021eefd6d5ee8a81ac9"
+    },
+    "lpbf:xlsx:542": {
+      "track": "frozen",
+      "signature": "67a26f977d5e1c2edaeddebebcf67d863444e4a92adc41d9c3b5a010cd8aca81"
+    },
+    "lpbf:xlsx:552": {
+      "track": "frozen",
+      "signature": "fca267950953c8177494c2388d38c561efb192e9d548ac997389901853638d61"
+    },
+    "lpbf:xlsx:565": {
+      "track": "frozen",
+      "signature": "7858fa744bee8a2761b77b6f004cf61fc8751b2800682f6f4a996baee77765b4"
+    },
+    "lpbf:xlsx:577": {
+      "track": "frozen",
+      "signature": "60a2a08774c68da48d1e3590aa6d82061a7408b6f9433c34e4ad8c7ebcfd09f4"
+    },
+    "lpbf:xlsx:601": {
+      "track": "frozen",
+      "signature": "5e4c6127a92bacf75b24a5bf94b743bdeaea213e6c1b71073ad1e23d6d58b53d"
+    },
+    "lpbf:xlsx:602": {
+      "track": "frozen",
+      "signature": "84b3dd51fe7a07e9c0ebf2ecdef2e24a5ff43bd8fb0b9649b2bf64c798807a05"
+    },
+    "lpbf:xlsx:603": {
+      "track": "frozen",
+      "signature": "7e00f7ab6518276214743989b83fbba56602971e1a7cde11ec3dc901fd648dc0"
+    },
+    "lpbf:xlsx:604": {
+      "track": "frozen",
+      "signature": "f5f66bf0dee552366f800af327a8b3e39ed2659e89bef4a3b2e4737522ee4ee1"
+    },
+    "lpbf:xlsx:605": {
+      "track": "frozen",
+      "signature": "0d59c1c8ebfcf0b63601faa0f456bd5578bb9d4138aa4b7d4e489032672a2cd7"
+    },
+    "lpbf:xlsx:606": {
+      "track": "frozen",
+      "signature": "23b46e80cee7f3ea2cb82e434267e06406aad5878d154ed7da5f5c1d38c38325"
+    },
+    "lpbf:xlsx:607": {
+      "track": "frozen",
+      "signature": "75133e9150282a7f3bffe7c4ee3ada9e6fe4b974b1801e3c28e0cbcfb1f6feb5"
+    },
+    "lpbf:xlsx:608": {
+      "track": "frozen",
+      "signature": "ff17e00d8dfa9ade32cbb82fd58cb707d0cf89dce2658c86156c6a89c0230cd6"
+    },
+    "lpbf:xlsx:609": {
+      "track": "frozen",
+      "signature": "3a9618170367b1e1994824c3ab1693eed8210204f473197e1a8a3e7c4af21cdf"
+    },
+    "lpbf:xlsx:610": {
+      "track": "frozen",
+      "signature": "f0269227c70c704f9b4282ad8e27dd2feccf05bf3cb5ba17ae2490fdc785efe7"
+    },
+    "lpbf:xlsx:611": {
+      "track": "frozen",
+      "signature": "735c1b127c2eeead72f4da5a21f38e8f93d125c00d8490e3278223c086dff2aa"
+    },
+    "lpbf:xlsx:612": {
+      "track": "frozen",
+      "signature": "93dac703f24489437603459590805296ab986367e7a55c56b96eb7cd63e34ec3"
+    },
+    "lpbf:xlsx:792": {
+      "track": "frozen",
+      "signature": "2d850314c00770cfd1b8dea72e8dcb667e1508c412948b5c562c0315bdef04d0"
+    },
+    "lpbf:xlsx:794": {
+      "track": "frozen",
+      "signature": "bbad8ff9155376c10f107ab265eb494928fa556ce6e472124d3995e81b750ed3"
+    },
+    "lpbf:xlsx:796": {
+      "track": "frozen",
+      "signature": "26e098b8231e92112bbae28acbae15aba9a629780f850f4bf96fd2abaf90efe2"
+    },
+    "lpbf:xlsx:797": {
+      "track": "frozen",
+      "signature": "0a58bddec1d1337db18475097a34757d3537d44d3f50d8b1e3ff9e2be2ac235a"
+    },
+    "lpbf:xlsx:799": {
+      "track": "frozen",
+      "signature": "769dea934df9db0f1baa4225623d20179d4b21c9034e66f3838dad5d1ba9c041"
+    },
+    "lpbf:xlsx:801": {
+      "track": "frozen",
+      "signature": "954bd97f990bc9de680f5fa8479504dec173e7186c876c9becf38835d1689434"
+    },
+    "lpbf:xlsx:802": {
+      "track": "frozen",
+      "signature": "5c47e816284bc6d7911d010678279d27dc8a5d020a8ec14af4cc5d05add3ba16"
+    },
+    "lpbf:xlsx:804": {
+      "track": "frozen",
+      "signature": "39d86b6bbbc896bf567b8fb19bfd73128e5098bfc38269c489a0f64f31d6d2f5"
+    },
+    "lpbf:xlsx:806": {
+      "track": "frozen",
+      "signature": "585c57a3ea733bb2049ed1f85a9a962ca39f765843a1a7f800de38a0630979ec"
+    },
+    "lpbf:xlsx:807": {
+      "track": "frozen",
+      "signature": "a30c496f2b7eefa833154e17454f65a3a35b5e79014d978caf904444b38d9169"
+    },
+    "lpbf:xlsx:809": {
+      "track": "frozen",
+      "signature": "6bb70fe7ae2359a0cc0eeba3aeaacd4f4d0d80b9644432bc4be29b21f5a0b107"
+    },
+    "lpbf:xlsx:811": {
+      "track": "frozen",
+      "signature": "6862293e1fdffb69a3a190e11126743b0dd4791bba2f49f8f4ea1048cff826b3"
+    },
+    "lpbf:xlsx:812": {
+      "track": "frozen",
+      "signature": "9714aa8aa93377ee2a194d1a386c5eb9e2b787e95bf4f3bdc35c117de93b4d05"
+    },
+    "lpbf:xlsx:814": {
+      "track": "frozen",
+      "signature": "de8c8f8661c84be8f0597fbcec8554b62e118eb84517f230b765f7cf1b5c279a"
+    },
+    "lpbf:xlsx:816": {
+      "track": "frozen",
+      "signature": "906909fc584cd0b295dd5ab3ed2cbd7eaeb9cc90e952381ffefb27cc29598033"
+    },
+    "lpbf:xlsx:817": {
+      "track": "frozen",
+      "signature": "e9c83407defa9ee025619e151e7ef5eb36363bb863c624b2a5d72fe412165a6c"
+    },
+    "lpbf:xlsx:819": {
+      "track": "frozen",
+      "signature": "0549524c953d0a2bb8a20460b924b6a24862f8c03eba5fc66afc16269be70f0c"
+    },
+    "lpbf:xlsx:821": {
+      "track": "frozen",
+      "signature": "fd536987e509a9801f8936074559f8dcca101a709976454dbbfe28e72b502774"
+    },
+    "lpbf:xlsx:822": {
+      "track": "frozen",
+      "signature": "c1a79db521c249f721da31647f4af247bb8b94e550ba23efdbb1261704533efe"
+    },
+    "lpbf:xlsx:824": {
+      "track": "frozen",
+      "signature": "08a94d3cbfa67aea65bd4a74318e900941889794aeb3e4cb61b6b9d4aca71cfe"
+    },
+    "lpbf:xlsx:826": {
+      "track": "frozen",
+      "signature": "8a0b0f1b87f3f5f71c21babe1f557b17a31ef1b16c836b2208176f389b3f3c0b"
+    },
+    "lpbf:xlsx:827": {
+      "track": "frozen",
+      "signature": "4603ab4b265f6b0ccd7ff060d53ad68c051a09a567d9df7c93d80c25ec92f304"
+    },
+    "lpbf:xlsx:829": {
+      "track": "frozen",
+      "signature": "d8a4dec5ca9ac391a3e75dbd4fc4ad60db40d1977c6348d5997361d9cb590d8e"
+    },
+    "lpbf:xlsx:831": {
+      "track": "frozen",
+      "signature": "4a6925675163a92bd8592047b4f6dbdfbbbfccdfd3a5d9534ed5857316120f88"
+    },
+    "lpbf:xlsx:832": {
+      "track": "frozen",
+      "signature": "92ca5a3ca1b9f39da81545cb4878f38b167e8abf3135a45d3bf6ed0a50c78052"
+    },
+    "lpbf:xlsx:834": {
+      "track": "frozen",
+      "signature": "3a7f05b6af7413c9e6f9364c449ceed5bd84983ae94b6ff550020ac912fbfe84"
+    },
+    "lpbf:xlsx:836": {
+      "track": "frozen",
+      "signature": "cae128cba3c8f45513d0c4afb3d0773321f55acbb06bf4c2cffa4d42cf4b04b3"
+    },
+    "lpbf:xlsx:837": {
+      "track": "frozen",
+      "signature": "a8cc1beaec0bab6e97e71faac0733060a1acd81957dc1bd6918b6884577d13bc"
+    },
+    "lpbf:xlsx:839": {
+      "track": "frozen",
+      "signature": "a72a4ab19f45dc4da90b322066c251cc77da8058a220fffd3d92d55af2f52b8c"
+    },
+    "lpbf:xlsx:841": {
+      "track": "frozen",
+      "signature": "e9672175c99931eb894199214afabb670e815be3d390122ee87fa5ae4c386c0d"
+    },
+    "lpbf:xlsx:842": {
+      "track": "frozen",
+      "signature": "287ce0d505d3548214ebf0815ab4df7937720a3ee4eab51a5bd17555d9123ab0"
+    },
+    "lpbf:xlsx:844": {
+      "track": "frozen",
+      "signature": "7e47c137f9ba425ccd818ffe8058ec213c21a80f7592246d425c37a0949dca57"
+    },
+    "lpbf:xlsx:846": {
+      "track": "frozen",
+      "signature": "e19efeeec0a2b4e82aa4617b19740af42160544c2aa58d8a1d5f1ad40cdf98c8"
+    },
+    "lpbf:xlsx:847": {
+      "track": "frozen",
+      "signature": "537f18de26d6eb2578a0d6e104437b6703fcc31a2af000c5c867bb02068f4bf8"
+    },
+    "lpbf:xlsx:849": {
+      "track": "frozen",
+      "signature": "8a1f8c8afd9774f00e735b0dd77b1ab1b6ab63470dfa96aef1f0c2355413a1c5"
+    },
+    "lpbf:xlsx:851": {
+      "track": "frozen",
+      "signature": "93d073fbe223d1897b4b81062afdf795fefe490148b2692762deb505020df5a1"
+    },
+    "lpbf:xlsx:1033": {
+      "track": "frozen",
+      "signature": "30eb97c2ab9210eb965ce6076b7d76702633a8bdd8383d57405b8dbfb033376a"
+    },
+    "lpbf:xlsx:1034": {
+      "track": "frozen",
+      "signature": "0007e4648d11203b95517eabfe09a6b672030ec7c84b8b4389a16fdb271f79dc"
+    },
+    "lpbf:xlsx:1035": {
+      "track": "frozen",
+      "signature": "e41d82b2630d90ee611346f0a2621bb01301134c0ffabfe0e851aabbcc2658b0"
+    },
+    "lpbf:xlsx:1037": {
+      "track": "frozen",
+      "signature": "cd7379064e9d153f3c3d954de8c1cd4f4418f7cd7e738781d4aff03c4ff675a4"
+    },
+    "lpbf:xlsx:1038": {
+      "track": "frozen",
+      "signature": "ba1471c94f1dfba8f34e890e87f8ba3d4018a17ba5b5ea4812e4f49d71f41681"
+    },
+    "lpbf:xlsx:1039": {
+      "track": "frozen",
+      "signature": "5a062be09456e0879dae809f8c8be5c223ceb52f151ef5ff0b9de13fda561333"
+    },
+    "lpbf:xlsx:1040": {
+      "track": "frozen",
+      "signature": "15b4330d0406802121539fc3bcaab5f0c2b6707432d32584d7908b81be6cc0b4"
+    },
+    "lpbf:xlsx:1041": {
+      "track": "frozen",
+      "signature": "8503dddc2e9184211cf7ac877d45b1413ce7c161da52c1635f116989237f7236"
+    },
+    "lpbf:xlsx:1299": {
+      "track": "frozen",
+      "signature": "bf8c5aaab4c1afd76b03cc9be44f1a1a12ea9c3e812a763c8cd8c432f6ab1d6f"
+    },
+    "lpbf:xlsx:1300": {
+      "track": "frozen",
+      "signature": "d26f571c533bb610d48f65cb2e50ce71791a23feea28a9371a2ad738afeb3603"
+    },
+    "lpbf:xlsx:1301": {
+      "track": "frozen",
+      "signature": "e340b814156dfae55cbe93a1ba836e477129e145e7d58dc47ef9aac6aef3ac88"
+    },
+    "lpbf:xlsx:1302": {
+      "track": "frozen",
+      "signature": "aca95dd2dd8206dd11a2c4cc97a28fe5e2fb56d84e6b3fe922c8a30c3626c2fd"
+    },
+    "lpbf:xlsx:1303": {
+      "track": "frozen",
+      "signature": "a975692895ae97794f3ec8567008fd6a3be0a2289830b2690dcb6b1496e323b8"
+    },
+    "lpbf:xlsx:1304": {
+      "track": "frozen",
+      "signature": "3cef0a4f1fc69affef999d88dd798f84580df6714e4294a9f09aa7fa9c679e7a"
+    },
+    "lpbf:xlsx:1305": {
+      "track": "frozen",
+      "signature": "5cbcdc043bb0262c77bd72978892aacc38a4b97596ab2fd82e8eaa5b52d06f0a"
+    },
+    "lpbf:xlsx:1306": {
+      "track": "frozen",
+      "signature": "83120575e3b02afe8f450cf218cf06aab1d3640a314b07ec6bd337e7adae90a1"
+    },
+    "lpbf:xlsx:1307": {
+      "track": "frozen",
+      "signature": "901ee7e615e0b66b74202b7f6de10b21e7d11b849794f77180821a4f72859ab7"
+    },
+    "lpbf:xlsx:1308": {
+      "track": "frozen",
+      "signature": "616a7c7d197ee135595046d8dbd2c9c97df6e12979311fc6e729e5a1e2b2a455"
+    },
+    "lpbf:xlsx:1309": {
+      "track": "frozen",
+      "signature": "d8387ec2a78287f0ebe643f1c1098324409b49717fb0b3f506dfe17c707b53e1"
+    },
+    "lpbf:xlsx:1310": {
+      "track": "frozen",
+      "signature": "a2645087be03017f0b3111e5742572cfbc90f38bf8b1d0aaaadd17778b371b77"
+    },
+    "lpbf:xlsx:1959": {
+      "track": "frozen",
+      "signature": "49f385e731c4085ff5efd357faa06ddc924c8c2ecf458e953d2dffc278b717da"
+    },
+    "lpbf:xlsx:1961": {
+      "track": "frozen",
+      "signature": "69a592e3e79d6e6bdfbf41a66c857bd167ce592c8c32c36e5c835a409fe86031"
+    },
+    "lpbf:xlsx:1963": {
+      "track": "frozen",
+      "signature": "5ee35f41c281651a7635a81fa1b3df73e8e7f50fbbc350345f20eafda4aec057"
+    },
+    "lpbf:xlsx:1960": {
+      "track": "frozen",
+      "signature": "567182e9d792edeed27454ddafd0b4b1ebc750b36b8dea06f2c0800b15074d6f"
+    },
+    "lpbf:xlsx:1962": {
+      "track": "frozen",
+      "signature": "b05683710e6bb58f749efa3512936d35cdcaffd62e41fc1a34dc2d9d6faa3179"
+    },
+    "lpbf:xlsx:1964": {
+      "track": "frozen",
+      "signature": "5d9b6330bd3a9c18799a7b1d3d96d7ac5236e5415dcf8ad9685812f327107569"
+    },
+    "POOL|09920283|4": {
+      "track": "frozen",
+      "signature": "4e601b0b34d164d26811dac7609a66873a7528959c3fc9ea299dd910d5eff080"
+    },
+    "POOL|09920283|5": {
+      "track": "frozen",
+      "signature": "58be786c2149c0c90215e1fbfd5d76c10dbf8eff9d1d2fe2774bfe658542cb2a"
+    },
+    "POOL|09920283|6": {
+      "track": "frozen",
+      "signature": "e704e62f4466f566b809b4d192963cc5433e72c706811330c014d3dae3d74858"
+    },
+    "POOL|09920283|7": {
+      "track": "frozen",
+      "signature": "3fc0075f79a9adef8964c43f44d29ca76c523757a8270ff6772fd1871c542942"
+    },
+    "POOL|5d1ac72d|15": {
+      "track": "frozen",
+      "signature": "45fce342a31de4c9bab6559ac474bfd77c5ce6b863facaaf1a3fba133fce923c"
+    },
+    "POOL|5d1ac72d|16": {
+      "track": "frozen",
+      "signature": "da12b3d6f4370bd83e414b62e39cab95015e711bc9f01eac25de7b28487322e4"
+    },
+    "POOL|5d1ac72d|17": {
+      "track": "frozen",
+      "signature": "dd452bec9561f119d3ba90a98657b2acf44c7517d3d5b961cfb1fefd2751954c"
+    },
+    "lpbf:xlsx:1925": {
+      "track": "frozen",
+      "signature": "deee975993d6a520c0cf62144c44dfd7ffdbf701acb4110ec5f6e234f88d7a41"
+    },
+    "lpbf:xlsx:1926": {
+      "track": "frozen",
+      "signature": "d1b10870567f98d67c4ef1cff05059e7d5ada79e8970990be229286eefde60ae"
+    },
+    "lpbf:xlsx:1927": {
+      "track": "frozen",
+      "signature": "41261ff4fd74696981ab736370a6bc4b3a10bc678129ce789ac3873a0845ebca"
+    },
+    "lpbf:xlsx:1928": {
+      "track": "frozen",
+      "signature": "07925d0e5e40f8ef5857321efd10ea0bdb53b3de197fe2f42b99750a4e01d5a3"
+    },
+    "lpbf:xlsx:1929": {
+      "track": "frozen",
+      "signature": "ec3525c222b376f16ff1a2104e45a1a2352d4c710ade3f96d216057036b5469e"
+    },
+    "lpbf:xlsx:1931": {
+      "track": "frozen",
+      "signature": "8a339021eda7cb61a1d46974dc6357a6705d7e3010cf96fbc17da769d54f7099"
+    },
+    "lpbf:xlsx:1932": {
+      "track": "frozen",
+      "signature": "f50a28d1d0b8f1819d700f020a81409134124fb18610060ec7190e86feb9a666"
+    },
+    "rottler_ti64/as-built": {
+      "track": "frozen",
+      "signature": "96929246072d9c1f6a9c81a8701224fe1301295c72c330ceaf912d8006175599"
+    },
+    "rottler_ti64/475c": {
+      "track": "frozen",
+      "signature": "91d09a5fd9c7d8bd3e548730f07fead228d50da0869786c33fa402358f0c6ac1"
+    },
+    "rottler_ti64/850c": {
+      "track": "frozen",
+      "signature": "7b052357cfd03a92387eb750ffb26be49e51c071d7cf78e8eb361334123c4adc"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled": {
+      "track": "archive",
+      "signature": "f6e759c3520e591ab2dfbee2fdf98d5a25744455182a0be413c05556b14d20aa"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)": {
+      "track": "archive",
+      "signature": "c7fca4e63bb247dbdcda13b0dd0a71d1f47a2607bd0a668588ce31166fa50e14"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)": {
+      "track": "archive",
+      "signature": "be881385c9818fd690b1996e764724ee3fdc4e59d5f304911194fb11a873e448"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)": {
+      "track": "archive",
+      "signature": "8ab63490caff973940e104c20b7963953da6fdd5f52615670e72baf02eb397e5"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)": {
+      "track": "archive",
+      "signature": "c5c81fa699244e4b2ba91de8f9789c93c67301047a8e3aea31b94a6ad95e24ba"
+    },
+    "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)": {
+      "track": "archive",
+      "signature": "61f5963c4fb60345c5d94db983a3138d6403d3b7cb70780b9e6bbb3168cfe105"
+    },
+    "Pereira2021-SLM-IN718-Y/As-built": {
+      "track": "archive",
+      "signature": "fc3b16247c2fc3c6887e01ef849c978063d1ea99d8bec07fd055a7decb5b10e3"
+    },
+    "Pereira2021-SLM-IN718-Y/TT0": {
+      "track": "archive",
+      "signature": "12950f9532d90e05717509f5bd7229671d4fd96d3b591bf30fff9c63c945e5a4"
+    },
+    "Pereira2021-SLM-IN718-Y/TT1": {
+      "track": "archive",
+      "signature": "cc2a53a25a6b033856ad4413b36c3a973b0d01a916381d31d244ff5cbdd8ee4d"
+    },
+    "Pereira2021-SLM-IN718-Y/TT2": {
+      "track": "archive",
+      "signature": "4562071e7638b612bd59ad019422c2d0813940ef7a50d9a24348629befd2ef02"
+    },
+    "Pereira2021-SLM-IN718-Z/As-built": {
+      "track": "archive",
+      "signature": "fc3b16247c2fc3c6887e01ef849c978063d1ea99d8bec07fd055a7decb5b10e3"
+    },
+    "Pereira2021-SLM-IN718-Z/TT0": {
+      "track": "archive",
+      "signature": "12950f9532d90e05717509f5bd7229671d4fd96d3b591bf30fff9c63c945e5a4"
+    },
+    "Pereira2021-SLM-IN718-Z/TT1": {
+      "track": "archive",
+      "signature": "cc2a53a25a6b033856ad4413b36c3a973b0d01a916381d31d244ff5cbdd8ee4d"
+    },
+    "Pereira2021-SLM-IN718-Z/TT2": {
+      "track": "archive",
+      "signature": "4562071e7638b612bd59ad019422c2d0813940ef7a50d9a24348629befd2ef02"
+    },
+    "Sarafan2022-LPBF-316L-BD/As-built 160 W": {
+      "track": "archive",
+      "signature": "a0437ea8a5d7e25a2f698c570236693a6d4bde35dc5becd89ca719ce3893e653"
+    },
+    "Sarafan2022-LPBF-316L-BD/As-built 240 W": {
+      "track": "archive",
+      "signature": "10deaa4a01a687a63993a439da1580d4dc73346787210e6d7317bb6b25295404"
+    },
+    "Sarafan2022-LPBF-316L-BD/As-built 320 W": {
+      "track": "archive",
+      "signature": "a1c32abb49701414a8db558fd47bb272a508d0d442fb646aba066ae2cf4265b1"
+    },
+    "Sarafan2022-LPBF-316L-BD/As-built 380 W": {
+      "track": "archive",
+      "signature": "cea70db57b0f63f76f9af93dd67ca019329ddda8318789a3c940aefe557a8185"
+    },
+    "Petrousek2025-316L-Z/IS–HT0 (as built)": {
+      "track": "archive",
+      "signature": "8cd6db44f2f1a915979034bd8a6e74ce027aff66a3455b9c26c0c09d046c58c3"
+    },
+    "Petrousek2025-316L-Z/IS–HT1": {
+      "track": "archive",
+      "signature": "8a1b31ebcc232c171f76fc93b80bb3f2c9de5912ec0d880897bcd2ccbd6dfadc"
+    },
+    "Petrousek2025-316L-Z/IS–HT2": {
+      "track": "archive",
+      "signature": "231ea024c60ff18aeb4f1c257dcd7ab42ac9b8c2d1ca929d1d6bf10720dd3a81"
+    },
+    "Petrousek2025-316L-Z/IS–HT0–AR 10%": {
+      "track": "archive",
+      "signature": "a65b2f29d8de52dfc1e1736238def7c46dd9c0b4acd69218c4abc3296684552e"
+    },
+    "Petrousek2025-316L-Z/IS–HT0–AR 15%": {
+      "track": "archive",
+      "signature": "9f82836efe9779aa0cf3022cb5e7fe624e7c7dbd97d74d5bde2bf36865dae0e0"
+    },
+    "Petrousek2025-316L-Z/IS–HT0–AR 20%": {
+      "track": "archive",
+      "signature": "ab0c0cbbfc603e2c5c7e19d5e48583abc474e66e271a851a030980c80c491d26"
+    },
+    "Petrousek2025-316L-Z/HT2 − AC + AR 10%": {
+      "track": "archive",
+      "signature": "b809186321f4a2630a0498196e7394c9b5aa3f4efc46aa0faf0962108c65004e"
+    },
+    "Petrousek2025-316L-Z/HT2 − AC + AR 15%": {
+      "track": "archive",
+      "signature": "f566f1b308ff5a672e5cd0d71a19ace750cdf3416e8bcf44c6ff8ad77ebedfa8"
+    },
+    "Petrousek2025-316L-Z/HT2 − AC + AR 20%": {
+      "track": "archive",
+      "signature": "8f5334714a73e19b49e04253e8dc9136c33555a2a550c75a21601f087fd0dae6"
+    },
+    "Petrousek2025-316L-Z/HT2 − WQ + AR 10%": {
+      "track": "archive",
+      "signature": "bd91dd20e1c358bfbaf6f20d2a445ac9cb2f16e1d1124e00335ba9b5dea9060e"
+    },
+    "Petrousek2025-316L-Z/HT2 − WQ + AR 15%": {
+      "track": "archive",
+      "signature": "e0dfd5a38ff0316d9e747acdcdec625e48a219c916f84283e7fd3e8cce57a356"
+    },
+    "Petrousek2025-316L-Z/HT2 − WQ + AR 20%": {
+      "track": "archive",
+      "signature": "ac2de0652776cb80b2701a8e9e3f6e63917e46ff155facffe151f51b649da476"
+    },
+    "Petrousek2025-316L-Z/HR + WQ 10%": {
+      "track": "archive",
+      "signature": "895a8dff84c0aa77f2b83fe0da31e4c6fa227054119b1ebeedf6f7c3ff4d45d6"
+    },
+    "Petrousek2025-316L-Z/HR + WQ 15%": {
+      "track": "archive",
+      "signature": "51be2b278b9a35fc036621e1c2d325596f32b162abb6d34c04ba040494b1bab4"
+    },
+    "Petrousek2025-316L-Z/HR + WQ 20%": {
+      "track": "archive",
+      "signature": "d0186ea1360f91da4557ff6be9d8f80b40e776f1e3e3a65e4e6cae1abc2c486f"
+    },
+    "Gu2023-Ni2CoFe-CR90/CR90": {
+      "track": "archive",
+      "signature": "73fa8789675f36a0c711f4e3a200ecc2d974b58e3da42d0a2cdedd18721a9a3f"
+    },
+    "Gu2023-Ni2CoFe-CR90/A500": {
+      "track": "archive",
+      "signature": "ce9598924bfa4bba3e2092866a02c463eed65d169b54ab63ef3f0637d96df37b"
+    },
+    "Gu2023-Ni2CoFe-CR90/A530": {
+      "track": "archive",
+      "signature": "d6fe7c63ece9b402778f43774523576efda055edd69896eb34040488543dba23"
+    },
+    "Gu2023-Ni2CoFe-CR90/A550": {
+      "track": "archive",
+      "signature": "8b8ddfafad39b44d7b7da4dcb5ed699b1e6c4342359359bb08d529ad5adca16a"
+    },
+    "Gu2023-Ni2CoFe-CR90/A600": {
+      "track": "archive",
+      "signature": "d8978aa31b5f4aed69d8f8706f29942b0c315cb36c073dc30d12ac6966f00091"
+    },
+    "Gu2023-Ni2CoFe-CR90/A700": {
+      "track": "archive",
+      "signature": "564b5f64b77fd4a48347ee83ae68c925208439cabec73ad85802910a96b0fc65"
+    },
+    "Gu2023-Ni2CoFe-CR90/A900": {
+      "track": "archive",
+      "signature": "318786291f3466c5e3f8513bf3c7eed5e5e11756313b087a817441174a381883"
+    },
+    "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%": {
+      "track": "archive",
+      "signature": "99d8cb93bd19f80c43b33ff13de257f52522b2cdb314681198a4fa91e3032df1"
+    },
+    "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min": {
+      "track": "archive",
+      "signature": "25b80f91320308fc82e73194935878dab1dd5d04427e0c09d53af87ee9efc42b"
+    },
+    "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min": {
+      "track": "archive",
+      "signature": "3369b1ff87f139b5a817d17c60edb6d1ff4f27bc35f88468ac5fee126ce77354"
+    },
+    "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min": {
+      "track": "archive",
+      "signature": "a28a6a4a5270dd9a1e1179975a7db98e14b0d4c7de26d9bee5cc4ffa02225239"
+    },
+    "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h": {
+      "track": "archive",
+      "signature": "7d2c75182ae70cd446d67480745aec2d2e79e5cf796453c86b3e0ab08dc848d3"
+    },
+    "peyrouzet2022/ht850": {
+      "track": "archive",
+      "signature": "a295d0d47b17b19b4a5bbded1c42ebed5b8f217ab205ffc0f7c0b1c0ed805845"
+    },
+    "peyrouzet2022/ht620": {
+      "track": "archive",
+      "signature": "929c371286fb6a48c7fced7651f94bdb8615012e4d566a65762e9fcb5be2e73d"
+    },
+    "peyrouzet2022/ht750": {
+      "track": "archive",
+      "signature": "39553076e9d5b74e13be203e88f42d6d02a9f0879ab0c5e059f5fc48ab24def7"
+    },
+    "peyrouzet2022/hip": {
+      "track": "archive",
+      "signature": "f27346714c4bea7120f2b6b5f012745ba7e92662091d993cc416854605391c23"
+    },
+    "Sunkari2020-CoCrFeNi2.1Nb0.2/CR": {
+      "track": "archive",
+      "signature": "2d29d1d601475089c5004909f17ff4cb1390043a44a8ec148307d98f0f5caaf3"
+    },
+    "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo": {
+      "track": "archive",
+      "signature": "37592dd68503600ea7576df5cd34c051b0f9c68aa8ffdf02021d300d827687ae"
+    },
+    "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A": {
+      "track": "archive",
+      "signature": "dea89aa458a3391f79fb0b8d9cd916dab780eca186a43acca1f6050f6baef770"
+    },
+    "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A": {
+      "track": "archive",
+      "signature": "73673906eafd88cc8cb7ddbdc3fd18c4a7139e71450b66c88f4fee52c48a779a"
+    },
+    "Dasari2020-Al0.3CoFeNi/CRSA": {
+      "track": "archive",
+      "signature": "07f2c291a08864d0dea41b35a72449d434109d32168581dabdbd5f21d9c2362a"
+    },
+    "Dasari2020-Al0.3CoFeNi/CRSA600": {
+      "track": "archive",
+      "signature": "f3b738e9c0a2b134a3102e5d949c6969c5f003c162713dcc4ea43ce87ea08105"
+    },
+    "Dasari2020-Al0.3CoFeNi/CRSA700": {
+      "track": "archive",
+      "signature": "3d6040f70e55d557247be78f337016a474a89cd7356daa23b2908d32389af016"
+    },
+    "Dasari2020-Al0.3CoFeNi/CR700": {
+      "track": "archive",
+      "signature": "ccc0c6d6f60c753167339be2c83e3b6129f27ce72bc1408d41bc7776e75e325a"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/CR90": {
+      "track": "archive",
+      "signature": "63816eebf838b63e06b2cec3ab0e15b63520332d422000a3be7079ff5188ce6c"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min": {
+      "track": "archive",
+      "signature": "3d57b4cef3349356363208966d2db6cbc1c86eefeffa7b1908734fa3c620480e"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-5min": {
+      "track": "archive",
+      "signature": "656a5393003b910fd0e5ee265e3387acca51e66525fbefa2095de9ad9955c395"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-10min": {
+      "track": "archive",
+      "signature": "6083438148398e09e3c508c1a7972e43e6fe8ea54c657a0f08dbf244f79a6a4a"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-30min": {
+      "track": "archive",
+      "signature": "479e0764df2e974c48f173fdee493802db028299d9bba8b9b699bf5604b68e35"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-60min": {
+      "track": "archive",
+      "signature": "6bac9fe62420632ae379292ef8db6c3724934cbc8a76046581f0fb9560c203bf"
+    },
+    "Lozinko2022-AlCoCrFeNi2.1/A800-120min": {
+      "track": "archive",
+      "signature": "d11a7de300bcb656c9c1da462dc938c0ed2999a826603afb4c9882f6f250b724"
+    },
+    "Heo2024-IN718-horizontal/AB": {
+      "track": "archive",
+      "signature": "10a85939e7f63cd6f358e304afab15bf476f567b9bc3bf3c0e8009e2af261e09"
+    },
+    "Heo2024-IN718-horizontal/HSA": {
+      "track": "archive",
+      "signature": "11fd1616a1f71efb693baacfb0828691374a3f3ec15115f406eb38ed996e353c"
+    },
+    "Heo2024-IN718-horizontal/HA": {
+      "track": "archive",
+      "signature": "b33be4e7c5b3a9d17f755de429b484788895b7b9204c01eb262e2dcca4228bee"
+    },
+    "Heo2024-IN718-horizontal/SA": {
+      "track": "archive",
+      "signature": "4212869bebb68faf4730811b0d1089091512ccd9390a2d7fd98da3bd3edad65a"
+    },
+    "Heo2024-IN718-vertical/AB": {
+      "track": "archive",
+      "signature": "e211694fdf672418b286b7728534571d1ac47226c16ef48c78c1a1ad64b80289"
+    },
+    "Heo2024-IN718-vertical/HSA": {
+      "track": "archive",
+      "signature": "438480a6bec3847d07492b929f22b81530cb2ce88b907c85de189faadaca2806"
+    },
+    "Heo2024-IN718-vertical/HA": {
+      "track": "archive",
+      "signature": "b7a4e6e3be4b5b4b7f747d91c934e5d896828bf8d2c47c7973c5f7af7d4e0ce6"
+    },
+    "Heo2024-IN718-vertical/SA": {
+      "track": "archive",
+      "signature": "c627b3c8bd2391a9e7510f0aa81c1fc6d912cc5e6f3905a5257d14846e595818"
+    },
+    "Efremenko2025-316L/AsB": {
+      "track": "archive",
+      "signature": "48b887791ba861698c2927dc8d8b95983d6d04ed43f4d8231487765ab4d9baff"
+    },
+    "Efremenko2025-316L/A900": {
+      "track": "archive",
+      "signature": "ea081d49a556afb3798eae2238d5acf7444c9180722e89155fac8ae16b9c2d6e"
+    },
+    "Efremenko2025-316L/A1050": {
+      "track": "archive",
+      "signature": "4bf542c7273f402e7b4eb5501bd910829715f8394ec1e03415613a821951b9b4"
+    },
+    "Efremenko2025-316L/A1200": {
+      "track": "archive",
+      "signature": "c656d43be678f6aa4e398205dd9bdf81660cfbec0ef3257ebbbffbc4b8d5b361"
+    },
+    "Feng2025-TD/AB": {
+      "track": "archive",
+      "signature": "afb642a76aca536d6753709306f03ef85eb907e3ba54e0569d79b4514e7251ea"
+    },
+    "Feng2025-TD/DA": {
+      "track": "archive",
+      "signature": "75462502d0651107645f0429d1735825934ee8c1cb2ab1cf11aa7b0a6ea75b83"
+    },
+    "Feng2025-TD/SA": {
+      "track": "archive",
+      "signature": "04485ada8259deeef50b593c23234130c219651753e57f04632dfb54ac21994b"
+    },
+    "Feng2025-TD/HA": {
+      "track": "archive",
+      "signature": "cf8cc92017e24ccf6625bb033910fe735c48e2c49c62ab1fa6b71f5e814c0b34"
+    },
+    "Zhao2020-before-erosion/AS": {
+      "track": "archive",
+      "signature": "131a6d6e580c10b47fc31ad537fce339925c4c4f3019ce93d47884d449075075"
+    },
+    "Zhao2020-before-erosion/A": {
+      "track": "archive",
+      "signature": "1fd720bf9bed51596fd9818c5d4c8e90cb4915ae1f435151bfe70fea5db0768d"
+    },
+    "Zhao2020-before-erosion/SA": {
+      "track": "archive",
+      "signature": "1dff97d0d66ea8bf0b6ec1c5340471fd4e75887114edf68450b26f2366ed3527"
+    },
+    "Zhao2020-before-erosion/HSA": {
+      "track": "archive",
+      "signature": "6fe9b88b380bfccf2bbe71969d39c6253e73fae75c37618f18bbb6c7133deee4"
+    },
+    "zenodo:raw:333": {
+      "track": "archive",
+      "signature": "5babad08c4dc18441ed073687c78e069bf59e0fdb0a96a58aa4d2e626425c077"
+    },
+    "zenodo:raw:334": {
+      "track": "archive",
+      "signature": "af3ddf69137b257a5bc663f942643510abed1c49f1907610c49fc572a1c5e56f"
+    },
+    "zenodo:raw:335": {
+      "track": "archive",
+      "signature": "47d89e8439a92958c1509fffb181bad34e67478eaa9d7813fba17d3b9a3d4461"
+    },
+    "zenodo:raw:336": {
+      "track": "archive",
+      "signature": "898e01ecf345d0193e2116e6600c588aaebf5c0126b1338ec63e41d3ceff6a03"
+    }
+  },
+  "excluded_signatures": {
+    "Borg": {
+      "component-ea3702113079077498b266877f02ca39649436099c65f38848d3c2325f19cf13": [
+        "3a3270b46e0f67f64f092df9ef08b260146d52690519de6925eef5d1e7f43e05",
+        "3cf12a3ae630787fe561c2381c573b07d50f71647165174102149cee8cba1da3",
+        "eeb9db91a08ec8c75312e97358c264d6e6b2632a126af94aba9e3f803773bfda",
+        "faad71b24e6d63c7e0176a1709150ee0ea46a28413cbbfced8e6b6b8f1ca7eb4"
+      ],
+      "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d": [
+        "11d3598b49d80b24d0b0bb5820d47448c033212271a919f166b4bfdd8b23e5b5",
+        "14fccc5d9080a5a7e2db3d16121a85c54928e6f28848c43d7da20e4763cac908",
+        "a2eac2ca956179413232d26df950b672f9ee157e3870fd24d4e430e9c8b7d542",
+        "b8018fe57b61f777649df62aac5ca73f4ff3eef423c1709dc8dc34571b4bf6d8"
+      ],
+      "component-e312002527106d0c7e1f0e8122ac99c41ca1cc890fdb23479c7fb043896acd9b": [
+        "033deb65aea18251bc3511579e060e87a4935829b87fc46ecc51539ec9192da1",
+        "7734900963a35ca30b7b258b175fbf018eda3296720dcf2581064600a26f977a",
+        "9926e9ef8592aa74545607dc9f63de50532ca92ab10689340c6cdff8ca4f0196"
+      ],
+      "component-df1c283abc6d1d0a65f6432ad842492514f47418835d4e292429318584e339aa": [
+        "2b0df4d9f2b064569d578d0291931d02ee666c8e07e886216800976ab7c00d10",
+        "8977ceb2a573bc8dc23cd102a80b15de65dd91b6a19e3455981af098e5845c7c",
+        "a5d4316c8467b9cbca365dc4fe2c949beaf0075e8a4f9a97405607e04ac7b94f"
+      ],
+      "archive:10.3390/e21090833": [
+        "61f5963c4fb60345c5d94db983a3138d6403d3b7cb70780b9e6bbb3168cfe105",
+        "8ab63490caff973940e104c20b7963953da6fdd5f52615670e72baf02eb397e5",
+        "be881385c9818fd690b1996e764724ee3fdc4e59d5f304911194fb11a873e448",
+        "c5c81fa699244e4b2ba91de8f9789c93c67301047a8e3aea31b94a6ad95e24ba",
+        "c7fca4e63bb247dbdcda13b0dd0a71d1f47a2607bd0a668588ce31166fa50e14",
+        "f6e759c3520e591ab2dfbee2fdf98d5a25744455182a0be413c05556b14d20aa"
+      ],
+      "archive:10.1016/j.jmrt.2023.02.066": [
+        "318786291f3466c5e3f8513bf3c7eed5e5e11756313b087a817441174a381883",
+        "564b5f64b77fd4a48347ee83ae68c925208439cabec73ad85802910a96b0fc65",
+        "73fa8789675f36a0c711f4e3a200ecc2d974b58e3da42d0a2cdedd18721a9a3f",
+        "8b8ddfafad39b44d7b7da4dcb5ed699b1e6c4342359359bb08d529ad5adca16a",
+        "ce9598924bfa4bba3e2092866a02c463eed65d169b54ab63ef3f0637d96df37b",
+        "d6fe7c63ece9b402778f43774523576efda055edd69896eb34040488543dba23",
+        "d8978aa31b5f4aed69d8f8706f29942b0c315cb36c073dc30d12ac6966f00091"
+      ],
+      "archive:10.1016/j.matchar.2024.114475": [
+        "25b80f91320308fc82e73194935878dab1dd5d04427e0c09d53af87ee9efc42b",
+        "3369b1ff87f139b5a817d17c60edb6d1ff4f27bc35f88468ac5fee126ce77354",
+        "7d2c75182ae70cd446d67480745aec2d2e79e5cf796453c86b3e0ab08dc848d3",
+        "99d8cb93bd19f80c43b33ff13de257f52522b2cdb314681198a4fa91e3032df1",
+        "a28a6a4a5270dd9a1e1179975a7db98e14b0d4c7de26d9bee5cc4ffa02225239"
+      ],
+      "archive:10.1038/s41598-020-63038-z": [
+        "2d29d1d601475089c5004909f17ff4cb1390043a44a8ec148307d98f0f5caaf3",
+        "37592dd68503600ea7576df5cd34c051b0f9c68aa8ffdf02021d300d827687ae",
+        "73673906eafd88cc8cb7ddbdc3fd18c4a7139e71450b66c88f4fee52c48a779a",
+        "dea89aa458a3391f79fb0b8d9cd916dab780eca186a43acca1f6050f6baef770"
+      ]
+    },
+    "Zenodo": {
+      "component-84dc707c9d640e2165d0c48c59e29cb7ab6f9bccd7c5aac12bd72dbbaf8b00c7": [
+        "4aecec25406390f2c1fa87be35f778f2c3c852c21fc8cd7903ab84687e0faf90",
+        "6c3da254445bf3682c804060e615c7328b74a7b4a16b8c42a1d4f72d2d2fdb20",
+        "9abfba816d847469c6c7c301ceb7cf13c62e33bfbc577d88774050e72539bd13",
+        "d8ad7f71d48ed20d0d513814279590d0c3f6abc978472b98bb4501d907c0eea4"
+      ],
+      "component-471074b040acd552aab3317b842c8e49c52cde4de9e6ef4e87b8cb836455613d": [
+        "1c78e093c9f57e7048f10cb5902d7ce0496bc03f6e6122a268fa507db8a77821",
+        "f0aabb1a4375d9f4e80dde248de4060f17f100045a03c2b224e85c3f16b66196",
+        "fe85352e5dfe71014f2571b2a0be3d151f3399cbd90c74b746e107cb3072d443"
+      ],
+      "component-e4d0e1fd97fbacf5558d330c883fb52312cfcad758b8b61e761756868e67266e": [
+        "2a55c03cca5840d081984a93ad5d013a1273ce24deb652a3742c2fa3fd50b4c5",
+        "64f5fbb4e8267e8df46ad546fdaf90bc6ed90d882bf958e86393ea051ab07b86",
+        "c519e14cedc755191ba1a5e4982a16e25196193ad6398cfc71942aef74797a8d"
+      ],
+      "component-7889e392ae2afff2b16c22e4160922f304bc13c585a9bbefcea4c4862f17a5c9": [
+        "1a27b27203df4c5a98284aabc405b68c684f07aa72e70680bba8be232aaed6dc",
+        "482354daeca5d0b632fecbb71ddab7a701a67446c2b2afb836b984d12430c7f9",
+        "4ce90cdf511860b23ee1b9b83fc963fdf46619e6d04df9fbdc5aba96ce155618",
+        "673a4a1f5214fabea688a76e857970a45f4dc27dddb1cd0e30e10b2ca0e75b13"
+      ],
+      "component-0352acd52241ff84d60022545d27464478ba2e0b86507701e6ee49a16dca05b5": [
+        "263cc66b376e0712c4a6d248cc0ca52b8f6039b2895c6a4110be15401863a5ee",
+        "4642c573df24a75331abe1edfe56fbbd06fae0b8d6ca227e8bd675f134dff862",
+        "63f43506201e7d32a90b898b4bb51e1610c332b195ea762249608df4d987565f"
+      ],
+      "component-c028b35e6aa8972c6651dac2ac0f9cbc99cf42b8e9a7e33ec73bc912825a5cb9": [
+        "0e0ac7b510123137a8b110de0e12c9239dc2037b38eeecb1e496a99fe581c5bc",
+        "0efd86655b1b1808c26ca05c45d655ef93abfd00a6bacd88c166586be9376bc9",
+        "17ad08034aa72bfdcef1adf7067ec87dd45f89718e76bc44bde182c446a21ab5",
+        "455b5cd6144a806423c5675e5c89d90723583d1e6b9b7e8c0ca3aa7be584df6b",
+        "5128ed753dcbdc6e0a21e7b615917dc3a0d68b43620009a56ec8b5d02b654a3f",
+        "54e47208dfcf46d474384aa9f023e825491d2d001ebcfc76331e41216ff39f7b",
+        "67f8f1296471b181dfa693e1a6339855e12d86dcbce9c8f8cc1c98b002fc7545",
+        "823334d88af923fbc2ce475f67903bf325f574c5d64756b712a6c52f0a1dca92",
+        "c70b8c670ff00a8d99f7543bf4f8f57af66b0d16334afae67595f174d802f6e5"
+      ],
+      "component-a0af1b7a91330d904f6ce69d9cf07d0c3c0d844fdd412e7243010f452c88cd43": [
+        "171dcf050f9a888295f0fdeb24e4a95f80f2d6e97c6615d70ccbc30ab5d99c5f",
+        "1b2277d1a27c6814f1034ee408e902fb17341c69147908b5780b8fe684108694",
+        "aa753c4d0487b49ff8ecf37b3e0402f52b65cde3ea9ee375859fb6eef58ca1da",
+        "b1b8f7bcb03ff520ea34f8b7295add232b133ec3a1518a835308f88c119e3785"
+      ],
+      "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0": [
+        "3fc0075f79a9adef8964c43f44d29ca76c523757a8270ff6772fd1871c542942",
+        "4e601b0b34d164d26811dac7609a66873a7528959c3fc9ea299dd910d5eff080",
+        "58be786c2149c0c90215e1fbfd5d76c10dbf8eff9d1d2fe2774bfe658542cb2a",
+        "e704e62f4466f566b809b4d192963cc5433e72c706811330c014d3dae3d74858"
+      ],
+      "component-3f03369fffac9cf79132d797020ba68f1e8b8ea89aa71b629430438dab77efef": [
+        "45fce342a31de4c9bab6559ac474bfd77c5ce6b863facaaf1a3fba133fce923c",
+        "da12b3d6f4370bd83e414b62e39cab95015e711bc9f01eac25de7b28487322e4",
+        "dd452bec9561f119d3ba90a98657b2acf44c7517d3d5b961cfb1fefd2751954c"
+      ],
+      "archive:hal:tel-04368934": [
+        "2da8005a00a55a9e9eb2db7e0be44bc80db423e5689c8d23fd1795c3f6cfad85",
+        "39553076e9d5b74e13be203e88f42d6d02a9f0879ab0c5e059f5fc48ab24def7",
+        "5f585b77506f67dcd21cb39ab7e02a2e8603efde6ca6e77e006ce9e0c78d17f4",
+        "929c371286fb6a48c7fced7651f94bdb8615012e4d566a65762e9fcb5be2e73d",
+        "92eab8f634baa0810cbf361a84d27754d6f09f884c1451a58247a54f5f89f124",
+        "a295d0d47b17b19b4a5bbded1c42ebed5b8f217ab205ffc0f7c0b1c0ed805845",
+        "b7471af9c50831cfe2117917329e83231dde14ec3e1c44ccd761d90d018f5d47",
+        "f27346714c4bea7120f2b6b5f012745ba7e92662091d993cc416854605391c23"
+      ],
+      "archive:10.1038/s41598-020-61538-6": [
+        "07f2c291a08864d0dea41b35a72449d434109d32168581dabdbd5f21d9c2362a",
+        "3d6040f70e55d557247be78f337016a474a89cd7356daa23b2908d32389af016",
+        "ccc0c6d6f60c753167339be2c83e3b6129f27ce72bc1408d41bc7776e75e325a",
+        "f3b738e9c0a2b134a3102e5d949c6969c5f003c162713dcc4ea43ce87ea08105"
+      ],
+      "archive:10.1016/j.msea.2021.142558": [
+        "3d57b4cef3349356363208966d2db6cbc1c86eefeffa7b1908734fa3c620480e",
+        "479e0764df2e974c48f173fdee493802db028299d9bba8b9b699bf5604b68e35",
+        "6083438148398e09e3c508c1a7972e43e6fe8ea54c657a0f08dbf244f79a6a4a",
+        "63816eebf838b63e06b2cec3ab0e15b63520332d422000a3be7079ff5188ce6c",
+        "656a5393003b910fd0e5ee265e3387acca51e66525fbefa2095de9ad9955c395",
+        "6bac9fe62420632ae379292ef8db6c3724934cbc8a76046581f0fb9560c203bf",
+        "d11a7de300bcb656c9c1da462dc938c0ed2999a826603afb4c9882f6f250b724"
+      ],
+      "archive:10.1016/j.msea.2019.138803": [
+        "47d89e8439a92958c1509fffb181bad34e67478eaa9d7813fba17d3b9a3d4461",
+        "5babad08c4dc18441ed073687c78e069bf59e0fdb0a96a58aa4d2e626425c077",
+        "898e01ecf345d0193e2116e6600c588aaebf5c0126b1338ec63e41d3ceff6a03",
+        "af3ddf69137b257a5bc663f942643510abed1c49f1907610c49fc572a1c5e56f"
+      ]
+    },
+    "LPBF": {
+      "component-9798f3e05630860e9864fa052d0cc65d463bf3a8ce0c6ca4fc31e2af53303f60": [
+        "0551054f12e959138d6bbef9bff6b7a6acb65399484ae1f2e236a7a70be14046",
+        "09942b9109e80bbfc94897a79bde029f5b445235ef568d2776c7b0ad8fb224ed",
+        "1592b15a516fd984180a631e299ce16203a077d5fc13804d6d57a2a3b904d129",
+        "1788a6734d698abc714605f48399e18124ce0f57fcd96e491cd68374736262c3",
+        "18494f4bf5bc0494d4da8a5b9a9409679f325c1026454eacbff92e4327c336b8",
+        "1fda85c03492e6b9abe0a9f5c8130c43159266c68ac7b24d964905b280e56ae7",
+        "2b84a14cf639560a80f9dc6a2832c5e7f86273377985f6310ab5e03c64bc8a16",
+        "388a9ce5630597902ab17f5918a4a0255ceb97df9b59a99b37ada7976d410cc6",
+        "51b46945d3b1f1d173c27b371653dabf1ed58671eeebf01c36de1e6dea567a10",
+        "7d17bba9734ae0214e7a43d43abc122c79c3f464176dd412b47afe0bf239a3fc",
+        "7ef1a6a21100d55346786507c14cada77f5d5c5b571ac195eb2d3e30e456ee86",
+        "8743eed68fff696a8da642ad5a7b1370d902b01ee33cb95e7e753ad7921f0503",
+        "89a006d12b959d5054ea3f37c3fd5137435e3b99a5b12d844f0c6f6e8028b01e",
+        "94ba4168836c72cdfdd91b0cb5ed567547685269a5cdd4e485cfec06dcb555f3",
+        "96e3a270336aa6411557aed25b7140b1daa609aafa01c8f44314471bdd971751",
+        "9926fab4c0737ba394de2450271a67ef5b44423815fa130e088bf347c07dafbb",
+        "9a55d79d1384b504b4dd5f6071c3162b83ac5e333b0351f1b2c40f8e3d9a3b75",
+        "a85c03273d2ebba84a71c6f042e1d6289b9dc520e4c1259817ddd6013e136fe1",
+        "bf2dac1fa5c9cc005e15619cf71930e6a910425c5b8cb21995eedc6387b84634",
+        "d1a46cd3bf767972ba2052679d605eb43e4c2aa184914befc0c773da30914d53",
+        "d973d9172ef88a48368c9e114c5fcb71e4f1792190f9a352673c237e3aa3b12f",
+        "da9f2cd9d81d9af4616b6b2c0c81307c367e7fc55091488f7340a4eafb713dc2",
+        "e3daef74ddbd7238b31b425561f3227a5dc5288c13b08cd88df215f7b7d9c3d6",
+        "e9c03c35be11f2f57030343d4f3dd33a82a1a7274685d198d17056f885883f57",
+        "ea13964ee22ac7c45e3dad15ec8b13e978391ebfb308d436a74fbd96a35e58fd",
+        "f8c827c08dbaad4bc4e97d639219a33084ad699e53135ae7cfbc09d67b12fa05",
+        "fee8254786ec3645eb56a1c38bacae3289adead340e0939213034456e2cc3aa1"
+      ],
+      "component-f2418bdf5aacb5ac1da5b9b09b6b0f0225f720ccfb923c516b40c19843a915d2": [
+        "60a2a08774c68da48d1e3590aa6d82061a7408b6f9433c34e4ad8c7ebcfd09f4",
+        "650adb9ea86a470079724e7e2429002b7218b977be772021eefd6d5ee8a81ac9",
+        "67a26f977d5e1c2edaeddebebcf67d863444e4a92adc41d9c3b5a010cd8aca81",
+        "7858fa744bee8a2761b77b6f004cf61fc8751b2800682f6f4a996baee77765b4",
+        "a1c92ec85db8b423895100dbc78defd798dbccbce3ef2c3e7a95289b29efa9d9",
+        "fca267950953c8177494c2388d38c561efb192e9d548ac997389901853638d61"
+      ],
+      "component-7ebc445efc7bb1e9298a2d0d561b4735ce9b266ef64ed952da328eded474f91b": [
+        "0d59c1c8ebfcf0b63601faa0f456bd5578bb9d4138aa4b7d4e489032672a2cd7",
+        "23b46e80cee7f3ea2cb82e434267e06406aad5878d154ed7da5f5c1d38c38325",
+        "3a9618170367b1e1994824c3ab1693eed8210204f473197e1a8a3e7c4af21cdf",
+        "5e4c6127a92bacf75b24a5bf94b743bdeaea213e6c1b71073ad1e23d6d58b53d",
+        "735c1b127c2eeead72f4da5a21f38e8f93d125c00d8490e3278223c086dff2aa",
+        "75133e9150282a7f3bffe7c4ee3ada9e6fe4b974b1801e3c28e0cbcfb1f6feb5",
+        "7e00f7ab6518276214743989b83fbba56602971e1a7cde11ec3dc901fd648dc0",
+        "84b3dd51fe7a07e9c0ebf2ecdef2e24a5ff43bd8fb0b9649b2bf64c798807a05",
+        "93dac703f24489437603459590805296ab986367e7a55c56b96eb7cd63e34ec3",
+        "f0269227c70c704f9b4282ad8e27dd2feccf05bf3cb5ba17ae2490fdc785efe7",
+        "f5f66bf0dee552366f800af327a8b3e39ed2659e89bef4a3b2e4737522ee4ee1",
+        "ff17e00d8dfa9ade32cbb82fd58cb707d0cf89dce2658c86156c6a89c0230cd6"
+      ],
+      "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce": [
+        "0549524c953d0a2bb8a20460b924b6a24862f8c03eba5fc66afc16269be70f0c",
+        "08a94d3cbfa67aea65bd4a74318e900941889794aeb3e4cb61b6b9d4aca71cfe",
+        "0a58bddec1d1337db18475097a34757d3537d44d3f50d8b1e3ff9e2be2ac235a",
+        "26e098b8231e92112bbae28acbae15aba9a629780f850f4bf96fd2abaf90efe2",
+        "287ce0d505d3548214ebf0815ab4df7937720a3ee4eab51a5bd17555d9123ab0",
+        "2d850314c00770cfd1b8dea72e8dcb667e1508c412948b5c562c0315bdef04d0",
+        "39d86b6bbbc896bf567b8fb19bfd73128e5098bfc38269c489a0f64f31d6d2f5",
+        "3a7f05b6af7413c9e6f9364c449ceed5bd84983ae94b6ff550020ac912fbfe84",
+        "4603ab4b265f6b0ccd7ff060d53ad68c051a09a567d9df7c93d80c25ec92f304",
+        "4a6925675163a92bd8592047b4f6dbdfbbbfccdfd3a5d9534ed5857316120f88",
+        "537f18de26d6eb2578a0d6e104437b6703fcc31a2af000c5c867bb02068f4bf8",
+        "585c57a3ea733bb2049ed1f85a9a962ca39f765843a1a7f800de38a0630979ec",
+        "5c47e816284bc6d7911d010678279d27dc8a5d020a8ec14af4cc5d05add3ba16",
+        "6862293e1fdffb69a3a190e11126743b0dd4791bba2f49f8f4ea1048cff826b3",
+        "6bb70fe7ae2359a0cc0eeba3aeaacd4f4d0d80b9644432bc4be29b21f5a0b107",
+        "769dea934df9db0f1baa4225623d20179d4b21c9034e66f3838dad5d1ba9c041",
+        "7e47c137f9ba425ccd818ffe8058ec213c21a80f7592246d425c37a0949dca57",
+        "8a0b0f1b87f3f5f71c21babe1f557b17a31ef1b16c836b2208176f389b3f3c0b",
+        "8a1f8c8afd9774f00e735b0dd77b1ab1b6ab63470dfa96aef1f0c2355413a1c5",
+        "906909fc584cd0b295dd5ab3ed2cbd7eaeb9cc90e952381ffefb27cc29598033",
+        "92ca5a3ca1b9f39da81545cb4878f38b167e8abf3135a45d3bf6ed0a50c78052",
+        "93d073fbe223d1897b4b81062afdf795fefe490148b2692762deb505020df5a1",
+        "954bd97f990bc9de680f5fa8479504dec173e7186c876c9becf38835d1689434",
+        "9714aa8aa93377ee2a194d1a386c5eb9e2b787e95bf4f3bdc35c117de93b4d05",
+        "a30c496f2b7eefa833154e17454f65a3a35b5e79014d978caf904444b38d9169",
+        "a72a4ab19f45dc4da90b322066c251cc77da8058a220fffd3d92d55af2f52b8c",
+        "a8cc1beaec0bab6e97e71faac0733060a1acd81957dc1bd6918b6884577d13bc",
+        "bbad8ff9155376c10f107ab265eb494928fa556ce6e472124d3995e81b750ed3",
+        "c1a79db521c249f721da31647f4af247bb8b94e550ba23efdbb1261704533efe",
+        "cae128cba3c8f45513d0c4afb3d0773321f55acbb06bf4c2cffa4d42cf4b04b3",
+        "d8a4dec5ca9ac391a3e75dbd4fc4ad60db40d1977c6348d5997361d9cb590d8e",
+        "de8c8f8661c84be8f0597fbcec8554b62e118eb84517f230b765f7cf1b5c279a",
+        "e19efeeec0a2b4e82aa4617b19740af42160544c2aa58d8a1d5f1ad40cdf98c8",
+        "e9672175c99931eb894199214afabb670e815be3d390122ee87fa5ae4c386c0d",
+        "e9c83407defa9ee025619e151e7ef5eb36363bb863c624b2a5d72fe412165a6c",
+        "fd536987e509a9801f8936074559f8dcca101a709976454dbbfe28e72b502774"
+      ],
+      "component-2c129e2fb6168a30dfb28f2deba6788522e1f70fd068fe809f4f7eb5db68e80a": [
+        "0007e4648d11203b95517eabfe09a6b672030ec7c84b8b4389a16fdb271f79dc",
+        "15b4330d0406802121539fc3bcaab5f0c2b6707432d32584d7908b81be6cc0b4",
+        "30eb97c2ab9210eb965ce6076b7d76702633a8bdd8383d57405b8dbfb033376a",
+        "5a062be09456e0879dae809f8c8be5c223ceb52f151ef5ff0b9de13fda561333",
+        "8503dddc2e9184211cf7ac877d45b1413ce7c161da52c1635f116989237f7236",
+        "ba1471c94f1dfba8f34e890e87f8ba3d4018a17ba5b5ea4812e4f49d71f41681",
+        "cd7379064e9d153f3c3d954de8c1cd4f4418f7cd7e738781d4aff03c4ff675a4",
+        "e41d82b2630d90ee611346f0a2621bb01301134c0ffabfe0e851aabbcc2658b0"
+      ],
+      "component-cc99b34b5150f9df74a8190d0628dafd8406784e55b70f2f2f8c353ca0d53cb7": [
+        "3cef0a4f1fc69affef999d88dd798f84580df6714e4294a9f09aa7fa9c679e7a",
+        "5cbcdc043bb0262c77bd72978892aacc38a4b97596ab2fd82e8eaa5b52d06f0a",
+        "616a7c7d197ee135595046d8dbd2c9c97df6e12979311fc6e729e5a1e2b2a455",
+        "83120575e3b02afe8f450cf218cf06aab1d3640a314b07ec6bd337e7adae90a1",
+        "901ee7e615e0b66b74202b7f6de10b21e7d11b849794f77180821a4f72859ab7",
+        "a2645087be03017f0b3111e5742572cfbc90f38bf8b1d0aaaadd17778b371b77",
+        "a975692895ae97794f3ec8567008fd6a3be0a2289830b2690dcb6b1496e323b8",
+        "aca95dd2dd8206dd11a2c4cc97a28fe5e2fb56d84e6b3fe922c8a30c3626c2fd",
+        "bf8c5aaab4c1afd76b03cc9be44f1a1a12ea9c3e812a763c8cd8c432f6ab1d6f",
+        "d26f571c533bb610d48f65cb2e50ce71791a23feea28a9371a2ad738afeb3603",
+        "d8387ec2a78287f0ebe643f1c1098324409b49717fb0b3f506dfe17c707b53e1",
+        "e340b814156dfae55cbe93a1ba836e477129e145e7d58dc47ef9aac6aef3ac88"
+      ],
+      "component-9cc851670f69a433d1fed85955e68eb52b8501b606a61f4a65a4861b0d8664cf": [
+        "49f385e731c4085ff5efd357faa06ddc924c8c2ecf458e953d2dffc278b717da",
+        "567182e9d792edeed27454ddafd0b4b1ebc750b36b8dea06f2c0800b15074d6f",
+        "5d9b6330bd3a9c18799a7b1d3d96d7ac5236e5415dcf8ad9685812f327107569",
+        "5ee35f41c281651a7635a81fa1b3df73e8e7f50fbbc350345f20eafda4aec057",
+        "69a592e3e79d6e6bdfbf41a66c857bd167ce592c8c32c36e5c835a409fe86031",
+        "b05683710e6bb58f749efa3512936d35cdcaffd62e41fc1a34dc2d9d6faa3179"
+      ],
+      "component-342105aa0c0dff285d012199661aa7c6d6f1eb1a82214d2f78a51fc7d4a9c70a": [
+        "07925d0e5e40f8ef5857321efd10ea0bdb53b3de197fe2f42b99750a4e01d5a3",
+        "41261ff4fd74696981ab736370a6bc4b3a10bc678129ce789ac3873a0845ebca",
+        "8a339021eda7cb61a1d46974dc6357a6705d7e3010cf96fbc17da769d54f7099",
+        "d1b10870567f98d67c4ef1cff05059e7d5ada79e8970990be229286eefde60ae",
+        "deee975993d6a520c0cf62144c44dfd7ffdbf701acb4110ec5f6e234f88d7a41",
+        "ec3525c222b376f16ff1a2104e45a1a2352d4c710ade3f96d216057036b5469e",
+        "f50a28d1d0b8f1819d700f020a81409134124fb18610060ec7190e86feb9a666"
+      ],
+      "component-de7f99c88fab982f5c75a7b6cf5eb8d51f85a0609e2fa4f1026b24fcfe2e4f6f": [
+        "7b052357cfd03a92387eb750ffb26be49e51c071d7cf78e8eb361334123c4adc",
+        "91d09a5fd9c7d8bd3e548730f07fead228d50da0869786c33fa402358f0c6ac1",
+        "96929246072d9c1f6a9c81a8701224fe1301295c72c330ceaf912d8006175599"
+      ],
+      "archive:10.3390/cryst11101196": [
+        "12950f9532d90e05717509f5bd7229671d4fd96d3b591bf30fff9c63c945e5a4",
+        "4562071e7638b612bd59ad019422c2d0813940ef7a50d9a24348629befd2ef02",
+        "cc2a53a25a6b033856ad4413b36c3a973b0d01a916381d31d244ff5cbdd8ee4d",
+        "fc3b16247c2fc3c6887e01ef849c978063d1ea99d8bec07fd055a7decb5b10e3"
+      ],
+      "archive:10.3390/jmmp6020030": [
+        "10deaa4a01a687a63993a439da1580d4dc73346787210e6d7317bb6b25295404",
+        "a0437ea8a5d7e25a2f698c570236693a6d4bde35dc5becd89ca719ce3893e653",
+        "a1c32abb49701414a8db558fd47bb272a508d0d442fb646aba066ae2cf4265b1",
+        "cea70db57b0f63f76f9af93dd67ca019329ddda8318789a3c940aefe557a8185"
+      ],
+      "archive:10.3390/met15070789": [
+        "231ea024c60ff18aeb4f1c257dcd7ab42ac9b8c2d1ca929d1d6bf10720dd3a81",
+        "51be2b278b9a35fc036621e1c2d325596f32b162abb6d34c04ba040494b1bab4",
+        "895a8dff84c0aa77f2b83fe0da31e4c6fa227054119b1ebeedf6f7c3ff4d45d6",
+        "8a1b31ebcc232c171f76fc93b80bb3f2c9de5912ec0d880897bcd2ccbd6dfadc",
+        "8cd6db44f2f1a915979034bd8a6e74ce027aff66a3455b9c26c0c09d046c58c3",
+        "8f5334714a73e19b49e04253e8dc9136c33555a2a550c75a21601f087fd0dae6",
+        "9f82836efe9779aa0cf3022cb5e7fe624e7c7dbd97d74d5bde2bf36865dae0e0",
+        "a65b2f29d8de52dfc1e1736238def7c46dd9c0b4acd69218c4abc3296684552e",
+        "ab0c0cbbfc603e2c5c7e19d5e48583abc474e66e271a851a030980c80c491d26",
+        "ac2de0652776cb80b2701a8e9e3f6e63917e46ff155facffe151f51b649da476",
+        "b809186321f4a2630a0498196e7394c9b5aa3f4efc46aa0faf0962108c65004e",
+        "bd91dd20e1c358bfbaf6f20d2a445ac9cb2f16e1d1124e00335ba9b5dea9060e",
+        "d0186ea1360f91da4557ff6be9d8f80b40e776f1e3e3a65e4e6cae1abc2c486f",
+        "e0dfd5a38ff0316d9e747acdcdec625e48a219c916f84283e7fd3e8cce57a356",
+        "f566f1b308ff5a672e5cd0d71a19ace750cdf3416e8bcf44c6ff8ad77ebedfa8"
+      ],
+      "archive:10.3390/met14040440": [
+        "10a85939e7f63cd6f358e304afab15bf476f567b9bc3bf3c0e8009e2af261e09",
+        "11fd1616a1f71efb693baacfb0828691374a3f3ec15115f406eb38ed996e353c",
+        "4212869bebb68faf4730811b0d1089091512ccd9390a2d7fd98da3bd3edad65a",
+        "438480a6bec3847d07492b929f22b81530cb2ce88b907c85de189faadaca2806",
+        "b33be4e7c5b3a9d17f755de429b484788895b7b9204c01eb262e2dcca4228bee",
+        "b7a4e6e3be4b5b4b7f747d91c934e5d896828bf8d2c47c7973c5f7af7d4e0ce6",
+        "c627b3c8bd2391a9e7510f0aa81c1fc6d912cc5e6f3905a5257d14846e595818",
+        "e211694fdf672418b286b7728534571d1ac47226c16ef48c78c1a1ad64b80289"
+      ],
+      "archive:10.3390/met15060684": [
+        "48b887791ba861698c2927dc8d8b95983d6d04ed43f4d8231487765ab4d9baff",
+        "4bf542c7273f402e7b4eb5501bd910829715f8394ec1e03415613a821951b9b4",
+        "c656d43be678f6aa4e398205dd9bdf81660cfbec0ef3257ebbbffbc4b8d5b361",
+        "ea081d49a556afb3798eae2238d5acf7444c9180722e89155fac8ae16b9c2d6e"
+      ],
+      "archive:10.1007/s40195-025-01887-1": [
+        "04485ada8259deeef50b593c23234130c219651753e57f04632dfb54ac21994b",
+        "75462502d0651107645f0429d1735825934ee8c1cb2ab1cf11aa7b0a6ea75b83",
+        "afb642a76aca536d6753709306f03ef85eb907e3ba54e0569d79b4514e7251ea",
+        "cf8cc92017e24ccf6625bb033910fe735c48e2c49c62ab1fa6b71f5e814c0b34"
+      ],
+      "archive:10.3390/met10010021": [
+        "131a6d6e580c10b47fc31ad537fce339925c4c4f3019ce93d47884d449075075",
+        "1dff97d0d66ea8bf0b6ec1c5340471fd4e75887114edf68450b26f2366ed3527",
+        "1fd720bf9bed51596fd9818c5d4c8e90cb4915ae1f435151bfe70fea5db0768d",
+        "6fe9b88b380bfccf2bbe71969d39c6253e73fae75c37618f18bbb6c7133deee4"
+      ]
+    }
+  }
+}

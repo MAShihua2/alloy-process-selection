@@ -1,0 +1,428 @@
+{
+  "Borg/06": {
+    "start": "Gu2023-Ni2CoFe-CR90/A500",
+    "first": "Gu2023-Ni2CoFe-CR90/A530",
+    "remaining": [
+      "Gu2023-Ni2CoFe-CR90/A550",
+      "Gu2023-Ni2CoFe-CR90/A600",
+      "Gu2023-Ni2CoFe-CR90/A700",
+      "Gu2023-Ni2CoFe-CR90/A900",
+      "Gu2023-Ni2CoFe-CR90/CR90"
+    ]
+  },
+  "Borg/07": {
+    "start": "Werner2024-CoCrFeNi-CR80-RD/Cold-rolled 80%",
+    "first": "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/3 h",
+    "remaining": [
+      "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min",
+      "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/15 min",
+      "Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/8 min"
+    ]
+  },
+  "Borg/08": {
+    "start": "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo",
+    "first": "Sunkari2020-CoCrFeNi2.1Nb0.2/CR-A",
+    "remaining": [
+      "Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A",
+      "Sunkari2020-CoCrFeNi2.1Nb0.2/CR"
+    ]
+  },
+  "Borg/05": {
+    "start": "Li2019-CoCrFeNiMo0.2-RD/600 °C (48 h)",
+    "first": "Li2019-CoCrFeNiMo0.2-RD/600 °C (12 h)",
+    "remaining": [
+      "Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)",
+      "Li2019-CoCrFeNiMo0.2-RD/800 °C (12 h)",
+      "Li2019-CoCrFeNiMo0.2-RD/900 °C (12 h)",
+      "Li2019-CoCrFeNiMo0.2-RD/Cold-rolled"
+    ]
+  },
+  "Borg/02": {
+    "start": "borg:689",
+    "first": "borg:691",
+    "remaining": [
+      "borg:690"
+    ]
+  },
+  "Borg/04": {
+    "start": "borg:768",
+    "first": "borg:766",
+    "remaining": [
+      "borg:767"
+    ]
+  },
+  "Borg/03": {
+    "start": "borg:765",
+    "first": "borg:763",
+    "remaining": [
+      "borg:764"
+    ]
+  },
+  "Borg/01": {
+    "start": "borg:631",
+    "first": "borg:634",
+    "remaining": [
+      "borg:633",
+      "borg:632"
+    ]
+  },
+  "Zenodo/13": {
+    "start": "zenodo:raw:333",
+    "first": "zenodo:raw:336",
+    "remaining": [
+      "zenodo:raw:335",
+      "zenodo:raw:334"
+    ]
+  },
+  "Zenodo/12": {
+    "start": "Lozinko2022-AlCoCrFeNi2.1/A800-120min",
+    "first": "Lozinko2022-AlCoCrFeNi2.1/CR90",
+    "remaining": [
+      "Lozinko2022-AlCoCrFeNi2.1/A800-10min",
+      "Lozinko2022-AlCoCrFeNi2.1/A800-2.5min",
+      "Lozinko2022-AlCoCrFeNi2.1/A800-30min",
+      "Lozinko2022-AlCoCrFeNi2.1/A800-5min",
+      "Lozinko2022-AlCoCrFeNi2.1/A800-60min"
+    ]
+  },
+  "Zenodo/11": {
+    "start": "Dasari2020-Al0.3CoFeNi/CRSA700",
+    "first": "Dasari2020-Al0.3CoFeNi/CRSA600",
+    "remaining": [
+      "Dasari2020-Al0.3CoFeNi/CR700",
+      "Dasari2020-Al0.3CoFeNi/CRSA"
+    ]
+  },
+  "Zenodo/10": {
+    "start": "peyrouzet2022/hip",
+    "first": "peyrouzet2022/ht750",
+    "remaining": [
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht850"
+    ]
+  },
+  "Zenodo/05": {
+    "start": "POOL|676608aa|99",
+    "first": "POOL|676608aa|100",
+    "remaining": [
+      "POOL|676608aa|101"
+    ]
+  },
+  "Zenodo/09": {
+    "start": "POOL|5d1ac72d|15",
+    "first": "POOL|5d1ac72d|17",
+    "remaining": [
+      "POOL|5d1ac72d|16"
+    ]
+  },
+  "Zenodo/02": {
+    "start": "POOL|c771dd22|32",
+    "first": "POOL|c771dd22|33",
+    "remaining": [
+      "POOL|c771dd22|31"
+    ]
+  },
+  "Zenodo/04": {
+    "start": "POOL|c1a9370c|84",
+    "first": "POOL|c1a9370c|85",
+    "remaining": [
+      "POOL|c1a9370c|83",
+      "POOL|c1a9370c|82"
+    ]
+  },
+  "Zenodo/01": {
+    "start": "POOL|a4333bd7|10",
+    "first": "zenodo:partial:21",
+    "remaining": [
+      "POOL|a4333bd7|11"
+    ]
+  },
+  "Zenodo/07": {
+    "start": "POOL|fbb154b5|119",
+    "first": "zenodo:partial:370",
+    "remaining": [
+      "POOL|fbb154b5|118",
+      "zenodo:partial:369"
+    ]
+  },
+  "Zenodo/08": {
+    "start": "POOL|09920283|4",
+    "first": "POOL|09920283|5",
+    "remaining": [
+      "POOL|09920283|6",
+      "POOL|09920283|7"
+    ]
+  },
+  "Zenodo/06": {
+    "start": "POOL|f999ea17|108",
+    "first": "POOL|f999ea17|109",
+    "remaining": [
+      "POOL|f999ea17|115",
+      "POOL|f999ea17|112",
+      "POOL|f999ea17|116",
+      "POOL|f999ea17|110",
+      "POOL|f999ea17|113",
+      "POOL|f999ea17|111",
+      "POOL|f999ea17|114"
+    ]
+  },
+  "Zenodo/03": {
+    "start": "POOL|077533fc|34",
+    "first": "POOL|077533fc|36",
+    "remaining": [
+      "POOL|077533fc|35"
+    ]
+  },
+  "LPBF/21": {
+    "start": "Feng2025-TD/DA",
+    "first": "Feng2025-TD/AB",
+    "remaining": [
+      "Feng2025-TD/SA",
+      "Feng2025-TD/HA"
+    ]
+  },
+  "LPBF/14": {
+    "start": "Pereira2021-SLM-IN718-Y/TT2",
+    "first": "Pereira2021-SLM-IN718-Y/As-built",
+    "remaining": [
+      "Pereira2021-SLM-IN718-Y/TT1",
+      "Pereira2021-SLM-IN718-Y/TT0"
+    ]
+  },
+  "LPBF/15": {
+    "start": "Pereira2021-SLM-IN718-Z/As-built",
+    "first": "Pereira2021-SLM-IN718-Z/TT2",
+    "remaining": [
+      "Pereira2021-SLM-IN718-Z/TT1",
+      "Pereira2021-SLM-IN718-Z/TT0"
+    ]
+  },
+  "LPBF/16": {
+    "start": "Sarafan2022-LPBF-316L-BD/As-built 160 W",
+    "first": "Sarafan2022-LPBF-316L-BD/As-built 380 W",
+    "remaining": [
+      "Sarafan2022-LPBF-316L-BD/As-built 320 W",
+      "Sarafan2022-LPBF-316L-BD/As-built 240 W"
+    ]
+  },
+  "LPBF/22": {
+    "start": "Zhao2020-before-erosion/A",
+    "first": "Zhao2020-before-erosion/AS",
+    "remaining": [
+      "Zhao2020-before-erosion/SA",
+      "Zhao2020-before-erosion/HSA"
+    ]
+  },
+  "LPBF/18": {
+    "start": "Heo2024-IN718-horizontal/SA",
+    "first": "Heo2024-IN718-horizontal/AB",
+    "remaining": [
+      "Heo2024-IN718-horizontal/HA",
+      "Heo2024-IN718-horizontal/HSA"
+    ]
+  },
+  "LPBF/19": {
+    "start": "Heo2024-IN718-vertical/HSA",
+    "first": "Heo2024-IN718-vertical/AB",
+    "remaining": [
+      "Heo2024-IN718-vertical/SA",
+      "Heo2024-IN718-vertical/HA"
+    ]
+  },
+  "LPBF/20": {
+    "start": "Efremenko2025-316L/A900",
+    "first": "Efremenko2025-316L/AsB",
+    "remaining": [
+      "Efremenko2025-316L/A1050",
+      "Efremenko2025-316L/A1200"
+    ]
+  },
+  "LPBF/17": {
+    "start": "Petrousek2025-316L-Z/HT2 − AC + AR 20%",
+    "first": "Petrousek2025-316L-Z/IS–HT0 (as built)",
+    "remaining": [
+      "Petrousek2025-316L-Z/IS–HT0–AR 10%",
+      "Petrousek2025-316L-Z/IS–HT0–AR 15%",
+      "Petrousek2025-316L-Z/IS–HT0–AR 20%",
+      "Petrousek2025-316L-Z/HR + WQ 10%",
+      "Petrousek2025-316L-Z/HR + WQ 15%",
+      "Petrousek2025-316L-Z/HR + WQ 20%",
+      "Petrousek2025-316L-Z/IS–HT1",
+      "Petrousek2025-316L-Z/HT2 − AC + AR 10%",
+      "Petrousek2025-316L-Z/HT2 − AC + AR 15%",
+      "Petrousek2025-316L-Z/HT2 − WQ + AR 10%",
+      "Petrousek2025-316L-Z/HT2 − WQ + AR 15%",
+      "Petrousek2025-316L-Z/HT2 − WQ + AR 20%",
+      "Petrousek2025-316L-Z/IS–HT2"
+    ]
+  },
+  "LPBF/07": {
+    "start": "lpbf:xlsx:1034",
+    "first": "lpbf:xlsx:1038",
+    "remaining": [
+      "lpbf:xlsx:1037",
+      "lpbf:xlsx:1035",
+      "lpbf:xlsx:1039",
+      "lpbf:xlsx:1040",
+      "lpbf:xlsx:1041",
+      "lpbf:xlsx:1033"
+    ]
+  },
+  "LPBF/12": {
+    "start": "lpbf:xlsx:1932",
+    "first": "lpbf:xlsx:1926",
+    "remaining": [
+      "lpbf:xlsx:1925",
+      "lpbf:xlsx:1927",
+      "lpbf:xlsx:1928",
+      "lpbf:xlsx:1929",
+      "lpbf:xlsx:1931"
+    ]
+  },
+  "LPBF/03": {
+    "start": "lpbf:xlsx:606",
+    "first": "lpbf:xlsx:601",
+    "remaining": [
+      "lpbf:xlsx:602",
+      "lpbf:xlsx:603",
+      "lpbf:xlsx:604",
+      "lpbf:xlsx:605"
+    ]
+  },
+  "LPBF/04": {
+    "start": "lpbf:xlsx:607",
+    "first": "lpbf:xlsx:608",
+    "remaining": [
+      "lpbf:xlsx:609",
+      "lpbf:xlsx:610",
+      "lpbf:xlsx:611",
+      "lpbf:xlsx:612"
+    ]
+  },
+  "LPBF/01": {
+    "start": "lpbf:xlsx:457",
+    "first": "lpbf:xlsx:480",
+    "remaining": [
+      "lpbf:xlsx:475",
+      "lpbf:xlsx:483",
+      "lpbf:xlsx:479",
+      "lpbf:xlsx:481",
+      "lpbf:xlsx:474",
+      "lpbf:xlsx:467",
+      "lpbf:xlsx:471",
+      "lpbf:xlsx:464",
+      "lpbf:xlsx:476",
+      "lpbf:xlsx:482",
+      "lpbf:xlsx:478",
+      "lpbf:xlsx:473",
+      "lpbf:xlsx:469",
+      "lpbf:xlsx:465",
+      "lpbf:xlsx:470",
+      "lpbf:xlsx:463",
+      "lpbf:xlsx:462",
+      "lpbf:xlsx:477",
+      "lpbf:xlsx:472",
+      "lpbf:xlsx:466",
+      "lpbf:xlsx:468",
+      "lpbf:xlsx:461",
+      "lpbf:xlsx:460",
+      "lpbf:xlsx:459",
+      "lpbf:xlsx:458"
+    ]
+  },
+  "LPBF/10": {
+    "start": "lpbf:xlsx:1961",
+    "first": "lpbf:xlsx:1959",
+    "remaining": [
+      "lpbf:xlsx:1963"
+    ]
+  },
+  "LPBF/11": {
+    "start": "lpbf:xlsx:1962",
+    "first": "lpbf:xlsx:1960",
+    "remaining": [
+      "lpbf:xlsx:1964"
+    ]
+  },
+  "LPBF/05": {
+    "start": "lpbf:xlsx:817",
+    "first": "lpbf:xlsx:816",
+    "remaining": [
+      "lpbf:xlsx:802",
+      "lpbf:xlsx:809",
+      "lpbf:xlsx:821",
+      "lpbf:xlsx:814",
+      "lpbf:xlsx:807",
+      "lpbf:xlsx:819",
+      "lpbf:xlsx:812",
+      "lpbf:xlsx:804",
+      "lpbf:xlsx:811",
+      "lpbf:xlsx:801",
+      "lpbf:xlsx:796",
+      "lpbf:xlsx:792",
+      "lpbf:xlsx:794",
+      "lpbf:xlsx:806",
+      "lpbf:xlsx:797",
+      "lpbf:xlsx:799"
+    ]
+  },
+  "LPBF/06": {
+    "start": "lpbf:xlsx:847",
+    "first": "lpbf:xlsx:846",
+    "remaining": [
+      "lpbf:xlsx:832",
+      "lpbf:xlsx:839",
+      "lpbf:xlsx:851",
+      "lpbf:xlsx:844",
+      "lpbf:xlsx:837",
+      "lpbf:xlsx:849",
+      "lpbf:xlsx:842",
+      "lpbf:xlsx:841",
+      "lpbf:xlsx:834",
+      "lpbf:xlsx:831",
+      "lpbf:xlsx:826",
+      "lpbf:xlsx:822",
+      "lpbf:xlsx:824",
+      "lpbf:xlsx:836",
+      "lpbf:xlsx:827",
+      "lpbf:xlsx:829"
+    ]
+  },
+  "LPBF/08": {
+    "start": "lpbf:xlsx:1300",
+    "first": "lpbf:xlsx:1302",
+    "remaining": [
+      "lpbf:xlsx:1301",
+      "lpbf:xlsx:1303",
+      "lpbf:xlsx:1304",
+      "lpbf:xlsx:1299"
+    ]
+  },
+  "LPBF/09": {
+    "start": "lpbf:xlsx:1305",
+    "first": "lpbf:xlsx:1308",
+    "remaining": [
+      "lpbf:xlsx:1306",
+      "lpbf:xlsx:1307",
+      "lpbf:xlsx:1309",
+      "lpbf:xlsx:1310"
+    ]
+  },
+  "LPBF/13": {
+    "start": "rottler_ti64/475c",
+    "first": "rottler_ti64/850c",
+    "remaining": [
+      "rottler_ti64/as-built"
+    ]
+  },
+  "LPBF/02": {
+    "start": "lpbf:xlsx:520",
+    "first": "lpbf:xlsx:530",
+    "remaining": [
+      "lpbf:xlsx:542",
+      "lpbf:xlsx:552",
+      "lpbf:xlsx:565",
+      "lpbf:xlsx:577"
+    ]
+  }
+}

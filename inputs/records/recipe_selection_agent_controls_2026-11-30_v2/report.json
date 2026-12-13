@@ -1,0 +1,22 @@
+{
+  "model": "deepseek-flash",
+  "new_calls": {
+    "Agent+实测+文献": 5
+  },
+  "valid_choices": {
+    "Agent": 49,
+    "Agent+实测": 49,
+    "Agent+文献": 49,
+    "Agent+实测+文献": 49
+  },
+  "literature_matched": {
+    "development": 5,
+    "independent": 0
+  },
+  "choices_sha256": "a0e60f6af2822c7d32e28b6764d257d5f1fc9a87c364501ec78e555199c7cf12",
+  "sha256": {
+    "metrics.csv": "a832fd5599351051524ba9cce1fd591fa6e1a9332aa62e4ea35b2b92b7ddd708",
+    "paired_metrics.csv": "da167029ba7edacb0bbb7f66e55713f210ddf5c916c8cdb0f10cd0c4fdf944ee",
+    "trajectories.json": "ab8e7c6c8c21ea164a0446e9182d5c3070d4518f27f7b7edf4086b3f26d5d4bc"
+  }
+}

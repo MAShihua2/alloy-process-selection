@@ -1,0 +1,301 @@
+[
+  {
+    "group": "LPBF/17-4PH-AM250",
+    "dataset": "LPBF",
+    "source": "10.3390/met15101141",
+    "start": "1040-NA",
+    "first": "930-H900",
+    "first_hit": false,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "930-H1025",
+        "retained": "930-H1025",
+        "hit": false,
+        "gain": 27.01715954728003
+      },
+      "pure": {
+        "chosen": "1150-NA",
+        "retained": "930-H900",
+        "hit": false,
+        "gain": 12.413289521723257
+      },
+      "R1": {
+        "chosen": "1040-H1025",
+        "retained": "930-H900",
+        "hit": false,
+        "gain": 12.413289521723257
+      },
+      "R2": {
+        "chosen": "1150-NA",
+        "retained": "930-H900",
+        "hit": false,
+        "gain": 12.413289521723257
+      },
+      "R5": {
+        "chosen": "1040-H900",
+        "retained": "930-H900",
+        "hit": false,
+        "gain": 12.413289521723257
+      }
+    },
+    "utility": {
+      "930-NA": 116.09674728940784,
+      "930-H900": 80.32128514056225,
+      "930-H1025": 94.92515516611903,
+      "930-H1150": 112.76063386155128,
+      "1040-NA": 67.907995618839,
+      "1040-H900": 65.71741511500548,
+      "1040-H1025": 67.907995618839,
+      "1040-H1150": 109.5290251916758,
+      "1150-NA": 67.907995618839,
+      "1150-H900": 36.50967506389193,
+      "1150-H1025": 58.41548010222709,
+      "1150-H1150": 94.92515516611903
+    }
+  },
+  {
+    "group": "LPBF/AlSi10Mg-SLM500",
+    "dataset": "LPBF",
+    "source": "10.1007/s11663-021-02365-6",
+    "start": "AB",
+    "first": "T5",
+    "first_hit": false,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "T6R",
+        "retained": "T6R",
+        "hit": true,
+        "gain": 11.930289967208285
+      },
+      "pure": {
+        "chosen": "T6R",
+        "retained": "T6R",
+        "hit": true,
+        "gain": 11.930289967208285
+      },
+      "R1": {
+        "chosen": "T6R",
+        "retained": "T6R",
+        "hit": true,
+        "gain": 11.930289967208285
+      },
+      "R2": {
+        "chosen": "T6R",
+        "retained": "T6R",
+        "hit": true,
+        "gain": 11.930289967208285
+      },
+      "R5": {
+        "chosen": "T6R",
+        "retained": "T6R",
+        "hit": true,
+        "gain": 11.930289967208285
+      }
+    },
+    "utility": {
+      "AB": 29.93793355239138,
+      "T5": 31.398320554947055,
+      "T6R": 41.86822351959967,
+      "T6B": 36.86405337781485
+    }
+  },
+  {
+    "group": "LPBF/AlSi10Mg-RenAM500S",
+    "dataset": "LPBF",
+    "source": "10.1016/j.jmrt.2026.03.256",
+    "start": "AB",
+    "first": "DA",
+    "first_hit": true,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "T6-ISQ",
+        "retained": "DA",
+        "hit": true,
+        "gain": 10.222709017889741
+      },
+      "pure": {
+        "chosen": "T6-ISQ",
+        "retained": "DA",
+        "hit": true,
+        "gain": 10.222709017889741
+      },
+      "R1": {
+        "chosen": "T6-ISQ",
+        "retained": "DA",
+        "hit": true,
+        "gain": 10.222709017889741
+      },
+      "R2": {
+        "chosen": "T6-ISQ",
+        "retained": "DA",
+        "hit": true,
+        "gain": 10.222709017889741
+      },
+      "R5": {
+        "chosen": "T6-ISQ",
+        "retained": "DA",
+        "hit": true,
+        "gain": 10.222709017889741
+      }
+    },
+    "utility": {
+      "AB": 33.58890105878057,
+      "DA": 43.81161007667031,
+      "T6-ASTM": 37.69808173477898,
+      "T6-ISQ": 36.03002502085071
+    }
+  },
+  {
+    "group": "LPBF/17-4PH-EOSM280",
+    "dataset": "LPBF",
+    "source": "10.1016/j.matdes.2015.05.026",
+    "start": "AB",
+    "first": "H900",
+    "first_hit": false,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "H1025",
+        "retained": "H900",
+        "hit": false,
+        "gain": 2.9214439074061005
+      },
+      "pure": {
+        "chosen": "CA",
+        "retained": "H900",
+        "hit": false,
+        "gain": 2.9214439074061005
+      },
+      "R1": {
+        "chosen": "H1025",
+        "retained": "H900",
+        "hit": false,
+        "gain": 2.9214439074061005
+      },
+      "R2": {
+        "chosen": "CA-H900",
+        "retained": "H900",
+        "hit": false,
+        "gain": 2.9214439074061005
+      },
+      "R5": {
+        "chosen": "H1025",
+        "retained": "H900",
+        "hit": false,
+        "gain": 2.9214439074061005
+      }
+    },
+    "utility": {
+      "AB": 110.25854879065888,
+      "H900": 113.17999269806498,
+      "H1025": 97.11573566995254,
+      "H1150": 81.05147864184008,
+      "CA": 65.71741511500548,
+      "CA-H900": 33.58890105878057,
+      "CA-H1025": 70.09857612267251,
+      "CA-H1150": 121.21212121212122
+    }
+  },
+  {
+    "group": "LPBF/TA15-EOSM280",
+    "dataset": "LPBF",
+    "source": "10.3390/ma16010160",
+    "start": "AB",
+    "first": "HT1",
+    "first_hit": false,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "HT3",
+        "retained": "HT3",
+        "hit": true,
+        "gain": 41.47499087258122
+      },
+      "pure": {
+        "chosen": "HT3",
+        "retained": "HT3",
+        "hit": true,
+        "gain": 41.47499087258122
+      },
+      "R1": {
+        "chosen": "HT3",
+        "retained": "HT3",
+        "hit": true,
+        "gain": 41.47499087258122
+      },
+      "R2": {
+        "chosen": "HT6",
+        "retained": "HT6",
+        "hit": false,
+        "gain": 36.80175246440306
+      },
+      "R5": {
+        "chosen": "HT3",
+        "retained": "HT3",
+        "hit": true,
+        "gain": 41.47499087258122
+      }
+    },
+    "utility": {
+      "AB": 50.96750638919314,
+      "HT1": 69.29536327126688,
+      "HT3": 92.44249726177436,
+      "HT4": 90.10587805768529,
+      "HT5": 92.15041986126322,
+      "HT6": 87.7692588535962
+    }
+  },
+  {
+    "group": "Borg/CrCoNi-AlTi-anneal",
+    "dataset": "Borg",
+    "source": "10.1016/j.jmst.2023.06.016",
+    "start": "CR",
+    "first": "A400",
+    "first_hit": false,
+    "second_choice": true,
+    "arms": {
+      "R0": {
+        "chosen": "A500",
+        "retained": "CR",
+        "hit": false,
+        "gain": 0.0
+      },
+      "pure": {
+        "chosen": "A800",
+        "retained": "CR",
+        "hit": false,
+        "gain": 0.0
+      },
+      "R1": {
+        "chosen": "A900",
+        "retained": "A900",
+        "hit": true,
+        "gain": 63.27503974562798
+      },
+      "R2": {
+        "chosen": "A900",
+        "retained": "A900",
+        "hit": true,
+        "gain": 63.27503974562798
+      },
+      "R5": {
+        "chosen": "A900",
+        "retained": "A900",
+        "hit": true,
+        "gain": 63.27503974562798
+      }
+    },
+    "utility": {
+      "CR": 17.170111287758345,
+      "A400": 14.308426073131955,
+      "A500": 3.497615262321145,
+      "A600": 3.1796502384737675,
+      "A700": 3.497615262321145,
+      "A800": 13.354531001589825,
+      "A900": 80.44515103338632
+    }
+  }
+]

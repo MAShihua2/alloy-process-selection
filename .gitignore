@@ -1,0 +1,15 @@
+# Rerun outputs and local environments
+/generated/
+/.analysis/
+/.graphics/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.key
+*.pem

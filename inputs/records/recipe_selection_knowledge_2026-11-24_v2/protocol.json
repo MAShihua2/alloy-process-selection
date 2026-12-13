@@ -1,0 +1,312 @@
+{
+  "scope": "Same R5 replay, start and first assay; knowledge changes the second ranking only.",
+  "roster": 43,
+  "iterations": {
+    "R5": "R5 反馈排序",
+    "R6": "严格同条件定量对照",
+    "R7": "叠加有范围的机理方向",
+    "R8": "将方向和定量对照纳入联合更新",
+    "R9": "证据只更新直接匹配的配方",
+    "R10": "排除 R5 训练用过的证据论文",
+    "R11": "以训练外实验补充时效方向",
+    "R9-reverse": "将相同机理及对照反向"
+  },
+  "r5_primary": [
+    {
+      "dataset": "Borg",
+      "scope": "all",
+      "budget": 2,
+      "version": "R5",
+      "groups": 8,
+      "sources": 8,
+      "optimal_hits": 7,
+      "optimal_rate_pct": 87.5,
+      "mean_gain_points": 50.66221344684343,
+      "hit_delta_vs_previous_pp": 12.5,
+      "gain_delta_vs_previous_points": 3.6963434022257573,
+      "hit_delta_vs_baseline_pp": 12.5,
+      "gain_delta_vs_baseline_points": 13.680188727627057,
+      "hit_gained": 2,
+      "hit_lost": 1,
+      "gain_wins": 2,
+      "gain_losses": 1,
+      "hit_delta_95_low": -25.0,
+      "hit_delta_95_high": 50.0,
+      "gain_delta_95_low": -1.5898251192368846,
+      "gain_delta_95_high": 36.03261705728499,
+      "largest_gain_contributor": "archive:10.3390/e21090833",
+      "gain_delta_without_largest_points": 3.3159209629797863
+    },
+    {
+      "dataset": "Zenodo",
+      "scope": "all",
+      "budget": 2,
+      "version": "R5",
+      "groups": 13,
+      "sources": 13,
+      "optimal_hits": 11,
+      "optimal_rate_pct": 84.61538461538461,
+      "mean_gain_points": 60.76261787356352,
+      "hit_delta_vs_previous_pp": 7.6923076923076925,
+      "gain_delta_vs_previous_points": -2.7066009195569904,
+      "hit_delta_vs_baseline_pp": 7.6923076923076925,
+      "gain_delta_vs_baseline_points": 2.645158266900634,
+      "hit_gained": 1,
+      "hit_lost": 0,
+      "gain_wins": 1,
+      "gain_losses": 0,
+      "hit_delta_95_low": 0.0,
+      "hit_delta_95_high": 23.076923076923077,
+      "gain_delta_95_low": 0.0,
+      "gain_delta_95_high": 7.935474800701901,
+      "largest_gain_contributor": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+      "gain_delta_without_largest_points": 0.0
+    },
+    {
+      "dataset": "LPBF",
+      "scope": "all",
+      "budget": 2,
+      "version": "R5",
+      "groups": 22,
+      "sources": 16,
+      "optimal_hits": 14,
+      "optimal_rate_pct": 63.63636363636363,
+      "mean_gain_points": 37.061247126652034,
+      "hit_delta_vs_previous_pp": -4.545454545454546,
+      "gain_delta_vs_previous_points": 0.22575707333085404,
+      "hit_delta_vs_baseline_pp": 4.545454545454546,
+      "gain_delta_vs_baseline_points": 1.8331602244903484,
+      "hit_gained": 2,
+      "hit_lost": 1,
+      "gain_wins": 5,
+      "gain_losses": 1,
+      "hit_delta_95_low": -10.0,
+      "hit_delta_95_high": 20.833333333333332,
+      "gain_delta_95_low": -0.09570032782147496,
+      "gain_delta_95_high": 4.09842137524242,
+      "largest_gain_contributor": "component-a7dde50e8381b004c44776635961640a9a97b5f812f9fd4fcf1663665fa021ce",
+      "gain_delta_without_largest_points": 0.8116569698309493
+    }
+  ],
+  "normalization": {
+    "Borg": [
+      527.0,
+      31.45
+    ],
+    "Zenodo": [
+      738.65
+    ],
+    "LPBF": [
+      599.5,
+      13.695
+    ]
+  },
+  "sources": {
+    "fcc_anneal": {
+      "doi": "10.1016/j.msea.2021.141964",
+      "title": "Tailoring the strength and ductility of Al0.25CoCrFeNi high entropy alloy through cryo-rolling and annealing",
+      "locator": "Experimental procedure, abstract and conclusions on the authors' own cryo-rolled and annealed specimens",
+      "support": "Recovery of tensile ductility after recrystallization annealing in a CoCrFeNi-based FCC alloy. The paper also reports precipitation, so no sign is assigned to yield strength.",
+      "transfer": "Direction only for heavy cold or cryogenic rolling followed by a reported anneal in the nearby recrystallization range. Composition, reduction, temperature and precipitation can differ."
+    },
+    "al03_age": {
+      "doi": "10.1016/j.matdes.2017.02.072",
+      "title": "Optimizing the coupled effects of Hall-Petch and precipitation strengthening in a Al0.3CoCrFeNi high entropy alloy",
+      "locator": "Gwalani dissertation, chapter 7, Figure 7.4 and Table 7.2, PDF p. 127",
+      "companion_url": "https://digital.library.unt.edu/ark:/67531/metadc1011755/",
+      "table_pdf_sha256": "5f0e04a57cd3a6f475bcb7890f470c976222fb626adfa0aff2a64063da988acc",
+      "support": "Tensile yield strength after solution annealing for 60 minutes at 1150 C was 159 MPa. Additional aging at 550 C for 150 h gave 285 MPa and at 700 C for 50 h gave 215 MPa. The observed precipitate populations differ.",
+      "strength_delta_mpa": {
+        "low": 126.0,
+        "high": 56.0
+      },
+      "strength_spread_mpa": {
+        "low": 36.0,
+        "high": 38.0
+      },
+      "transfer": "Apply only to nominal Al0.3CoCrFeNi and one additional documented age after the same recipient prehistory. The transfer is uncertain because the prior state and time-temperature schedule can differ. The dissertation and journal article count as one source."
+    },
+    "al02_age_direction": {
+      "doi": "10.1016/j.msea.2019.138526",
+      "title": "Evolution of Guinier-Preston zones in cold-rolled Al0.2CoCrFeNi high-entropy alloy studied by synchrotron small-angle X-ray scattering",
+      "locator": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
+      "support": "After 550 C aging for 25 h or 100 h, tensile yield strength was higher than in the as-rolled control. In a separate recrystallized series, hardness rose during 550 C aging.",
+      "transfer": "Use the sign of strengthening only for a documented low-temperature added age in Al0.3CoCrFeNi. Al content and prior annealing differ. No hardness-to-strength numerical conversion is used. The authors' separate CoCrFeMnNi report used a different alloy batch."
+    },
+    "ti_cr_al_roll": {
+      "doi": "10.46813/2023-147-059",
+      "title": "Structure and mechanical properties of Ti-Cr-Al-Nb and Ti-Cr-Al-Nb-V multicomponent alloys",
+      "locator": "Figure 6 and Table 6, printed p. 64, first alloy Ti60Cr11Al7Nb11V11 at 20 C",
+      "table_pdf_sha256": "0852c156d55a29d3edfd051b90af380206f73580361d258095dea054a3011ac9",
+      "support": "Reported 0.2% yield was 952.7 MPa after rolling, 848.7 MPa after rolling and annealing at 700 C for 1 h, and 813.0 MPa after rolling and annealing at 800 C for 1 h.",
+      "strength_mpa": {
+        "rolled": 952.7,
+        "700": 848.7,
+        "800": 813.0
+      },
+      "transfer": "The source composition includes Nb and contains less V. Treat this as a weak Ti/V-rich refractory alloy analog. A quantitative update requires a local decrease in the observed yield across same-history anneals."
+    },
+    "ti64_hip_as_built": {
+      "doi": "10.1016/j.msea.2013.04.099",
+      "title": "Microstructure and tensile properties of selectively laser-melted and of HIPed laser-melted Ti-6Al-4V",
+      "locator": "Abstract and authors' tensile comparison before and after HIP",
+      "support": "Authors observed pore closure, greater ductility and lower strength after HIP of laser-melted Ti-6Al-4V.",
+      "transfer": "Direction only for as-built to subtransus HIP with matched recipient build and tensile direction."
+    },
+    "ti64_hip_stress_relief": {
+      "doi": "10.3390/met11111671",
+      "title": "Mechanical Behavior Assessment of Ti-6Al-4V ELI Alloy Produced by Laser Powder Bed Fusion",
+      "locator": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
+      "support": "Stress-relieved versus HIP mean values were 1141 versus 928 MPa for yield and 6.9 versus 16.1% for fracture elongation. The two groups use the same LPBF parameters.",
+      "delta": [
+        -213.0,
+        9.2
+      ],
+      "spread": [
+        34.0,
+        2.9
+      ],
+      "transfer": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty."
+    }
+  },
+  "excluded_dois": [
+    "10.1007/s11837-019-03715-1",
+    "10.1007/s40195-025-01887-1",
+    "10.1007/s40964-025-01472-z",
+    "10.1007/s40964-025-01472-z:grade23-eos-virgin:trumpf-tensile-fig4",
+    "10.1007/s41230-018-8064-8",
+    "10.1016/j.actamat.2016.06.063",
+    "10.1016/j.actamat.2017.03.069",
+    "10.1016/j.actamat.2018.12.015",
+    "10.1016/j.addma.2019.100995",
+    "10.1016/j.jallcom.2012.07.022",
+    "10.1016/j.jallcom.2019.152097",
+    "10.1016/j.jallcom.2024.177435",
+    "10.1016/j.jmatprotec.2018.11.006",
+    "10.1016/j.jmrt.2023.02.066",
+    "10.1016/j.matchar.2024.114475",
+    "10.1016/j.matdes.2020.108481",
+    "10.1016/j.msea.2019.138803",
+    "10.1016/j.msea.2021.142558",
+    "10.1016/j.mtcomm.2025.112481",
+    "10.1038/s41427-018-0018-5",
+    "10.1038/s41467-019-08460-2",
+    "10.1038/s41598-020-61538-6",
+    "10.1038/s41598-020-63038-z",
+    "10.3390/cryst11101196",
+    "10.3390/e21090833",
+    "10.3390/jmmp6020030",
+    "10.3390/ma12142331",
+    "10.3390/met10010021",
+    "10.3390/met14040440",
+    "10.3390/met15060684",
+    "10.3390/met15070789"
+  ],
+  "tested_paper_title_doi_aliases": {
+    "Investigation on effect of L12 and B2 phases": "10.1016/j.jallcom.2024.177435",
+    "Mechanical properties and microstructure evolution of lightweight": "10.1016/j.mtcomm.2025.112481",
+    "Nano-precipitates in severely deformed and low-temperature aged CoCrFeMnNi high-entropy alloy studied by synchrotorn small-angle X-ray scattering": "10.1016/j.intermet.2018.12.003"
+  },
+  "r5_training_dois_excluded_from_r10_and_r11": [
+    "10.1007/s11837-015-1484-7",
+    "10.1007/s40195-025-01887-1",
+    "10.1007/s40964-025-01472-z",
+    "10.1007/s40964-025-01472-z:grade23-eos-virgin:trumpf-tensile-fig4",
+    "10.1007/s41230-018-8064-8",
+    "10.1016/j.actamat.2013.06.018",
+    "10.1016/j.actamat.2015.08.076",
+    "10.1016/j.actamat.2016.06.063",
+    "10.1016/j.actamat.2017.03.069",
+    "10.1016/j.actamat.2018.11.049",
+    "10.1016/j.actamat.2018.12.010",
+    "10.1016/j.actamat.2018.12.015",
+    "10.1016/j.addma.2019.100995",
+    "10.1016/j.jallcom.2012.07.022",
+    "10.1016/j.jallcom.2019.152097",
+    "10.1016/j.jallcom.2020.154457",
+    "10.1016/j.jallcom.2024.177435",
+    "10.1016/j.jmatprotec.2018.11.006",
+    "10.1016/j.jmrt.2023.02.066",
+    "10.1016/j.matchar.2024.114475",
+    "10.1016/j.matdes.2017.02.072",
+    "10.1016/j.matdes.2020.108481",
+    "10.1016/j.msea.2018.07.008",
+    "10.1016/j.msea.2019.138803",
+    "10.1016/j.msea.2020.140474",
+    "10.1016/j.msea.2021.142558",
+    "10.1016/j.mtcomm.2025.112481",
+    "10.1016/j.scriptamat.2017.05.019",
+    "10.1016/j.scriptamat.2018.10.023",
+    "10.1038/s41427-018-0018-5",
+    "10.1038/s41467-019-08460-2",
+    "10.1038/s41598-020-61538-6",
+    "10.1038/s41598-020-63038-z",
+    "10.3390/cryst11101196",
+    "10.3390/e21020169",
+    "10.3390/e21090833",
+    "10.3390/jmmp6020030",
+    "10.3390/ma12142331",
+    "10.3390/ma19030502",
+    "10.3390/ma19050945",
+    "10.3390/met10010021",
+    "10.3390/met14040440",
+    "10.3390/met15060684",
+    "10.3390/met15070789"
+  ],
+  "knowledge_sources_seen_in_r5_training": {
+    "10.1016/j.matdes.2017.02.072": {
+      "base": [
+        "POOL|35972316|69",
+        "POOL|35972316|70",
+        "POOL|35972316|71",
+        "POOL|35972316|72",
+        "POOL|35972316|73",
+        "POOL|35972316|74"
+      ],
+      "response": []
+    }
+  },
+  "strict_bank_keys": 2,
+  "odds_limit_per_analog_source": 3.0,
+  "direction_slack": [
+    75.0,
+    4.0
+  ],
+  "exact_transfer_sd": [
+    50.0,
+    2.5
+  ],
+  "uncertain_temperature": "Analog eligibility allows unreported test temperature; an explicit non-ambient test is excluded.",
+  "analog_update": "R8 updates joint cross-candidate moments. R9 updates only a directly matched candidate's within-recipe moments.",
+  "outcome_access": "Only the two locked R5 anchors are passed to the selector. Other outcomes are used after saving choices.",
+  "files": [
+    {
+      "file": "research/three_dataset_decision_summary/run_recipe_selection_knowledge.py",
+      "sha256": "a1c72d3507d3dcd7ac053f94010dbc26d31157511498c2010c2ba8e0886dde60"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/recipe_literature.py",
+      "sha256": "241892e5b2df27f6cac752969d770d2c1b70f7594a4c7faea43dbf47c5efe539"
+    },
+    {
+      "file": "research/three_dataset_decision_summary/recipe_literature_sources.json",
+      "sha256": "b93701f6fae6df3d3375a1d4adab297f20d6083289935dcd4cb048cb30d7d948"
+    },
+    {
+      "file": "outputs/three_dataset_paired_change_replay_2026-11-23_v1/external_plan.json",
+      "sha256": "988581bc96ef76f9d936ca48287bb93f7c6e7dd06113e59ff3c6e4c82021956c"
+    },
+    {
+      "file": "data/experiments/three_datasets_v5_input_matched_80_20_v3/split_protocol.json",
+      "sha256": "e4a44fd108d11f2f385a663229280c585552a54917b5db677a221da188429296"
+    },
+    {
+      "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/protocol.json",
+      "sha256": "34e331f2b1bdef87d3ac893428cc79069dbaa475d1f9027331b5ca9ef75d85d0"
+    },
+    {
+      "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/report.json",
+      "sha256": "3bef30068a7fff35f127f808c84bfc4778d9908764d5181d1f4d8a2d30596075"
+    }
+  ]
+}

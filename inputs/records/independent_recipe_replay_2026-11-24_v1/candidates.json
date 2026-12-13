@@ -1,0 +1,1123 @@
+{
+  "LPBF/17-4PH-AM250": {
+    "dataset": "LPBF",
+    "doi": "10.3390/met15101141",
+    "title": "Tensile Performance Sensitivity to Variations of Standard 17-4 PH Heat Treatments on LPBF-Produced Material",
+    "grade": "17-4PH",
+    "test_condition": "Room-temperature tensile testing parallel to build direction per ASTM E8",
+    "start": "1040-NA",
+    "states": [
+      {
+        "id": "930-NA",
+        "label": "930 °C solution / no aging",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 930,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "930-H900",
+        "label": "930 °C solution / H900",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 930,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 480,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "930-H1025",
+        "label": "930 °C solution / H1025",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 930,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 550,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "930-H1150",
+        "label": "930 °C solution / H1150",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 930,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 620,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1040-NA",
+        "label": "1040 °C solution / no aging",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1040-H900",
+        "label": "1040 °C solution / H900",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 480,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1040-H1025",
+        "label": "1040 °C solution / H1025",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 550,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1040-H1150",
+        "label": "1040 °C solution / H1150",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 620,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1150-NA",
+        "label": "1150 °C homogenize / no aging",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "homogenize",
+              "temp_c": 1150,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1150-H900",
+        "label": "1150 °C homogenize / H900",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "homogenize",
+              "temp_c": 1150,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 480,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1150-H1025",
+        "label": "1150 °C homogenize / H1025",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "homogenize",
+              "temp_c": 1150,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 550,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1150-H1150",
+        "label": "1150 °C homogenize / H1150",
+        "recipe": {
+          "power_w": 200,
+          "hatch_um": 90,
+          "point_distance_um": 55,
+          "exposure_us": 85,
+          "layer_um": 50,
+          "rotation_deg": 67,
+          "steps": [
+            {
+              "kind": "homogenize",
+              "temp_c": 1150,
+              "hold_h": 1,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 620,
+              "hold_h": 4,
+              "cooling": "gas",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "LPBF/AlSi10Mg-SLM500": {
+    "dataset": "LPBF",
+    "doi": "10.1007/s11663-021-02365-6",
+    "title": "A Novel T6 Rapid Heat Treatment for AlSi10Mg Alloy Produced by Laser-Based Powder Bed Fusion: Comparison with T5 and Conventional T6 Heat Treatments",
+    "grade": "ALSI10MG",
+    "test_condition": "Room-temperature tensile testing parallel to build direction per ISO 6892, conventional round machined specimens",
+    "start": "AB",
+    "states": [
+      {
+        "id": "AB",
+        "label": "As built",
+        "recipe": {
+          "power_w": 350,
+          "speed_mm_s": 1150,
+          "layer_um": 50,
+          "hatch_um": 170,
+          "beam_um": 80,
+          "build_plate_c": 150,
+          "rotation_deg": 67,
+          "scan_strategy": "bidirectional stripes",
+          "steps": []
+        }
+      },
+      {
+        "id": "T5",
+        "label": "T5 at 160 °C for 4 h",
+        "recipe": {
+          "power_w": 350,
+          "speed_mm_s": 1150,
+          "layer_um": 50,
+          "hatch_um": 170,
+          "beam_um": 80,
+          "build_plate_c": 150,
+          "rotation_deg": 67,
+          "scan_strategy": "bidirectional stripes",
+          "steps": [
+            {
+              "kind": "age",
+              "temp_c": 160,
+              "hold_h": 4,
+              "cooling": "air",
+              "atmosphere": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "T6R",
+        "label": "Rapid T6",
+        "recipe": {
+          "power_w": 350,
+          "speed_mm_s": 1150,
+          "layer_um": 50,
+          "hatch_um": 170,
+          "beam_um": 80,
+          "build_plate_c": 150,
+          "rotation_deg": 67,
+          "scan_strategy": "bidirectional stripes",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 510,
+              "hold_h": 0.16666666666666666,
+              "cooling": "water_quench",
+              "atmosphere": "air"
+            },
+            {
+              "kind": "age",
+              "temp_c": 160,
+              "hold_h": 6,
+              "cooling": "air",
+              "atmosphere": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "T6B",
+        "label": "Benchmark T6",
+        "recipe": {
+          "power_w": 350,
+          "speed_mm_s": 1150,
+          "layer_um": 50,
+          "hatch_um": 170,
+          "beam_um": 80,
+          "build_plate_c": 150,
+          "rotation_deg": 67,
+          "scan_strategy": "bidirectional stripes",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 540,
+              "hold_h": 1,
+              "cooling": "water_quench",
+              "atmosphere": "air"
+            },
+            {
+              "kind": "age",
+              "temp_c": 160,
+              "hold_h": 4,
+              "cooling": "air",
+              "atmosphere": "air"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "LPBF/AlSi10Mg-RenAM500S": {
+    "dataset": "LPBF",
+    "doi": "10.1016/j.jmrt.2026.03.256",
+    "title": "Direct aging of AlSi10Mg alloy produced by powder bed fusion – laser beam: Eliminating the need for solution heat treatment",
+    "grade": "ALSI10MG",
+    "test_condition": "Room-temperature tensile testing parallel to build direction per ASTM E8/E8M",
+    "start": "AB",
+    "states": [
+      {
+        "id": "AB",
+        "label": "As built, V",
+        "recipe": {
+          "power_w": 500,
+          "speed_mm_s": 2500,
+          "layer_um": 60,
+          "hatch_um": 90,
+          "beam_um": 80,
+          "rotation_deg": 67,
+          "focus_offset_mm": 0,
+          "scan_strategy": "meander",
+          "steps": []
+        }
+      },
+      {
+        "id": "DA",
+        "label": "Direct age at 150 °C for 2 h, V",
+        "recipe": {
+          "power_w": 500,
+          "speed_mm_s": 2500,
+          "layer_um": 60,
+          "hatch_um": 90,
+          "beam_um": 80,
+          "rotation_deg": 67,
+          "focus_offset_mm": 0,
+          "scan_strategy": "meander",
+          "steps": [
+            {
+              "kind": "age",
+              "hold_h": 48
+            },
+            {
+              "kind": "age",
+              "temp_c": 150,
+              "hold_h": 2,
+              "heating_rate_c_min": 3,
+              "cooling": "air",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "T6-ASTM",
+        "label": "Standard T6, V",
+        "recipe": {
+          "power_w": 500,
+          "speed_mm_s": 2500,
+          "layer_um": 60,
+          "hatch_um": 90,
+          "beam_um": 80,
+          "rotation_deg": 67,
+          "focus_offset_mm": 0,
+          "scan_strategy": "meander",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 530,
+              "hold_h": 6,
+              "heating_rate_c_min": 8,
+              "cooling": "water_quench",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "age",
+              "temp_c": 160,
+              "hold_h": 6,
+              "heating_rate_c_min": 3,
+              "cooling": "air",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "T6-ISQ",
+        "label": "Alternative T6, V",
+        "recipe": {
+          "power_w": 500,
+          "speed_mm_s": 2500,
+          "layer_um": 60,
+          "hatch_um": 90,
+          "beam_um": 80,
+          "rotation_deg": 67,
+          "focus_offset_mm": 0,
+          "scan_strategy": "meander",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 530,
+              "hold_h": 1,
+              "heating_rate_c_min": 8,
+              "cooling": "water_quench",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "age",
+              "temp_c": 170,
+              "hold_h": 2,
+              "heating_rate_c_min": 3,
+              "cooling": "air",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "LPBF/17-4PH-EOSM280": {
+    "dataset": "LPBF",
+    "doi": "10.1016/j.matdes.2015.05.026",
+    "title": "Effect of retained austenite on subsequent thermal processing and resultant mechanical properties of selective laser melted 17–4 PH stainless steel",
+    "grade": "17-4PH",
+    "test_condition": "Laboratory tensile testing perpendicular to build direction with machined specimens, 0.5 mm/min",
+    "start": "AB",
+    "states": [
+      {
+        "id": "AB",
+        "label": "As fabricated",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": []
+        }
+      },
+      {
+        "id": "H900",
+        "label": "Direct H900",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "age",
+              "temp_c": 480,
+              "hold_h": 1,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "H1025",
+        "label": "Direct H1025",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "age",
+              "temp_c": 550,
+              "hold_h": 4,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "H1150",
+        "label": "Direct H1150",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "age",
+              "temp_c": 620,
+              "hold_h": 4,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA",
+        "label": "Condition A",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 0.5,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA-H900",
+        "label": "Condition A then H900",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 0.5,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 480,
+              "hold_h": 1,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA-H1025",
+        "label": "Condition A then H1025",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 0.5,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 550,
+              "hold_h": 4,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CA-H1150",
+        "label": "Condition A then H1150",
+        "recipe": {
+          "power_w": 190,
+          "speed_mm_s": 787,
+          "layer_um": 40,
+          "hatch_um": 110,
+          "beam_um": 100,
+          "rotation_deg": 60,
+          "scan_strategy": "parallel scan lines",
+          "steps": [
+            {
+              "kind": "solution",
+              "temp_c": 1040,
+              "hold_h": 0.5,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            },
+            {
+              "kind": "age",
+              "temp_c": 620,
+              "hold_h": 4,
+              "cooling": "water_quench",
+              "atmosphere": "vacuum"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "LPBF/TA15-EOSM280": {
+    "dataset": "LPBF",
+    "doi": "10.3390/ma16010160",
+    "title": "Effect of Heat Treatment on the Microstructure and Mechanical Properties of Additive Manufactured Ti-6.5Al-2Zr-1Mo-1V Alloy",
+    "grade": "TA15",
+    "test_condition": "Room-temperature tensile testing parallel to build direction per ISO 6892-1:2009",
+    "start": "AB",
+    "states": [
+      {
+        "id": "AB",
+        "label": "As-built LPBF",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": []
+        }
+      },
+      {
+        "id": "HT1",
+        "label": "630 °C anneal / 2 h",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": [
+            {
+              "kind": "anneal",
+              "temp_c": 630,
+              "hold_h": 2,
+              "heating_rate_c_min": 10,
+              "cooling": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "HT3",
+        "label": "800 °C anneal / 2 h",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": [
+            {
+              "kind": "anneal",
+              "temp_c": 800,
+              "hold_h": 2,
+              "heating_rate_c_min": 10,
+              "cooling": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "HT4",
+        "label": "850 °C anneal / 2 h",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": [
+            {
+              "kind": "anneal",
+              "temp_c": 850,
+              "hold_h": 2,
+              "heating_rate_c_min": 10,
+              "cooling": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "HT5",
+        "label": "900 °C anneal / 2 h",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": [
+            {
+              "kind": "anneal",
+              "temp_c": 900,
+              "hold_h": 2,
+              "heating_rate_c_min": 10,
+              "cooling": "air"
+            }
+          ]
+        }
+      },
+      {
+        "id": "HT6",
+        "label": "950 °C anneal / 2 h",
+        "recipe": {
+          "power_w": 360,
+          "speed_mm_s": 1200,
+          "layer_um": 30,
+          "hatch_um": 120,
+          "steps": [
+            {
+              "kind": "anneal",
+              "temp_c": 950,
+              "hold_h": 2,
+              "heating_rate_c_min": 10,
+              "cooling": "air"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "Borg/CrCoNi-AlTi-anneal": {
+    "dataset": "Borg",
+    "doi": "10.1016/j.jmst.2023.06.016",
+    "title": "Significant annealing-induced hardening effect in nanolaminated-nanotwinned (CrCoNi)97.4Al0.8Ti1.8 medium-entropy alloy by severe cold rolling",
+    "amounts": {
+      "Cr": 32,
+      "Co": 32,
+      "Ni": 33.4,
+      "Al": 0.8,
+      "Ti": 1.8
+    },
+    "test_condition": "Room-temperature tensile testing along the rolling direction at 0.001 per second",
+    "start": "CR",
+    "states": [
+      {
+        "id": "CR",
+        "label": "As rolled",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            }
+          ]
+        }
+      },
+      {
+        "id": "A400",
+        "label": "400 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 400,
+              "hold_h": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "A500",
+        "label": "500 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 500,
+              "hold_h": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "A600",
+        "label": "600 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 600,
+              "hold_h": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "A700",
+        "label": "700 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 700,
+              "hold_h": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "A800",
+        "label": "800 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 800,
+              "hold_h": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "A900",
+        "label": "900 °C anneal / 1 h",
+        "recipe": {
+          "steps": [
+            {
+              "kind": "arc_melt",
+              "atmosphere": "argon"
+            },
+            {
+              "kind": "homogenize",
+              "temp_c": 1200,
+              "hold_h": 12
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 80
+            },
+            {
+              "kind": "recrystallize",
+              "temp_c": 1100,
+              "hold_h": 2
+            },
+            {
+              "kind": "cold_roll",
+              "reduction_pct": 95
+            },
+            {
+              "kind": "anneal",
+              "temp_c": 900,
+              "hold_h": 1
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
