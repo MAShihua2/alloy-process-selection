@@ -44,13 +44,13 @@
       "version": "R5",
       "groups": 13,
       "sources": 13,
-      "optimal_hits": 11,
-      "optimal_rate_pct": 84.61538461538461,
-      "mean_gain_points": 60.76261787356352,
+      "optimal_hits": 10,
+      "optimal_rate_pct": 76.92307692307692,
+      "mean_gain_points": 58.117459606662884,
       "hit_delta_vs_previous_pp": 7.6923076923076925,
       "gain_delta_vs_previous_points": -2.7066009195569904,
       "hit_delta_vs_baseline_pp": 7.6923076923076925,
-      "gain_delta_vs_baseline_points": 2.645158266900634,
+      "gain_delta_vs_baseline_points": 1.5829293565704592,
       "hit_gained": 1,
       "hit_lost": 0,
       "gain_wins": 1,
@@ -58,8 +58,8 @@
       "hit_delta_95_low": 0.0,
       "hit_delta_95_high": 23.076923076923077,
       "gain_delta_95_low": 0.0,
-      "gain_delta_95_high": 7.935474800701901,
-      "largest_gain_contributor": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+      "gain_delta_95_high": 4.748788069711377,
+      "largest_gain_contributor": "archive:10.1016/j.msea.2019.138803",
       "gain_delta_without_largest_points": 0.0
     },
     {
@@ -129,8 +129,8 @@
     "al02_age_direction": {
       "doi": "10.1016/j.msea.2019.138526",
       "title": "Evolution of Guinier-Preston zones in cold-rolled Al0.2CoCrFeNi high-entropy alloy studied by synchrotron small-angle X-ray scattering",
-      "locator": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
-      "support": "After 550 C aging for 25 h or 100 h, tensile yield strength was higher than in the as-rolled control. In a separate recrystallized series, hardness rose during 550 C aging.",
+      "locator": "Section 3.4, Table 1 and Figure 7, tensile yield strength of cold-rolled Al0.2CoCrFeNi",
+      "support": "The reported 0.2% proof stress after 25 h or 100 h of ageing at 550 °C exceeded that of the as-rolled control. Figure 8 concerns the hardness of a different treatment series and is excluded.",
       "transfer": "Use the sign of strengthening only for a documented low-temperature added age in Al0.3CoCrFeNi. Al content and prior annealing differ. No hardness-to-strength numerical conversion is used. The authors' separate CoCrFeMnNi report used a different alloy batch."
     },
     "ti_cr_al_roll": {
@@ -156,7 +156,7 @@
     "ti64_hip_stress_relief": {
       "doi": "10.3390/met11111671",
       "title": "Mechanical Behavior Assessment of Ti-6Al-4V ELI Alloy Produced by Laser Powder Bed Fusion",
-      "locator": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
+      "locator": "Section 4, tensile averages across X, Y and Z builds for stress relief and HIP",
       "support": "Stress-relieved versus HIP mean values were 1141 versus 928 MPa for yield and 6.9 versus 16.1% for fracture elongation. The two groups use the same LPBF parameters.",
       "delta": [
         -213.0,
@@ -166,7 +166,18 @@
         34.0,
         2.9
       ],
-      "transfer": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty."
+      "transfer": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty.",
+      "spread_basis": "Sum of the two reported dispersions for each endpoint. Yield strength: 22 + 12 = 34 MPa. Elongation: 2.3 + 0.6 = 2.9 percentage points. These are conservative analysis scales, not published standard deviations of the differences.",
+      "reported_dispersions": {
+        "stress_relief": [
+          22.0,
+          2.3
+        ],
+        "hip": [
+          12.0,
+          0.6
+        ]
+      }
     }
   },
   "excluded_dois": [
@@ -308,5 +319,6 @@
       "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/report.json",
       "sha256": "3bef30068a7fff35f127f808c84bfc4778d9908764d5181d1f4d8a2d30596075"
     }
-  ]
+  ],
+  "historical_metadata": "Original source and model file identifiers describe the earlier development snapshot. The archive manifest identifies current files. The two corrected Wang/02 temperatures were used for the numerical refit."
 }

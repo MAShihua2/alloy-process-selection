@@ -40,7 +40,7 @@ def second_trial_scope(root):
                 assert hit
             rows[index][col] += int(hit)
     total = [sum(col) for col in zip(*rows)]
-    assert total == [43, 29, 32, 35]
+    assert total == [43, 28, 31, 34]
     return list(zip((*labels, "All series"), rows + [total]))
 
 
@@ -131,6 +131,6 @@ if __name__ == "__main__":
         print(label, *row, sep=",")
     if args.csv:
         with args.csv.open("w", encoding="utf-8", newline="") as stream:
-            out = csv.DictWriter(stream, fieldnames=list(results[0]))
+            out = csv.DictWriter(stream, fieldnames=list(results[0]), lineterminator="\n")
             out.writeheader()
             out.writerows(results)

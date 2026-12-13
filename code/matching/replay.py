@@ -11,6 +11,10 @@ from dataclasses import asdict, dataclass
 from itertools import combinations
 from math import hypot, isclose
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from condition_units import physical_recipe
 
 
 HERE = Path(__file__).resolve().parents[2] / "inputs/matching"
@@ -171,9 +175,13 @@ def analog_contrasts(dataset, points, observations, sources, blocked):
             if ((old.get("kind/anneal") or old.get("kind/stress_relief"))
                     and in_range(old.get("temp_c"), 630., 700.) and in_range(old.get("hold_h"), 2., 6.)):
                 record = sources["ti64_hip_stress_relief"]
+                # The within-study scale is the sum of the two reported dispersions.
+                reported = record["reported_dispersions"]
                 for j, sign in enumerate((-1, 1)):
+                    spread = reported["stress_relief"][j] + reported["hip"][j]
+                    require(isclose(spread, record["spread"][j]), "LPBF/08 dispersion sum")
                     add("ti64_hip_stress_relief", a, b, j, sign, record["delta"][j],
-                        float(hypot(record["spread"][j], (100., 4.)[j])))
+                        float(hypot(spread, (100., 4.)[j])))
     return results
 
 
@@ -204,19 +212,24 @@ def load_groups():
         data, name = cases[key], meta["group"]
         plan = plans[name]
         require(name not in groups and meta["dataset"] == name.split("/")[0], f"Group identity: {name}")
-        require(all(meta[k] == plan[k] for k in ("start", "first", "remaining")), f"Plan: {name}")
+        # The archived prompt identifies recipes, not the new numerical trial order.
+        require(meta["start"] == plan["start"], f"Starting condition: {name}")
         by_role = {item["role"]: item for item in data["measured"]}
         anchors = {meta["start"]: by_role["start"], meta["first"]: by_role["first_trial"]}
-        observed = {sid: row["observed"] for sid, row in anchors.items()}
-        require(len(observed) == 2 and observed == plan["revealed_for_second_trial"], f"Anchors: {name}")
+        observed = plan["revealed_for_second_trial"]
+        require(len(observed) == 2 and set(observed) == {plan["start"], plan["first"]},
+                f"Anchors: {name}")
+        for sid in anchors.keys() & observed.keys():
+            require(anchors[sid]["observed"] == observed[sid], f"Measurements: {name}, {sid}")
         candidates = {meta["aliases"][row["candidate_id"]]: row for row in data["candidates"]}
-        require(set(candidates) == set(plan["remaining"]), f"Candidates: {name}")
+        require(set(candidates) == set(meta["remaining"]), f"Archived candidates: {name}")
         require(not (set(candidates) & set(anchors)), f"Repeated observation: {name}")
         entries = {**anchors, **candidates}
         # Only the keys supply the process order. Prediction values are ignored.
         order = list(plan["baseline_predictions"])
         require(set(order) == set(entries), f"State order: {name}")
-        points = {sid: parse_recipe(entries[sid]["recipe"]) for sid in order}
+        require(set(entries) - set(observed) == set(plan["remaining"]), f"Candidates: {name}")
+        points = {sid: parse_recipe(physical_recipe(name, sid, entries[sid]["recipe"])) for sid in order}
         groups[name] = (meta["dataset"], points, observed)
     require(len(groups) == 43 and set(groups) == set(plans), "Main group coverage")
     require(sum(len(p) for _, p, _ in groups.values()) == 254, "Main condition count")

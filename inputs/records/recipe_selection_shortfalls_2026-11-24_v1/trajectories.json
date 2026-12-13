@@ -3293,17 +3293,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:336"
+      "zenodo:raw:334"
     ],
-    "retained": "zenodo:raw:336",
+    "retained": "zenodo:raw:334",
     "retained_measurements": [
-      855.0
+      634.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
   },
   {
     "group": "Zenodo/13",
@@ -3315,18 +3315,18 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:336",
+      "zenodo:raw:334",
       "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:336",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      855.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
+    "remaining_gap": 20.57808163541597,
+    "optimal_hit": false,
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -3358,226 +3358,226 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:336"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 2,
-    "version": "R1",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336",
-      "zenodo:raw:335"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 0,
-    "version": "R2",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [],
-    "retained": "zenodo:raw:333",
-    "retained_measurements": [
-      289.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 76.62627766871996,
-    "optimal_hit": false,
-    "gain": 0.0
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 1,
-    "version": "R2",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 2,
-    "version": "R2",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336",
-      "zenodo:raw:335"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 0,
-    "version": "R3",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [],
-    "retained": "zenodo:raw:333",
-    "retained_measurements": [
-      289.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 76.62627766871996,
-    "optimal_hit": false,
-    "gain": 0.0
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 1,
-    "version": "R3",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 2,
-    "version": "R3",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336",
-      "zenodo:raw:335"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 0,
-    "version": "R4",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [],
-    "retained": "zenodo:raw:333",
-    "retained_measurements": [
-      289.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 76.62627766871996,
-    "optimal_hit": false,
-    "gain": 0.0
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 1,
-    "version": "R4",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336"
-    ],
-    "retained": "zenodo:raw:336",
-    "retained_measurements": [
-      855.0
-    ],
-    "oracle": "zenodo:raw:336",
-    "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
-  },
-  {
-    "group": "Zenodo/13",
-    "dataset": "Zenodo",
-    "source": "archive:10.1016/j.msea.2019.138803",
-    "paper": "10.1016/j.msea.2019.138803",
-    "budget": 2,
-    "version": "R4",
-    "second_choice": true,
-    "start": "zenodo:raw:333",
-    "tested": [
-      "zenodo:raw:336",
       "zenodo:raw:334"
     ],
+    "retained": "zenodo:raw:334",
+    "retained_measurements": [
+      634.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 2,
+    "version": "R1",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334",
+      "zenodo:raw:335"
+    ],
+    "retained": "zenodo:raw:335",
+    "retained_measurements": [
+      703.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 20.57808163541597,
+    "optimal_hit": false,
+    "gain": 56.048196033303995
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 0,
+    "version": "R2",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [],
+    "retained": "zenodo:raw:333",
+    "retained_measurements": [
+      289.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 76.62627766871996,
+    "optimal_hit": false,
+    "gain": 0.0
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 1,
+    "version": "R2",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334"
+    ],
+    "retained": "zenodo:raw:334",
+    "retained_measurements": [
+      634.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 2,
+    "version": "R2",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334",
+      "zenodo:raw:336"
+    ],
+    "retained": "zenodo:raw:336",
+    "retained_measurements": [
+      855.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 76.62627766871996
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 0,
+    "version": "R3",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [],
+    "retained": "zenodo:raw:333",
+    "retained_measurements": [
+      289.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 76.62627766871996,
+    "optimal_hit": false,
+    "gain": 0.0
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 1,
+    "version": "R3",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334"
+    ],
+    "retained": "zenodo:raw:334",
+    "retained_measurements": [
+      634.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 2,
+    "version": "R3",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334",
+      "zenodo:raw:336"
+    ],
+    "retained": "zenodo:raw:336",
+    "retained_measurements": [
+      855.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 76.62627766871996
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 0,
+    "version": "R4",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [],
+    "retained": "zenodo:raw:333",
+    "retained_measurements": [
+      289.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 76.62627766871996,
+    "optimal_hit": false,
+    "gain": 0.0
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 1,
+    "version": "R4",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334"
+    ],
+    "retained": "zenodo:raw:334",
+    "retained_measurements": [
+      634.0
+    ],
+    "oracle": "zenodo:raw:336",
+    "oracle_utility": 115.75170919921479,
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
+  },
+  {
+    "group": "Zenodo/13",
+    "dataset": "Zenodo",
+    "source": "archive:10.1016/j.msea.2019.138803",
+    "paper": "10.1016/j.msea.2019.138803",
+    "budget": 2,
+    "version": "R4",
+    "second_choice": true,
+    "start": "zenodo:raw:333",
+    "tested": [
+      "zenodo:raw:334",
+      "zenodo:raw:336"
+    ],
     "retained": "zenodo:raw:336",
     "retained_measurements": [
       855.0
@@ -3618,17 +3618,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:336"
+      "zenodo:raw:334"
     ],
-    "retained": "zenodo:raw:336",
+    "retained": "zenodo:raw:334",
     "retained_measurements": [
-      855.0
+      634.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 76.62627766871996
+    "remaining_gap": 29.919447640966624,
+    "optimal_hit": false,
+    "gain": 46.70683002775334
   },
   {
     "group": "Zenodo/13",
@@ -3640,8 +3640,8 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:336",
-      "zenodo:raw:335"
+      "zenodo:raw:334",
+      "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
     "retained_measurements": [
@@ -7346,17 +7346,17 @@
     "start": "POOL|09920283|4",
     "tested": [
       "POOL|09920283|5",
-      "POOL|09920283|7"
+      "POOL|09920283|6"
     ],
-    "retained": "POOL|09920283|7",
+    "retained": "POOL|09920283|6",
     "retained_measurements": [
-      1396.0
+      1142.0
     ],
     "oracle": "POOL|09920283|7",
     "oracle_utility": 188.9934339673729,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 138.4959046909903
+    "remaining_gap": 34.38705746970825,
+    "optimal_hit": false,
+    "gain": 104.10884722128206
   },
   {
     "group": "Zenodo/08",
@@ -7476,17 +7476,17 @@
     "start": "POOL|09920283|4",
     "tested": [
       "POOL|09920283|5",
-      "POOL|09920283|7"
+      "POOL|09920283|6"
     ],
-    "retained": "POOL|09920283|7",
+    "retained": "POOL|09920283|6",
     "retained_measurements": [
-      1396.0
+      1142.0
     ],
     "oracle": "POOL|09920283|7",
     "oracle_utility": 188.9934339673729,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 138.4959046909903
+    "remaining_gap": 34.38705746970825,
+    "optimal_hit": false,
+    "gain": 104.10884722128206
   },
   {
     "group": "Zenodo/08",
@@ -7541,17 +7541,17 @@
     "start": "POOL|09920283|4",
     "tested": [
       "POOL|09920283|5",
-      "POOL|09920283|7"
+      "POOL|09920283|6"
     ],
-    "retained": "POOL|09920283|7",
+    "retained": "POOL|09920283|6",
     "retained_measurements": [
-      1396.0
+      1142.0
     ],
     "oracle": "POOL|09920283|7",
     "oracle_utility": 188.9934339673729,
-    "remaining_gap": 0.0,
-    "optimal_hit": true,
-    "gain": 138.4959046909903
+    "remaining_gap": 34.38705746970825,
+    "optimal_hit": false,
+    "gain": 104.10884722128206
   },
   {
     "group": "Zenodo/06",

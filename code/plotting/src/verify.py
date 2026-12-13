@@ -86,7 +86,7 @@ def main():
  print('eligible',len(exported)-single,'matched groups',sum(d['matched']>0 for d in exported),'matched conditions',nmatch,'switches',sum(d['R11_second']!=d['R5_second'] for d in exported))
  for k in ['R0','R5','R11']:
   print(k,'hit',sum(d[k+'_hit'] for d in exported),'retained mean',mean(d[k+'_score'] for d in exported),'retained trial, hit',collections.Counter((d[k+'_retained'],d[k+'_hit']) for d in exported))
- assert [sum(d[k+'_hit'] for d in exported) for k in ['R0','R5','R11']]==[29,32,35]
+ assert [sum(d[k+'_hit'] for d in exported) for k in ['R0','R5','R11']]==[28,31,34]
  assert hashes==expected
  with open(dest / 'series_audit.csv','w',encoding='utf-8-sig',newline='') as fh:
   writer=csv.DictWriter(fh,fieldnames=list(exported[0]));writer.writeheader();writer.writerows(exported)

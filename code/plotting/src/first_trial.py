@@ -54,7 +54,7 @@ def paired_scores(ax, records, monochrome=False):
                    edgecolors=WHITE if changed else outline,
                    linewidths=.43 if changed else .76, zorder=4 if changed else 3,
                    label=f"{label} ({len(group)})")
-    positions = {"Borg/06": (43.25, 112), "Wang/08": (101, 199), "LPBF/09": (150, 78)}
+    positions = {"Borg/06": (43.25, 112), "LPBF/09": (150, 78)}
     for row in records:
         delta = float(row["gain"])
         if abs(delta) <= 1e-8:
@@ -87,14 +87,14 @@ def make_figure(records, monochrome=False):
 def draw(root, output, monochrome=False):
     records = csv_rows(Path(root) / "plots/fig2_group_audit.csv")
     assert len(records) == 32 and len({r["source"] for r in records}) == 27
-    assert sum(r["changed"] == "True" for r in records) == 6
+    assert sum(r["changed"] == "True" for r in records) == 5
     assert all(abs(float(r["full_score"])-float(r["only_score"])-float(r["gain"])) < 1e-8
                for r in records)
     gains = np.asarray([float(r["gain"]) for r in records])
     unchanged = np.asarray([r["changed"] != "True" for r in records])
     assert np.allclose(gains[unchanged], 0, atol=1e-8)
-    assert np.count_nonzero(np.abs(gains) > 1e-8) == 3
-    assert round(float(gains.mean()), 2) == 1.84
+    assert np.count_nonzero(np.abs(gains) > 1e-8) == 2
+    assert round(float(gains.mean()), 2) == 0.76
     with plt.rc_context():
         configure()
         fig = make_figure(records, monochrome)

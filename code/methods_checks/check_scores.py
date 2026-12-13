@@ -47,7 +47,7 @@ def verify_interval():
     # Inclusive linear quantiles at 1/40 and 39/40 match NumPy percentile.
     cutoffs = quantiles(boot, n=40, method="inclusive")
     result = (fmean(differences), cutoffs[0], cutoffs[-1])
-    require([round(x, 2) for x in result] == [1.84, -0.32, 5.07], "Fig. 4 interval mismatch.")
+    require([round(x, 2) for x in result] == [0.76, -0.45, 2.86], "Fig. 4 interval mismatch.")
     print("Fig. 4: mean %.2f points, 95%% interval %.2f to %.2f" % result)
 
 

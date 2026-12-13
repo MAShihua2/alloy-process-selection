@@ -306,7 +306,7 @@ def draw(root, output):
               (("Shortlist+Lit", "R11", "One-point candidate filter", "o", FEEDBACK),
                ("fixed_feedback_shrinkage", "R11", "Fixed $k=8$ (LPBF only)", "^", EVIDENCE)),
               ((-17.5, 11.4), (-5.7, 1.85)), ((-15, -10, -5, 0, 5, 10), (-5, -4, -3, -2, -1, 0, 1)))),
-            ("figS3", "Groups absent from the initial predictor fits", held_out_cohorts,
+            ("figS3", "Series absent from early fitting and model selection", held_out_cohorts,
              (metric_lookup(comparison["out_of_distribution"]),)),
             ("figS4", "Ageing evidence changes the second trial in Al0.3CoCrFeNi", aging_case, (root,)),
             ("figS5", "Sensitivity to feedback amplitude in LPBF", lpbf_sensitivity,

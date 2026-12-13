@@ -43,7 +43,7 @@ def check(full):
                 if not equivalent(x, y, tolerance):
                     raise ValueError(f"{path.name}, row {line}, {field} differs, expected {x}, found {y}")
         verified.append(path.name)
-    if len(verified) != (27 if full else 20):
+    if len(verified) != (31 if full else 24):
         raise ValueError(f"Unexpected set of tables: {verified}")
     print(f"Verified {len(verified)} regenerated CSV tables against data/.")
 

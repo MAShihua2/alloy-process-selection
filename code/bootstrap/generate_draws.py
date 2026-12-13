@@ -1,4 +1,4 @@
-"""Rebuild all three source-resampling arrays from the seed and check the archived draws."""
+"""Rebuild all six source-resampling arrays from the seed and check the archived draws."""
 import csv
 import gzip
 from pathlib import Path
@@ -13,7 +13,7 @@ def main():
         n_ablation = len({r["source"] for r in csv.DictReader(f)})
     out = ROOT / "generated/bootstrap"
     out.mkdir(exist_ok=True, parents=True)
-    for size in sorted({6, n_ablation, 36}):
+    for size in sorted({6, 15, 16, n_ablation, 35, 36}):
         draws = np.random.default_rng(20261123).integers(size, size=(2000, size))
         name = f"source_indices_{size}.csv.gz"
         with gzip.open(inputs / "bootstrap" / name, "rt", encoding="ascii") as f:
@@ -21,7 +21,7 @@ def main():
         np.testing.assert_array_equal(draws, previous)
         with gzip.open(out / name, "wt", encoding="ascii", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows(draws)
-    print("Verified the 2,000 bootstrap samples for each set of 6, 27 and 36 sources.")
+    print("Verified the 2,000 bootstrap samples for each set of 6, 15, 16, 27, 35 and 36 sources.")
 
 
 if __name__ == "__main__":

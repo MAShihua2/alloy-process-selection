@@ -2,8 +2,14 @@
 import csv
 import json
 from pathlib import Path
+from statistics import fmean
+from collections import Counter
+import sys
 from math import isclose
 from selection import RESULTS, ROOT, LM, load, write, check
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from condition_units import physical_recipe, RATE_RECORDS, RATE
 
 def rows(path):
     with path.open(encoding="utf-8-sig", newline="") as f:
@@ -12,9 +18,31 @@ def rows(path):
 def packed(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
+def check_language_model_subset(selected):
+    # Use the same main-series cohort for both rules, excluding every series
+    # whose historical prompt showed an encoded rate under a physical label.
+    common = sorted(group for group, rule in selected
+                    if rule == "R11" and selected[group, rule]["cohort"] == "main"
+                    and selected[group, rule]["dataset"] in {"Borg", "LPBF"})
+    retained = [g for g in common if g not in RATE_RECORDS]
+    check((len(common), len(retained)) == (30, 26), "archived prompt rate subset")
+    out = {}
+    for rule, expected in (("R11", 20), ("LM+M+L", 18)):
+        rows_used = [selected[g, rule] for g in retained]
+        nhit = sum(float(r["hit"]) for r in rows_used)
+        gain = fmean(float(r["cumulative_gain"]) for r in rows_used)
+        check(nhit == expected, (rule, "hit count excluding encoded rates"))
+        out[rule] = dict(hits=int(nhit), mean_gain=gain)
+        print(f"Excluding prompts with encoded strain rates: {rule} {int(nhit)}/26, mean gain {gain:.6f}.")
+    audit = dict(included=retained, excluded=sorted(set(common) - set(retained)), results=out)
+    (RESULTS / "language_model_rate_subset.json").write_text(
+        json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main():
     papers = {r["series"]: r for r in rows(ROOT.parent/"data/series.csv")}
     records = rows(RESULTS/"condition_scores.csv")
+    selected = {(r["series"],r["code"]):r for r in rows(RESULTS/"selection_by_series.csv")}
     cases = load(LM/"agent_inputs.json")
     aliases = load(LM/"replay_mapping.json")
     routes = {}
@@ -26,14 +54,19 @@ def main():
             role = item.get("role", "candidate")
             name = roles[role] if role in roles else ids["aliases"][item["candidate_id"]]
             check((group,name) not in routes, (group,name))
-            routes[group,name] = (role, item)
+            routes[group,name] = item
     check(len(routes)==len(records)==295, "Condition count")
     data = []
     for x in records:
         g, c = x["series"], x["condition"]
-        role, item = routes.pop((g,c))
+        item = routes.pop((g,c))
         p = papers[g]
-        r = item["recipe"]
+        # The archived requests precede the temperature correction. Only use
+        # their route identities and descriptions. Trial roles follow the refit.
+        plan = selected[g, "R0"]
+        role = ("start" if c == plan["start"] else
+                "first_trial" if c == plan["first"] else "candidate")
+        r = physical_recipe(g, c, item["recipe"])
         if "observed" in item:
             measured = [float(x[k]) for k in ("yield_strength_MPa", "elongation_pct") if x[k]]
             check(len(measured)==len(item["observed"]) and all(isclose(u,v,abs_tol=1e-7)
@@ -45,8 +78,13 @@ def main():
                          other_settings=packed(r["other_process_and_test_settings"]),
                          source=p["publication_url"],locator=p["locator"],link_basis=p["link_basis"]))
     check(not routes, "Unused condition")
+    check(Counter(r["role"] for r in data) == {"start": 49, "first_trial": 49, "candidate": 197},
+          "Reconstructed trial roles")
+    rates = Counter(r["series"] for r in data if RATE in json.loads(r["other_settings"]))
+    check(rates == {g: n for g, (_, rate, n) in RATE_RECORDS.items() if rate is not None},
+          "Verified strain-rate records")
     write("conditions.csv", data)
-    selected = {(r["series"],r["code"]):r for r in rows(RESULTS/"selection_by_series.csv")}
+    check_language_model_subset(selected)
     summary = []
     for g,p in papers.items():
         if p["cohort"]!="main":

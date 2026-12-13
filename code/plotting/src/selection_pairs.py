@@ -74,6 +74,6 @@ if __name__ == "__main__":
         print(f"{name}: {mean:.2f}  (95% interval {lo:.2f}, {hi:.2f})")
     if args.csv:
         with args.csv.open("w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=list(pairs[0]))
+            writer = csv.DictWriter(f, fieldnames=list(pairs[0]), lineterminator="\n")
             writer.writeheader()
             writer.writerows(pairs)

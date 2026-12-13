@@ -168,9 +168,9 @@ def verify_counts():
  assert sum(int(r['matched'])>0 for r in rows)==5
  assert sum(int(r['matched']) for r in rows)==8
  assert sum(r['R11_second']!=r['R5_second'] for r in rows)==4
- assert sum(int(r['R11_retained'])==1 for r in rows)==23
- assert sum(int(r['R11_retained'])==2 for r in rows)==20
- assert sum(int(r['R11_hit']) for r in rows)==35
+ assert sum(int(r['R11_retained'])==1 for r in rows)==22
+ assert sum(int(r['R11_retained'])==2 for r in rows)==21
+ assert sum(int(r['R11_hit']) for r in rows)==34
  assert all((int(r['remaining'])+2)==int(r['routes']) for r in rows)
  assert all(r['R11_second']==r['R5_second'] for r in rows if int(r['matched'])==0)
 # A process ID denotes a route, never a replicate. The five-route walk is schematic.
@@ -426,7 +426,7 @@ def c():
  begin('c-Decision-sequence')
  framed_panel('c',800,1039,('Sequential testing and final selection','两次追加试验与最终保留'))
  line(397 if not zh else 265,810,397 if not zh else 265,824,pale,1.18)
- tx(414 if not zh else 282,823,('Trial 1 retained in 23 series, trial 2 in 20','23 个系列保留首测工艺，20 个系列保留二测工艺'),14.85,False,mx=317 if not zh else 439)
+ tx(414 if not zh else 282,823,('Trial 1 retained in 22 series, trial 2 in 21','22 个系列保留首测工艺，21 个系列保留二测工艺'),14.85,False,mx=317 if not zh else 439)
  for i,(t,co) in enumerate([(('Measured','已测'),feedback),(('Untested','未测'),initial),(('Selected for testing','本轮选中'),evidence)]):
   x=([860,970,1085] if zh else [755,887,1019])[i]
   if i==2:mark(x,813)

@@ -387,5 +387,23 @@
     "estimated_from": "Source-equal cross-fitted baseline residual second moments.",
     "conditioning": "Gaussian covariance update on the two revealed endpoint vectors."
   },
-  "uncertainty_intervals": "Illustrative paired 95% bootstrap intervals from resampling papers 2000 times."
+  "uncertainty_intervals": "Illustrative paired 95% bootstrap intervals from resampling papers 2000 times.",
+  "temperature_correction": {
+    "source": "10.1016/j.actamat.2016.06.063",
+    "table": 3,
+    "zenodo_excel_rows": [
+      100,
+      101
+    ],
+    "temperatures_K": [
+      1123,
+      1173
+    ],
+    "temperatures_C": [
+      849.85,
+      899.85
+    ],
+    "scope": "Numerical predictors and derived choices. Archived language model requests remain unchanged."
+  },
+  "historical_metadata": "Original source and model file identifiers describe the earlier development snapshot. The archive manifest identifies current files. The two corrected Wang/02 temperatures were used for the numerical refit."
 }

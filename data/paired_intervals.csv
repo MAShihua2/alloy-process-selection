@@ -3,4 +3,4 @@ main,R11 minus R5,43,36,cumulative_gain,points,0.3832510064819516,0.0,0.84924387
 main,R11 minus R5,43,36,hit,percentage points,6.976744186046512,0.0,15.217391304347826
 independent,R5 minus pure,6,6,cumulative_gain,points,10.545839957604663,0.0,31.637519872813993
 independent,R5 minus pure,6,6,hit,percentage points,16.666666666666668,0.0,50.0
-"main, >=2 remaining",both measurements minus start only,32,27,cumulative_gain,points,1.8389515680802946,-0.3194596568090544,5.070687494702967
+"main, >=2 remaining",both measurements minus start only,32,27,cumulative_gain,points,0.7643560221519117,-0.4510018684363121,2.8616852146263914

@@ -383,36 +383,36 @@
     "dataset": "Zenodo",
     "source": "archive:10.1016/j.msea.2019.138803",
     "start": "zenodo:raw:333",
-    "first": "zenodo:raw:336",
-    "first_hit": true,
+    "first": "zenodo:raw:334",
+    "first_hit": false,
     "second_choice": true,
     "arms": {
       "R0": {
         "chosen": "zenodo:raw:335",
-        "retained": "zenodo:raw:336",
-        "hit": true,
-        "gain": 76.62627766871996
+        "retained": "zenodo:raw:335",
+        "hit": false,
+        "gain": 56.048196033303995
       },
       "pure": {
-        "chosen": "zenodo:raw:335",
+        "chosen": "zenodo:raw:336",
         "retained": "zenodo:raw:336",
         "hit": true,
         "gain": 76.62627766871996
       },
       "R1": {
         "chosen": "zenodo:raw:335",
-        "retained": "zenodo:raw:336",
-        "hit": true,
-        "gain": 76.62627766871996
+        "retained": "zenodo:raw:335",
+        "hit": false,
+        "gain": 56.048196033303995
       },
       "R2": {
-        "chosen": "zenodo:raw:335",
+        "chosen": "zenodo:raw:336",
         "retained": "zenodo:raw:336",
         "hit": true,
         "gain": 76.62627766871996
       },
       "R5": {
-        "chosen": "zenodo:raw:335",
+        "chosen": "zenodo:raw:336",
         "retained": "zenodo:raw:336",
         "hit": true,
         "gain": 76.62627766871996
@@ -875,16 +875,16 @@
         "gain": 104.10884722128206
       },
       "R2": {
-        "chosen": "POOL|09920283|7",
-        "retained": "POOL|09920283|7",
-        "hit": true,
-        "gain": 138.4959046909903
+        "chosen": "POOL|09920283|6",
+        "retained": "POOL|09920283|6",
+        "hit": false,
+        "gain": 104.10884722128206
       },
       "R5": {
-        "chosen": "POOL|09920283|7",
-        "retained": "POOL|09920283|7",
-        "hit": true,
-        "gain": 138.4959046909903
+        "chosen": "POOL|09920283|6",
+        "retained": "POOL|09920283|6",
+        "hit": false,
+        "gain": 104.10884722128206
       }
     },
     "utility": {

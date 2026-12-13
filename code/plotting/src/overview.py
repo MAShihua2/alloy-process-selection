@@ -9,7 +9,7 @@ from matplotlib.colors import LinearSegmentedColormap, Normalize, to_rgb
 from matplotlib.lines import Line2D
 import numpy as np
 
-from nc_style import configure, WIDTH, HIT_RAMP, GAIN_RAMP, DENSITY_FILL, save, INK, INITIAL, FEEDBACK, EVIDENCE, GRID, WHITE
+from nc_style import SANS, configure, WIDTH, HIT_RAMP, GAIN_RAMP, DENSITY_FILL, save, INK, INITIAL, FEEDBACK, EVIDENCE, GRID, WHITE
 
 
 DATASETS = ("Borg", "Wang", "LPBF", "合计")
@@ -70,8 +70,8 @@ def matrix(ax, values, cmap, norm, names):
     for spine in ax.spines.values():
         spine.set_visible(False)
     for (i,j), value in np.ndenumerate(values):
-        ax.text(j+.5, i+.5, format(value,'.2f'), ha="center", va="center",
-                color="black", family="Arial", fontsize=7.6, weight="normal")
+        ax.text(j+.5, i+.5, ('—' if np.isnan(value) else format(value,'.2f')), ha="center", va="center",
+                color="black", family=SANS, fontsize=7.6, weight="normal")
     for pos in (3,5,8):
         ax.axhline(pos,color=WHITE,lw=2.3)
     ax.axvline(3,color=WHITE,lw=1.6)
@@ -83,7 +83,7 @@ def ramp_key(fig, right, y, cmap, norm):
     ax.pcolormesh(np.linspace(0,1,128).reshape(1,-1),cmap=cmap,edgecolors='face',linewidth=.07)
     ax.axis('off')
     for x,val,align in [(-.075,norm.vmin,'right'),(1.075,norm.vmax,'left')]:
-        ax.text(x,.5,f'{val:g}',va='center',ha=align,fontsize=7.6,color="black",family="Arial",weight="normal",transform=ax.transAxes)
+        ax.text(x,.5,f'{val:g}',va='center',ha=align,fontsize=7.6,color="black",family=SANS,weight="normal",transform=ax.transAxes)
 
 
 def paired_panel(ax, rows):
@@ -153,7 +153,7 @@ def selection_figure(root):
     selection_heading(fig,right,from_top(11),"b","Gain over the starting score")
     for i,(key,g,method_color) in enumerate(zip(featured,gains,RULE_COLORS)):
         rec=tab[key,"合计"]
-        n=int(rec["工艺组数"]); hits=int(rec["命中组数"]); assert n==len(g)==43 and shared==19
+        n=int(rec["工艺组数"]); hits=int(rec["命中组数"]); assert n==len(g)==43 and shared==18
         y=2-i
         base=100*shared/n; rate=100*hits/n
         ax1.barh(y,base, height=.57,color=DENSITY_FILL,edgecolor=WHITE,linewidth=.55)
@@ -196,8 +196,20 @@ def selection_figure(root):
                                           (Normalize(50,100),Normalize(0,65)))):
         x=(left,right)[j]
         ax=fig.add_axes([x,from_top(448),width,163/height])
-        vals=np.array([[float(tab[k,ds][field]) for ds in DATASETS] for k in RULES])
-        assert norm.vmin<=vals.min() and vals.max()<=norm.vmax
+        # The All column here is restricted to 43-series methods. The four
+        # language-model rules cover just 30 series and have no Wang results.
+        vals = np.full((len(RULES), len(DATASETS)), np.nan)
+        for i, key in enumerate(RULES):
+            is_lm = RULES[key].startswith("LM")
+            for c, (ds, n) in enumerate(zip(DATASETS, (8, 13, 22, 43))):
+                if is_lm and ds in ("Wang", "合计"):
+                    if ds == "合计":
+                        assert int(tab[key, ds]["工艺组数"]) == 30
+                    continue
+                assert int(tab[key, ds]["工艺组数"]) == n
+                vals[i, c] = float(tab[key, ds][field])
+        assert np.isnan(vals).sum() == 8
+        assert norm.vmin <= np.nanmin(vals) and np.nanmax(vals) <= norm.vmax
         ramp = ramps[j]
         matrix(ax,vals,ramp,norm,j==0)
         ramp_key(fig,x+width,from_top(261.7),ramp,norm)

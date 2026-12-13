@@ -56,8 +56,12 @@ def language_inputs():
         for tag, choice in sorted(found[code].items()):
             meta = aliases[tag]
             rows.append(dict(series=meta["group"], arm=code, case_id=tag,
+                             included_in_analysis=int(not meta["group"].startswith("Zenodo/")),
+                             exclusion_reason="Wang inputs predate the temperature correction" if meta["group"].startswith("Zenodo/") else "",
                              input_origin="direct" if tag in cases else "reused from " + code[:-2],
                              chosen_alias=choice, chosen_condition=meta["aliases"][choice]))
+    check(len(rows) == 196 and sum(r["included_in_analysis"] for r in rows) == 144,
+          "4 LM settings covering 30 main and 6 additional series each")
     write("lm_choices.csv", rows)
     print("Verified four LM input sets, 108 direct records and 196 choices including reuse.")
 
@@ -86,7 +90,7 @@ def diagnostics():
     # Printed Table S1. The last entry is omitted in the paper for LPBF strength.
     printed = {("Borg",0):(.846,.909,-.976,451.55,-.270,75.2),
                ("Borg",1):(.797,.919,-1.590,29.28,-.076,82.0),
-               ("Zenodo",0):(1.,.766,-.073,271.54,.347,78.7),
+               ("Zenodo",0):(1.,.767,-.017,260.24,.389,79.0),
                ("LPBF",0):(.988,.929,.204,167.22,-.197,None),
                ("LPBF",1):(.958,.953,-.256,24.32,.130,90.)}
     split = load(DATA / "predictor_diagnostics.json")
@@ -162,7 +166,7 @@ def intervals():
                             difference=mean(v for _,v in pairs),lower_95=lo,upper_95=hi))
     pairs = [(r["source"],float(r["gain"])) for r in read(DATA / "fig2_group_audit.csv")]
     lo,hi = paired_interval(pairs)
-    check((round(lo,2),round(hi,2))==(-.32,5.07), "Fig. 4 interval")
+    check((round(lo,2),round(hi,2))==(-.45,2.86), "Fig. 4 interval")
     out.append(dict(cohort="main, >=2 remaining",contrast="both measurements minus start only",series=len(pairs),
                     sources=len(set(s for s,_ in pairs)),measure="cumulative_gain",unit="points",
                     difference=mean(v for _,v in pairs),lower_95=lo,upper_95=hi))

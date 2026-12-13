@@ -4,6 +4,8 @@ Run with Python 3.10+ from any directory. No packages or network are required.
 Inputs are never modified. All reported statistics use unrounded scores.
 This script evaluates recorded selections, including the language-model
 selections. It does not train predictors or issue new model requests.
+Wang prompts predate the temperature correction. We check their original
+candidate aliases but exclude these series from all four LM comparisons.
 """
 
 import csv
@@ -157,7 +159,10 @@ def cases():
             label, lm_picks = lm[group]
             check(label["cohort"] == cohort, group)
             start, first, remaining = (plan[x] for x in ("start", "first", "remaining"))
-            for other in (extra, label):
+            # A corrected Wang predictor changed the first trial in Wang/13.
+            # The archived Wang prompts do not correspond to the new fits.
+            include_lm = not group.startswith("Zenodo/")
+            for other in ((extra, label) if include_lm else (extra,)):
                 check((other["start"], other["first"], other["remaining"]) ==
                       (start, first, remaining), f"{group} candidate set")
             scale = SCALES[group.split("/")[0]]
@@ -214,7 +219,8 @@ def cases():
                     near(values[sid], max(values.values()), f"{group} {code} score")
             if not matched:
                 check(picks["R11"] == picks["R5"], f"{group} no matched evidence")
-            picks.update(lm_picks)
+            if include_lm:
+                picks.update(lm_picks)
             yield ("main" if cohort == "development" else "independent", group, source,
                    obs, start, first, remaining, picks, matched)
 
@@ -235,6 +241,9 @@ def evaluate():
                                    elongation_pct=y[1] if len(y) == 2 else "",
                                    score=score[state], optimum=int(optimum - score[state] <= EPS)))
         for rule, name in RULES.items():
+            if rule in LM_CODES.values() and rule not in picks:
+                check(dataset == "Zenodo", (group, rule))
+                continue
             # Uniform sampling is integrated exactly, separately within each series.
             uniform = rule == "random"
             second = remaining if uniform else [picks[rule]]
@@ -285,20 +294,23 @@ def verify(rows, summary):
             for field, header in (("series", "工艺组数"), ("hits", "命中组数"),
                                   ("hit_rate_pct", "最优命中率（%）"), ("mean_gain", "平均累计提升（分）")):
                 near(summary[key][field], float(row[header]), (key, field))
-    check(keys == {k for k in summary if k[0] == "main"} and len(keys) == 48, "Fig. 2 coverage")
+    check(keys == {k for k in summary if k[0] == "main"} and len(keys) == 44, "Fig. 2 coverage")
+    for rule in RULES:
+        n = 30 if rule in LM_CODES.values() else 43
+        check(summary["main",rule,"All"]["series"] == n, (rule, "series count"))
     main = [summary["main", code, "All"] for code in ("R0", "R5", "R11")]
-    check([x["hits"] for x in main] == [29, 32, 35] and main[0]["first_hits"] == 19,
+    check([x["hits"] for x in main] == [28, 31, 34] and main[0]["first_hits"] == 18,
           "Fig. 2 hit totals")
     initial, feedback, literature = [x["mean_retained"] for x in main]
     check([round(x, 2) for x in (feedback - initial, literature - feedback,
-                                 literature - initial)] == [4.28, 0.38, 4.67], "score changes")
+                                 literature - initial)] == [3.96, 0.38, 4.34], "score changes")
     by_key = {(r["series"], r["code"]): r for r in rows}
     matched = [r for r in rows if r["code"] == "R11" and r["matched"]]
     changed = [r for r in matched if r["second"] != by_key[r["series"], "R5"]["second"]]
     better = [r for r in changed if r["retained_score"] > by_key[r["series"], "R5"]["retained_score"] + EPS]
     check((len(matched), len(changed), len(better)) == (5, 4, 3), "Fig. 5")
     for record in load(CONTROLS / "trajectories.json"):
-        if record["budget"] == 2:
+        if record["budget"] == 2 and not record["group"].startswith("Zenodo/"):
             r = by_key[record["group"], LM_CODES[record["version"]]]
             check([r["first"], r["second"]] == record["tested"]
                   and r["retained"] == record["retained"] and r["hit"] == record["optimal_hit"],

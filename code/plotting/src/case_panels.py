@@ -310,7 +310,7 @@ def independent_figure(root, monochrome=False):
     w = WIDTH*72
     selection_heading(fig, .015, 1-10.8/height, "a", "CrCoNi–AlTi annealing series")
     selection_heading(fig, .508, 1-10.8/height, "b", "Retained score by trial")
-    selection_heading(fig, .015, 1-176/height, "c", "Gains across six independent series")
+    selection_heading(fig, .015, 1-176/height, "c", "Gains across six additional series")
     strength_ductility(_prediction_axes(fig, 42, 24, 203, 118), record, case, monochrome)
     retained_scores(_prediction_axes(fig, 298, 24, 207, 118), case, monochrome)
     all_series(_prediction_axes(fig, 79, 198, 428, 43),

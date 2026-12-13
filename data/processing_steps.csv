@@ -269,9 +269,9 @@ main,Wang,Zenodo/01,zenodo:partial:21,Wang/01,1,homogenize,1150.0,6.0,,,,,,,homo
 main,Wang,Zenodo/01,zenodo:partial:21,Wang/01,2,roll,20.0,,60.0,,,,,,roll,,
 main,Wang,Zenodo/01,zenodo:partial:21,Wang/01,3,anneal,750.0,50.0,,,,,,,anneal,,recrystallization
 main,Wang,Zenodo/02,POOL|c771dd22|31,Wang/02,1,cold_roll,20.0,,60.0,,,,,,cold_roll,,
-main,Wang,Zenodo/02,POOL|c771dd22|31,Wang/02,2,age,1123.0,1.0,,,,,,,age,,
+main,Wang,Zenodo/02,POOL|c771dd22|31,Wang/02,2,age,849.85,1.0,,,,,,,age,,
 main,Wang,Zenodo/02,POOL|c771dd22|32,Wang/02,1,cold_roll,20.0,,60.0,,,,,,cold_roll,,
-main,Wang,Zenodo/02,POOL|c771dd22|32,Wang/02,2,age,1173.0,5.0,,,,,,,age,,
+main,Wang,Zenodo/02,POOL|c771dd22|32,Wang/02,2,age,899.85,5.0,,,,,,,age,,
 main,Wang,Zenodo/02,POOL|c771dd22|33,Wang/02,1,cold_roll,20.0,,60.0,,,,,,cold_roll,,
 main,Wang,Zenodo/02,POOL|c771dd22|33,Wang/02,2,age,899.85,5.0,,,,,,,age,,
 main,Wang,Zenodo/02,POOL|c771dd22|33,Wang/02,3,age,699.85,5.0,,,,,,,age,,

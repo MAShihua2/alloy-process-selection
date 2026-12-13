@@ -1,6 +1,9 @@
 """Shared figure settings. Values in typographic points at 183 mm width."""
 from pathlib import Path
 import matplotlib as mpl
+from matplotlib import font_manager
+AVAILABLE = {font.name for font in font_manager.fontManager.ttflist}
+SANS = next(name for name in ("Arial", "Liberation Sans", "DejaVu Sans") if name in AVAILABLE)
 # Two base inks and their tints, shared by main and supplementary figures.
 INK = '#142F42'
 MUTED = '#405E72'
@@ -31,7 +34,7 @@ def cell_ink(rgba):
 
 def configure():
     mpl.rcParams.update({
-      'font.family':'Arial', 'font.size':7.0, 'mathtext.fontset':'stixsans',
+      'font.family':SANS, 'font.size':7.0, 'mathtext.fontset':'stixsans',
       'axes.labelsize':7.0,'axes.titlesize':7.5,'axes.titleweight':'bold',
       'axes.edgecolor':'black','axes.labelcolor':'black','axes.titlecolor':TITLE,'axes.linewidth':0.58,
       'axes.spines.top':False,'axes.spines.right':False,'axes.axisbelow':True,

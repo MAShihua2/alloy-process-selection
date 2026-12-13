@@ -67,6 +67,7 @@ def main():
     execute("analysis/manuscript.py")
     if args.full:
         execute("methods_checks/reference_sensitivity.py")
+    execute("robustness.py")
     execute("analysis/check_tables.py", *(["--full"] if args.full else []))
     print("\nAll requested checks passed. Tables are in generated/.")
 

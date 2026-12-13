@@ -36,13 +36,13 @@
       "version": "R5",
       "groups": 13,
       "sources": 13,
-      "optimal_hits": 11,
-      "optimal_rate_pct": 84.61538461538461,
-      "mean_gain_points": 60.76261787356352,
+      "optimal_hits": 10,
+      "optimal_rate_pct": 76.92307692307692,
+      "mean_gain_points": 58.117459606662884,
       "hit_delta_vs_previous_pp": 7.6923076923076925,
       "gain_delta_vs_previous_points": -2.7066009195569904,
       "hit_delta_vs_baseline_pp": 7.6923076923076925,
-      "gain_delta_vs_baseline_points": 2.645158266900634,
+      "gain_delta_vs_baseline_points": 1.5829293565704592,
       "hit_gained": 1,
       "hit_lost": 0,
       "gain_wins": 1,
@@ -50,8 +50,8 @@
       "hit_delta_95_low": 0.0,
       "hit_delta_95_high": 23.076923076923077,
       "gain_delta_95_low": 0.0,
-      "gain_delta_95_high": 7.935474800701901,
-      "largest_gain_contributor": "component-b92cdaeff84306c7e5f4e982987c724debc0a20119f4385cc29abddba063abd0",
+      "gain_delta_95_high": 4.748788069711377,
+      "largest_gain_contributor": "archive:10.1016/j.msea.2019.138803",
       "gain_delta_without_largest_points": 0.0
     },
     {
@@ -82,14 +82,11 @@
   ],
   "improves_both_all_datasets": true,
   "sha256": {
-    "budget_trend.png": "e38ca6f7bf451e74a83c629f0dd48d518312cf6ca48645eef50afd258f6db93e",
-    "choices_before_scoring.json": "2cb4fe9b6a8b0c73e84dd04c0b081764cb91b562be8b6229f8a8bfb412ff9cc5",
+    "choices_before_scoring.json": "bf0a3bdafee357b3208347b60648a640a9965c69375ef09f945362e1dabcb617",
     "fit_audit.json": "82906e95cddf5356cee9474a670bea2fc6efa1159e428396b32f3bb04028b763",
-    "iteration_trend.png": "6c10ef8d1d47b80bac05240bfdc351ca8dd80b179fbdca21e856610fa4ef6448",
-    "metrics.csv": "682c3a43dcd83473bf07a5eb3f73fa76d4607742fc0f7cffe8cb6b09d3c0504d",
-    "protocol.json": "34e331f2b1bdef87d3ac893428cc79069dbaa475d1f9027331b5ca9ef75d85d0",
-    "response_models.json": "15fe4565aefd748679c86e3a266c6b2feee2d3aac863c179b8874e18016b0c84",
-    "summary.md": "14930be8305b8cf76abd11414efdab3bf7b783d3b0af2933d650557f0aa906cd",
-    "trajectories.json": "329c09140e992a311d82414e983ee3ef54b31658145c60df2b82b3c524bc8f50"
+    "metrics.csv": "c2476d9f9e1ef9e005ebda1c39474acfc0af6acfad41bddda42892845298e985",
+    "protocol.json": "714e11268d115e20fccf29bbc0390b70706b02815a2dfa0355e77cf16e844fe6",
+    "response_models.json": "5c6f92c991906bff8bcf1b2b965ed1f7639ff01b9603f2244891418ca18b4bd9",
+    "trajectories.json": "d06f35fb568c1ebbf416268cdc8806893afd5c4ce204b9cc4a7bc1ff39f53557"
   }
 }

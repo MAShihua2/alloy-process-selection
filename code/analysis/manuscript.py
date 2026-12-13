@@ -72,9 +72,9 @@ def paired():
         near(100 * (float(c["hit"]) - float(a["hit"])), p["hit_pp"], group)
     write("Fig2_paired.csv", pairs)
     comparisons = [
-        ("hit_pp", "R11 minus R0", "hit", "percentage points", (13.95, 2.33, 26.00)),
-        ("gain", "R11 minus R0", "cumulative_gain", "points", (4.67, 1.08, 9.71)),
-        ("feedback_vs_ranking", "R5 minus pure", "cumulative_gain", "points", (.96, -.48, 2.92))]
+        ("hit_pp", "R11 minus R0", "hit", "percentage points", (13.95, 2.33, 26.67)),
+        ("gain", "R11 minus R0", "cumulative_gain", "points", (4.34, 1.00, 9.44)),
+        ("feedback_vs_ranking", "R5 minus pure", "cumulative_gain", "points", (.17, -2.29, 2.45))]
     out = []
     for key, contrast, measure, unit, expected in comparisons:
         records = [(p["source"], p[key]) for p in pairs]
@@ -92,7 +92,7 @@ def paired():
     check(prediction_choices.counts(records) == [list(map(int, r[1:])) for r in table[-3:]], "Table S7")
     groups = [dict(subset=label, series=n, R0_hits=x, R5_hits=y, R11_hits=z)
               for label, (n, x, y, z) in prediction_choices.second_trial_scope(ROOT)]
-    check([g["series"] for g in groups] == [19, 5, 19, 43], "second trial scope")
+    check([g["series"] for g in groups] == [18, 5, 20, 43], "second trial scope")
     write("second_trial_scope.csv", groups)
     print("Checked 43 Fig. 2 comparisons, 32 Fig. 3 series and Table S7.")
 

@@ -107,18 +107,18 @@ def case_scores():
 
 def main_evaluation(cases):
     print("Main evaluation (43 series)")
-    for arm, n, gain in [("R0", 29, 42.47), ("pure", 32, 45.79), ("R5", 32, 46.76), ("R11", 35, 47.14)]:
+    for arm, n, gain in [("R0", 28, 42.00), ("pure", 32, 45.79), ("R5", 31, 45.96), ("R11", 34, 46.34)]:
         outcomes = [c["outcomes"][arm] for c in cases.values()]
         hits = sum(result[2] for result in outcomes)
         require(hits == n, f"{arm} hit count")
         check(f"{arm}: {hits}/43 best-condition hits, mean gain", mean(r[1] for r in outcomes), gain)
     deltas = [c["outcomes"]["R5"][1] - c["outcomes"]["R0"][1] for c in cases.values()]
     require((sum(x > EPS for x in deltas), sum(x < -EPS for x in deltas)) == (8, 2), "R5 paired outcomes")
-    check("R5 minus R0, 8 improvements and 2 losses", mean(deltas), 4.28)
+    check("R5 minus R0, 8 improvements and 2 losses", mean(deltas), 3.96)
     check("R5 minus within-series ranking", mean(c["outcomes"]["R5"][1] - c["outcomes"]["pure"][1]
-                                                  for c in cases.values()), 0.96)
+                                                  for c in cases.values()), 0.17)
     first_gains = [max(0.0, c["scores"][c["first"]] - c["scores"][c["start"]]) for c in cases.values()]
-    check("Common first trial, mean cumulative gain", mean(first_gains), 38.40)
+    check("Common first trial, mean cumulative gain", mean(first_gains), 37.71)
     diff = [(c["source"], c["outcomes"]["R11"][1] - c["outcomes"]["R5"][1]) for c in cases.values()]
     matched = sum(bool(c["evidence"]) for c in cases.values())
     changed = sum(c["arms"]["R11"] != c["arms"]["R5"] for c in cases.values())
@@ -146,13 +146,13 @@ def first_trial(cases):
         require(isclose(delta, float(r["gain"]), abs_tol=EPS), "Ablation score mismatch")
         changes += r["only_second"] != r["full_second"]
         by_source.append((r["source"], delta))
-    require(hits == [20, 21] and changes == 6 and len(rows) == 32, "Ablation counts")
+    require(hits == [20, 20] and changes == 5 and len(rows) == 32, "Ablation counts")
     nonzero = sorted(round(d, 2) for _, d in by_source if abs(d) > EPS)
-    require(nonzero == [-5.11, 29.57, 34.39], "Per-series ablation differences")
-    check("6/32 switched, hits 20 to 21, mean paired gain", mean(d for _, d in by_source), 1.84)
+    require(nonzero == [-5.11, 29.57], "Per-series ablation differences")
+    check("5/32 switched, hits 20 to 20, mean paired gain", mean(d for _, d in by_source), 0.76)
     low, high = paired_interval(by_source)
-    check("First-trial paired interval, lower limit", low, -0.32)
-    check("First-trial paired interval, upper limit", high, 5.07)
+    check("First-trial paired interval, lower limit", low, -0.45)
+    check("First-trial paired interval, upper limit", high, 2.86)
 
 
 def predictions():
