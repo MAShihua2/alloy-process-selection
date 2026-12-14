@@ -10,7 +10,7 @@ import sys
 import numpy as np
 from threadpoolctl import threadpool_limits
 
-HERE = Path(__file__).resolve().parents[2] / "inputs/feedback_fit"
+HERE = Path(__file__).resolve().parents[2] / "data/feedback_fit"
 ROOT = HERE.parent
 MAIN = ROOT / "records" / "recipe_selection_shortfalls_2026-11-24_v1"
 ROSTER = ROOT / "records" / "process_recipe_groups_2026-11-24_v1" / "roster.json"

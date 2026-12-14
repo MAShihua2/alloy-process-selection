@@ -1,7 +1,6 @@
 # Rerun outputs and local environments
 /generated/
 /.analysis/
-/.graphics/
 /.venv/
 /venv/
 __pycache__/

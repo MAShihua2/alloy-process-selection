@@ -1,3 +1,4 @@
 # Keep each input byte-identical to the checksummed study files on all platforms.
 * -text
 *.gz binary
+*.zip binary

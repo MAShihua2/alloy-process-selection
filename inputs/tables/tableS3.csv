@@ -1,6 +1,0 @@
-Measurement feedback versus within-series ranking,"4/6, 3/6",$+16.67$,$+10.55$
-Measurement feedback versus residual transfer,"4/6, 4/6",0.00,0.00
-Measurement feedback versus expected improvement,"4/6, 5/6",$-16.67$,$-1.34$
-Measurement feedback versus base language model,"4/6, 3/6",$+16.67$,$+8.11$
-Measurement feedback versus language model with measurements and updated predictions,"4/6, 2/6",$+33.33$,$+5.97$
-Corrected mean versus residual transfer,"3/6, 4/6",$-16.67$,$-0.78$

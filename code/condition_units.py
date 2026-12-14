@@ -1,7 +1,7 @@
 """Convert the archived tensile feature to a physical value for export and matching.
 
 The original model designs and recorded prompts retain the archived encoding.
-See docs/record_corrections.md for the source of each conversion.
+See data/README.md for the source of each conversion.
 """
 
 RATE = "test/strain_rate_s_inv"

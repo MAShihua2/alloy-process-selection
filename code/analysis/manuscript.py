@@ -9,7 +9,6 @@ from selection import BASE, CHOICES, REPLAY, RESULTS, ROOT, check, load, write, 
 
 PACKAGE = ROOT.parent
 sys.path.insert(0, str(PACKAGE / "code"))
-sys.path.insert(0, str(PACKAGE / "code/plotting/src"))
 import prediction_choices
 import selection_pairs
 from verify_results import paired_interval
@@ -87,9 +86,10 @@ def paired():
     write("Fig2_intervals.csv", out)
     records = prediction_choices.compare(ROOT)
     write("Fig3_choices.csv", records)
-    with (ROOT / "tables/tableS7.csv").open(encoding="utf-8-sig", newline="") as f:
-        table = list(csv.reader(f))
-    check(prediction_choices.counts(records) == [list(map(int, r[1:])) for r in table[-3:]], "Table S7")
+    # Table S7 rows: all errors lower, other series, and both groups pooled.
+    # Columns: unchanged, higher, tied, lower, changed, total.
+    expected_counts = [[13, 4, 1, 2, 7, 20], [6, 4, 2, 0, 6, 12], [19, 8, 3, 2, 13, 32]]
+    check(prediction_choices.counts(records) == expected_counts, "Table S7")
     groups = [dict(subset=label, series=n, R0_hits=x, R5_hits=y, R11_hits=z)
               for label, (n, x, y, z) in prediction_choices.second_trial_scope(ROOT)]
     check([g["series"] for g in groups] == [18, 5, 20, 43], "second trial scope")

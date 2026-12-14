@@ -7,7 +7,7 @@ import math
 from pathlib import Path
 from statistics import fmean, quantiles
 
-ROOT = Path(__file__).resolve().parents[2] / "inputs"
+ROOT = Path(__file__).resolve().parents[2] / "data"
 MAIN = ROOT / "records/recipe_selection_shortfalls_2026-11-24_v1"
 LIT = ROOT / "records/recipe_selection_knowledge_2026-11-24_v2"
 SERIES = "LPBF/09"
@@ -20,7 +20,7 @@ def require(test, message):
 
 
 def verify_interval():
-    path = ROOT / "plots/fig2_group_audit.csv"
+    path = ROOT / "analysis/first_trial_ablation.csv"
     with path.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
     # Source order follows first occurrence in the paired audit.

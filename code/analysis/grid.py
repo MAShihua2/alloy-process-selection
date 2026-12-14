@@ -23,7 +23,7 @@ sys.path.insert(0, str(ROOT / "code"))
 from feedback_fit.refit_feedback import input_data, read, require
 from model import selection as r5, literature_update as literature
 
-RECORDS = ROOT / "inputs/records"
+RECORDS = ROOT / "data/records"
 MAIN = RECORDS / "recipe_selection_shortfalls_2026-11-24_v1"
 LIT = RECORDS / "recipe_selection_knowledge_2026-11-24_v2"
 SWEEP = RECORDS / "recipe_selection_parameter_sweep_2026-12-02_v1"
@@ -284,7 +284,7 @@ def load_groups(recipes):
     locked = read(MAIN / "choices_before_scoring.json")
     models = read(MAIN / "response_models.json")
     matched = read(LIT / "choices_before_scoring.json")
-    cases = read(ROOT / "inputs/training/holdouts.json")["groups"]
+    cases = read(ROOT / "data/training/holdouts.json")["groups"]
     scales = read(LIT / "protocol.json")["normalization"]
     development = []
     for name, choice in locked.items():

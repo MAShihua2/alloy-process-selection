@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 def integrity():
-    path = ROOT / "SHA256SUMS"
+    path = ROOT / "code/SHA256SUMS"
     entries = path.read_text(encoding="utf-8").splitlines()
     for entry in entries:
         digest, name = entry.split("  ", 1)
@@ -53,6 +53,7 @@ def main():
                 "--models", "../generated/response_models.json", "--evidence", "../generated/literature_matches.json")
         execute("-m", "model.test_replay")
         execute("training/refit_diagnostics.py")
+        execute("analysis/check_rate_scale.py")
         execute("replay_independent.py", "--refit")
         execute("analysis/refit_ranking.py")
         execute("bootstrap/generate_draws.py")
@@ -62,7 +63,7 @@ def main():
     execute("analysis/diagnostics.py")
     execute("analysis/sensitivity.py")
     execute("analysis/source_data.py")
-    execute("plotting/src/verify.py")
+    execute("analysis/series_audit.py")
     execute("methods_checks/check_scores.py")
     execute("analysis/manuscript.py")
     if args.full:

@@ -13,11 +13,11 @@ from .decision_process_features import process_embedding
 from .independent import covariance_from
 from .literature_update import Contrast, update_matched_recipes
 
-HERE = Path(__file__).resolve().parents[2] / "inputs/model"
+HERE = Path(__file__).resolve().parents[2] / "data/model"
 ROOT = HERE.parent
 MAIN = ROOT / "records/recipe_selection_shortfalls_2026-11-24_v1"
 LIT = ROOT / "records/recipe_selection_knowledge_2026-11-24_v2"
-DATA = ROOT / "plots"
+DATA = ROOT / "analysis"
 GENERATED = ROOT.parent / "generated"
 ENDPOINTS = ("yield_strength_mpa", "fracture_elongation_pct")
 
@@ -169,13 +169,13 @@ def replay(models_path=None, predictions_path=None, evidence_path=None):
             predictions.append(item)
 
     # Read figure data only after computing all choices and candidate distributions.
-    fig3 = rows(DATA / "fig3_prediction_pairs.csv")
+    fig3 = rows(DATA / "candidate_predictions.csv")
     require(len(predictions) == 168 and len(fig3) == len(pairs) == 307 and n_matched == 5,
             "Unexpected number of candidates, endpoint records or matched groups")
     for row in fig3:
         key = row["group_id"], row["candidate_id"], row["endpoint"]
         close(pairs.pop(key), [float(row["initial_prediction"]), float(row["feedback_prediction"])], str(key))
-    fig4 = rows(DATA / "fig2_group_audit.csv")
+    fig4 = rows(DATA / "first_trial_ablation.csv")
     require(len(controls) == len(fig4) == 32, "Unexpected number of series in Fig. 4")
     for row in fig4:
         require(controls.pop(row["group"]) == (row["only_second"], row["full_second"]),

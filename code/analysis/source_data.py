@@ -19,7 +19,7 @@ def packed(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
 def main():
-    papers = {r["series"]: r for r in rows(ROOT.parent/"data/series.csv")}
+    papers = {r["series"]: r for r in rows(ROOT / "series.csv")}
     records = rows(RESULTS/"condition_scores.csv")
     # Trial roles come from the current replay, not the archived language-model prompts.
     plans = {r["series"]: r for r in rows(RESULTS/"selection_by_series.csv") if r["code"]=="R5"}

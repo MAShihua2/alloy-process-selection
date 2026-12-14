@@ -11,9 +11,9 @@ from math import isclose
 from pathlib import Path
 from statistics import fmean
 
-ROOT = Path(__file__).resolve().parents[2] / "inputs"
+ROOT = Path(__file__).resolve().parents[2] / "data"
 OUT = ROOT / "records"
-DATA = ROOT / "plots"
+DATA = ROOT / "analysis"
 REPLAY = OUT / "independent_recipe_replay_2026-11-24_v1"
 OPT = OUT / "lpbf_second_trial_optimization_2026-12-01_v1"
 SWEEP = OUT / "recipe_selection_parameter_sweep_2026-12-02_v1"
@@ -137,7 +137,6 @@ def main():
 
     # Use each cohort's own measured baseline. Resolve the held-out policy per series.
     policies = load(LPBF / "choices_before_scoring.json")
-    sensitivity = {(r["cohort"], r["policy"]): r for r in load(DATA / "lpbf_sensitivity.json")}
     metrics = {(r["cohort"], r["policy"]): r for r in load(LPBF / "metrics.json")}
     extra = ("0.5/0.5/1/2", "selected_feedback", "selected_uncertainty", "selected")
     for cohort, rows in policies.items():
@@ -164,8 +163,7 @@ def main():
                     label += " / Table S5"
             delta = record(label, cohort, "LPBF", policy, choices,
                            (r["optimal_hits"], r["groups"], r["mean_gain_points"]), base, DEFAULT)
-            for ref in ([r, sensitivity[cohort, policy]] if policy not in extra else [r]):
-                compare(delta, (ref["hit_delta_pp"], ref["gain_delta_points"]), (cohort, policy))
+            compare(delta, (r["hit_delta_pp"], r["gain_delta_points"]), (cohort, policy))
 
     # Only the winning settings have per-series choices in the joint sweep.
     selected = load(SWEEP / "selected_choices_scored.json")["selected"]

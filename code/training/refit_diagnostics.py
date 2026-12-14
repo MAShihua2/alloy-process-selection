@@ -11,7 +11,7 @@ else:
 def main():
     inputs, pools = read("encoded_inputs.json"), read("training_rows.json")
     spec, validation = read("predictors.json"), read("validation_rows.json")
-    checks = read(HERE.parent / "plots/predictor_diagnostics.json")
+    checks = read(HERE.parent / "analysis/predictor_diagnostics.json")
     errors = []
     with threadpool_limits(limits=1):
         for ds, examples in validation.items():

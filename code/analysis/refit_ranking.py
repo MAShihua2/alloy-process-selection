@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code"))
 from feedback_fit.refit_feedback import input_data, read, require
 
-INPUTS = ROOT / "inputs"
+INPUTS = ROOT / "data"
 REPLAY = INPUTS / "records/independent_recipe_replay_2026-11-24_v1"
 TOL = 1e-8
 

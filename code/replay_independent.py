@@ -8,7 +8,7 @@ from model.independent import choose, first_trials
 
 
 def main():
-    data = Path(__file__).resolve().parents[1] / "inputs" / "records/independent_recipe_replay_2026-11-24_v1/independent"
+    data = Path(__file__).resolve().parents[1] / "data" / "records/independent_recipe_replay_2026-11-24_v1/independent"
 
     def read(filename):
         return json.loads((data / filename).read_text(encoding="utf-8"))

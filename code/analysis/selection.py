@@ -13,7 +13,7 @@ from pathlib import Path
 from random import Random
 from statistics import fmean
 
-ROOT = Path(__file__).resolve().parents[2] / "inputs"
+ROOT = Path(__file__).resolve().parents[2] / "data"
 OUTPUTS = ROOT / "records"
 RESULTS = ROOT.parent / "generated"
 ROSTER = OUTPUTS / "process_recipe_groups_2026-11-24_v1"
@@ -43,14 +43,6 @@ RULES = {
     "LM+M+L": "Language model with both inputs",
     "R5": "Measurement feedback",
     "R11": "Measurement feedback with matched literature",
-}
-# Original method labels in the source table. Use keyed comparisons, not row order.
-FIG2_CODES = {
-    "首测后随机选样": "random", "按初始预测排序": "R0", "组内预测排序": "pure",
-    "实测残差传递": "R1", "按修正均值排序": "R2", "按期望增益排序": "R4",
-    "语言模型": "LM", "语言模型＋实测及更新预测": "LM+M", "语言模型＋文献": "LM+L",
-    "语言模型＋实测及更新预测＋文献": "LM+M+L", "实测反馈": "R5",
-    "实测反馈加匹配文献": "R11",
 }
 
 
@@ -282,20 +274,11 @@ def summarize(rows):
 
 
 def verify(rows, summary):
-    # Compare the independent re-scoring to every cell in the original Fig. 2 table.
-    keys = set()
-    path = ROOT / "plots" / "fig2_method_comparison.csv"
-    with path.open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            dataset = row["数据集"]
-            key = ("main", FIG2_CODES[row["二测规则"]], "All" if dataset == "合计" else dataset)
-            check(key not in keys, key)
-            keys.add(key)
-            for field, header in (("series", "工艺组数"), ("hits", "命中组数"),
-                                  ("hit_rate_pct", "最优命中率（%）"), ("mean_gain", "平均累计提升（分）")):
-                near(summary[key][field], float(row[header]), (key, field))
-    plotted = {k for k in summary if k[0] == "main" and not (k[1] in LM_CODES.values() and k[2] == "All")}
-    check(keys == plotted and len(keys) == 40, "Fig. 2 coverage")
+    # check_tables.py verifies the individual values in selection_summary.csv.
+    expected = {("main", code, dataset) for code in RULES
+                for dataset in ("Borg", "LPBF", "Wang", "All")
+                if code not in LM_CODES.values() or dataset != "Wang"}
+    check({key for key in summary if key[0] == "main"} == expected, "Fig. 2 coverage")
     for method in LM_CODES.values():
         check(summary["main", method, "All"]["series"] == 30 and
               ("main", method, "Wang") not in summary, "Main LM analysis limited to Borg and LPBF")

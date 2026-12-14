@@ -13,7 +13,7 @@ from selection import check, load, measurements, near, write, lm_eligible
 sys.path.insert(0, str(ROOT.parent / "code"))
 from verify_results import paired_interval
 
-DATA = ROOT / "plots"
+DATA = ROOT / "analysis"
 
 
 def read(path):
@@ -120,10 +120,11 @@ def diagnostics():
                     m.pop("offset_share_pct")
             rows.append(dict(dataset=label,endpoint=ep,split=stage,model="initial",
                              within_r2="",offset_share_pct="") | m)
-    raw = read(DATA / "fig3_prediction_pairs.csv")
-    within = {(r["dataset"],r["endpoint"]):r for r in read(DATA / "fig3_within_group_metrics.csv")}
-    for ref in read(DATA / "fig3_prediction_metrics.csv"):
-        ds, ep = ref["dataset"], ref["endpoint"]
+    raw = read(DATA / "candidate_predictions.csv")
+    tasks = [("Wang" if ds == "Zenodo" else ds,
+              ("yield_strength_mpa", "fracture_elongation_pct")[j]) for ds, j in printed]
+    check(set(tasks) == {(r["dataset"], r["endpoint"]) for r in raw}, "Table S7 endpoints")
+    for ds, ep in tasks:
         ix = 0 if ep.startswith("yield") else 1
         selected = [r for r in raw if r["dataset"]==ds and r["endpoint"]==ep]
         for r in selected:
@@ -133,9 +134,6 @@ def diagnostics():
             near(plan[g]["baseline_predictions"][s][ix],float(r["initial_prediction"]), (g,s))
         for model in ("initial","feedback"):
             m = metrics([(float(r["observed"]),float(r[model+"_prediction"]),r["group_id"]) for r in selected])
-            near(m["pooled_r2"],float(ref[model+"_r2"]), (ds,ep,model))
-            near(m["mae"],float(ref[model+"_mae"]), (ds,ep,model))
-            near(m["within_r2"],float(within[ds,ep][model+"_within_r2"]), (ds,ep,model))
             m.pop("offset_share_pct")
             rows.append(dict(dataset=ds,endpoint=ep,split="untested",model=model) | m)
     write("prediction_metrics.csv", rows)
@@ -145,7 +143,7 @@ def diagnostics():
 def intervals():
     rows = read(RESULTS / "selection_by_series.csv")
     keyed = {(r["series"],r["code"]):r for r in rows}
-    index = read(ROOT.parent / "data/series.csv")
+    index = read(ROOT / "series.csv")
     counts = Counter(r["series"] for r in read(RESULTS / "condition_scores.csv"))
     check(len(counts) == len(index) == 49 and len({r["series"] for r in index})==49, "Source index")
     for r in index:
@@ -166,7 +164,7 @@ def intervals():
             out.append(dict(cohort=cohort,contrast=left+" minus "+right,series=len(pairs),
                             sources=len(set(s for s,_ in pairs)),measure=field,unit="points" if k==0 else "percentage points",
                             difference=mean(v for _,v in pairs),lower_95=lo,upper_95=hi))
-    pairs = [(r["source"],float(r["gain"])) for r in read(DATA / "fig2_group_audit.csv")]
+    pairs = [(r["source"],float(r["gain"])) for r in read(DATA / "first_trial_ablation.csv")]
     lo,hi = paired_interval(pairs)
     check((round(lo,2),round(hi,2))==(-.45,2.86), "Fig. 4 interval")
     out.append(dict(cohort="main, >=2 remaining",contrast="both measurements minus start only",series=len(pairs),

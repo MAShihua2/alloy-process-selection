@@ -25,7 +25,7 @@ def read(name):
 
 
 def training(name):
-    return json.loads((ROOT / "inputs/training" / (name + ".json")).read_text(encoding="utf-8"))
+    return json.loads((ROOT / "data/training" / (name + ".json")).read_text(encoding="utf-8"))
 
 
 def write(name, rows):

@@ -16,7 +16,7 @@ if __package__:
 else:
     import encoding
 
-HERE = Path(__file__).resolve().parents[2] / "inputs/training"
+HERE = Path(__file__).resolve().parents[2] / "data/training"
 ORIGINAL = HERE.parent / "records" / "recipe_selection_shortfalls_2026-11-24_v1"
 
 

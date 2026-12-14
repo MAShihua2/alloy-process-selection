@@ -17,7 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from condition_units import physical_settings
 
-HERE = Path(__file__).resolve().parents[2] / "inputs/matching"
+HERE = Path(__file__).resolve().parents[2] / "data/matching"
 OUTPUTS = HERE.parent / "records"
 KNOWLEDGE = OUTPUTS / "recipe_selection_knowledge_2026-11-24_v2"
 PLAN = OUTPUTS / "recipe_selection_shortfalls_2026-11-24_v1"

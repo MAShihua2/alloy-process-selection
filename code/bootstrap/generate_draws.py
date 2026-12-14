@@ -8,8 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
-    inputs = ROOT / "inputs"
-    with (inputs / "plots/fig2_group_audit.csv").open(encoding="utf-8-sig", newline="") as f:
+    inputs = ROOT / "data"
+    with (inputs / "analysis/first_trial_ablation.csv").open(encoding="utf-8-sig", newline="") as f:
         n_ablation = len({r["source"] for r in csv.DictReader(f)})
     out = ROOT / "generated/bootstrap"
     out.mkdir(exist_ok=True, parents=True)
