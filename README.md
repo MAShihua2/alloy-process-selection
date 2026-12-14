@@ -1,53 +1,138 @@
-# Combining sparse measurements with literature evidence improves the selection of alloy processing routes
+# Alloy process selection with two additional trials
 
-Source data and Python code for the paper and its Supplementary Information.
+[中文说明](README_zh.md) · [Ti–6Al–4V example](#ti64-example) · [Run the analysis](#run-the-analysis) · [Data dictionary](DATA_DICTIONARY.md) · [Figure and table index](display_index.csv)
 
-This study tests how to choose a processing route for a fixed alloy composition when only two additional trials are available. The repository includes 254 conditions in 43 main series and 41 conditions in six additional series.
+**For a fixed alloy composition, which processing route should we test next?** Heat treatment and deformation can change both strength and ductility. Testing every route is costly, and historical data cover only a fraction of the possible combinations. Given measurements for one route and a budget of two more trials, can we identify the best route among the candidates?
 
-[中文使用说明](README_zh.md) · [Data dictionary](DATA_DICTIONARY.md) · [Figure and table index](display_index.csv)
+We replayed published experiments one trial at a time. With the same starting route and first trial, the initial ranking found the best measured route in **28 of 43 series**. Updating the predictions with measurements and comparable published experiments raised that count to **34**.
 
-## Quick start
+## How the method works
 
-Clone this repository or download and extract the ZIP file. In the repository root, run the following command with Python 3.10 or later. No third-party packages or API keys are needed for this check.
+![Figure 1. Starting with a measured route S, the model chooses B, updates the remaining candidates using prediction errors and matched evidence, then tests D and retains the best measured route.](docs/figures/fig1.png)
 
-```sh
-python3 reproduce.py
-```
+1. **Choose the first trial.** Begin with the measured properties of one route. A [model fitted to historical data](code/training/README.md) ranks the untested routes. Test the route with the highest initial predicted score.
+2. **Update the remaining predictions.** Use the errors observed at the start and first trial to [correct predictions](code/feedback_fit/README.md) for related routes. When a [published comparison](code/matching/README.md) links a measured route to a candidate under comparable conditions, use the reported direction or magnitude of change to update that candidate.
+3. **Choose the second trial and retain a route.** Test the candidate with the highest expected score. Among the starting route and the two trials, retain the one with the highest **measured** score.
 
-The final line should report “All requested checks passed.” Results go to `generated/`. See [Run the analysis](#run-the-analysis) for model refitting and figure generation. For the data behind individual figures, start with the [figure and table index](display_index.csv).
-
-## Find a result
-
-| Question | Start here |
-| --- | --- |
-| What was made and measured? | [All 295 route records](data/conditions.csv), [material, build and test fields](data/route_features.csv), [ordered operations](data/processing_steps.csv) |
-| Where did a measurement come from? | [49 series and source locators](data/series.csv), [original collections](data/datasets.csv) |
-| How did the 12 rules compare? | [Summary](data/selection_summary.csv), [536 series-by-rule records](data/selection_by_series.csv) |
-| Which second choices changed? | [Three main rules](data/main_comparison.csv), [Fig. 2 pairs](data/Fig2_paired.csv), [Fig. 3 and Table S7](data/Fig3_choices.csv) |
-| Which studies supported literature updates? | [Contrasts and locators](data/literature_matches.csv), [HIP rankings](data/hip_rankings.csv) |
-| Which records support the intervals? | [Fig. 2](data/Fig2_intervals.csv), [other paired intervals](data/paired_intervals.csv) |
-| What happened in the six additional series? | [Candidate rankings](data/independent_rankings.csv), [paired comparisons](data/independent_pairs.csv) |
-| How much did the data overlap with early model development? | [Condition identifiers and outcomes](data/robustness_overlap.csv), [series and source membership](data/robustness_series.csv) |
-| How sensitive were the results to overlap and to Borg/05? | [Table S9 outcomes](data/robustness_summary.csv), [paired differences and intervals](data/robustness_paired.csv) |
-| What changes under alternative assumptions? | [Scoring references](data/reference_summary.csv), [sensitivity analyses](data/sensitivity_checks.csv), [retrospective tuning](data/grid_selected.csv) |
-
-Use the series and condition identifiers together. Archived IDs beginning with Zenodo/ correspond to Wang/ in the paper. The file route_features.csv contains both names. The source address and locator identify the original study or collection record. A blank elongation in Wang indicates that the task used strength alone.
+The five routes in Fig. 1 illustrate the procedure. The [decision code](code/model/replay_main.py) receives only the two available measurements when it chooses the second trial. The [Ti–6Al–4V example](#ti64-example) below follows a real six-route series.
 
 ## Main evaluation
 
-The main evaluation covered 43 series from 36 publication sources. In each series, we chose the lowest measured score as the start and used the same first trial for all rules. Each series received equal weight. A hit means that the best measured score retained after the two trials equalled the series maximum. Mean cumulative gain is the change from the starting score.
+In each main series, we used the full published record to set the lowest-scoring route as the common start. We then hid the other measurements until each trial. A hit means that the retained route attained the highest measured score in its series. Mean gain is the increase over the starting score, averaged equally across series.
 
-| Rule | Hits | Hit rate | Mean gain in points |
+| Information used for the second trial | Hits | Hit rate | Mean gain (points) |
 | --- | ---: | ---: | ---: |
-| Initial ranking (R0) | 28/43 | 65.12% | 42.00 |
+| Initial predictions (R0) | 28/43 | 65.12% | 42.00 |
 | Measurement feedback (R5) | 31/43 | 72.09% | 45.96 |
-| Measurement feedback and matched literature (R11) | 34/43 | 79.07% | 46.34 |
+| Measurement feedback and matched literature (R11) | **34/43** | **79.07%** | **46.34** |
 
-The mean gain over R0 was 3.96 points for feedback alone. Adding literature to feedback contributed another 0.38 points across all 43 series. Only five series matched published comparisons. Relative to R5, four second choices changed and three retained scores increased. The results offer limited evidence about the incremental value of literature in a new series.
+**When did better predictions change the choice?** In 32 series, at least two candidates remained after the first trial. Feedback reduced mean absolute error for every evaluated property in 20 of them. In 13 of those 20, the [second choice stayed the same](data/Fig3_choices.csv).
 
-**Data overlap.** The original fitting data shared 124 condition identifiers and outcomes with the 254 main records. Each refit excluded the target source, related publications and equivalent inputs. The validation set used for early model selection shared 39 of its 48 records with 21 main series by identifier and outcome. Inputs matched for 38. In Wang/01 the final annealing time was corrected from 50 min to 50 h. At the source level, 25 series overlapped with early fitting, including 22 that also overlapped with early model selection.
+**When did literature help?** Only five series had a usable comparison. Adding literature changed the second trial in four and improved the retained score in three. Across all 43 series, feedback contributed 3.96 points and literature another 0.38, for a total of **4.34 points** over the initial ranking. The small number of matches limits how far we can generalise the literature effect.
 
-**Sensitivity of R11 relative to R0.** Eighteen series from 16 sources (91 conditions) had no source overlap with early fitting or model selection. The R0, R5 and R11 rules recovered 12, 14 and 15 optima in this subset, with mean gains of 44.67, 52.46 and 52.81 points. Borg/05 belonged to this subset and contributed 86.23 of the 186.83 net points gained across the full evaluation (46.2%). We repeated the scoring with fixed choices. Parentheses give 95% percentile intervals from 2,000 paired resamples of publication sources. Differences use unrounded scores.
+[Summary by method](data/selection_summary.csv) · [Decisions by series](data/main_comparison.csv) · [Paired intervals](data/Fig2_intervals.csv) · [Sensitivity to data overlap](#data-and-result-checks)
+
+## Data
+
+Each series groups routes for the same alloy under comparable test conditions. For strength and elongation, the score is the smaller of the two ratios to their reference values, multiplied by 100. Wang uses yield strength alone. See the [score definition and reference values](DATA_DICTIONARY.md#scores-and-ranking).
+
+| Evaluation | Series | Route records | Starting condition |
+| --- | ---: | ---: | --- |
+| Main | 43 | 254 | Lowest measured score in each series |
+| Additional | 6 | 41 | A measured reference route chosen from each publication |
+
+The 295 records include shared measurements across tasks. Use `series` and `condition` together to identify a route, or `series` and `code` for a rule's result. The [route features](data/route_features.csv) map archived `Zenodo/` identifiers to the paper's `Wang/` labels. Blank elongation values in Wang indicate that only strength was evaluated.
+
+## Find a result
+
+| What do you want to inspect? | Where to start |
+| --- | --- |
+| Measurements and processing history | [Route records](data/conditions.csv) · [Ordered steps](data/processing_steps.csv) · [Source publications](data/series.csv) |
+| Predictions and decisions | [Candidate predictions](data/main_model_predictions.csv) · [Prediction metrics](data/prediction_metrics.csv) · [536 rule–series records](data/selection_by_series.csv) |
+| A particular figure or table | [Index of all 23 displays](display_index.csv) · [Fig. 2 pairs](data/Fig2_paired.csv) · [Fig. 3 and Table S7](data/Fig3_choices.csv) |
+| Additional series | [Candidate rankings](data/independent_rankings.csv) · [Paired comparisons](data/independent_pairs.csv) |
+| Inputs and code | [Saved model and trial records](inputs/records/) · [Selection algorithm](code/model/README.md) · [Analysis scripts](code/analysis/) |
+
+To read the [summary table](data/selection_summary.csv), select `cohort=main` and `dataset=All`. The eight numerical rules cover all 43 main series. The four language-model settings cover 30 main series (8 Borg and 22 LPBF). Compare methods on the same series. All 12 rules cover the six additional series.
+
+<a id="ti64-example"></a>
+
+## Worked example · Ti–6Al–4V
+
+**Would you try another anneal or switch to hot isostatic pressing (HIP)?** In the transverse Ti–6Al–4V series `LPBF/09`, both rules start with the as-built condition and first test a 4 h vacuum anneal at 800 °C. Four candidates remain.
+
+Run the [example](examples/ti64.py) from the repository root with Python 3.10 or later. It reads four CSV files and checks the archived choices using only the standard library.
+
+```sh
+python3 examples/ti64.py
+```
+
+[Qiu et al.](https://doi.org/10.1016/j.msea.2013.04.099) reported lower yield strength and higher elongation after HIP relative to the as-built state. Transferring those directions raised the **expected** HIP score from 57.06 to 75.74. The other three scores stayed the same.
+
+| Rule | HIP rank | Second trial | Retained route | Measured score |
+| --- | ---: | --- | --- | ---: |
+| R5 | 4 of 4 | Anneal at 800 °C for 2 h | First trial, 4 h anneal | 89.81 |
+| R11 | 1 of 4 | HIP at 920 °C and 100 MPa for 2 h | Second trial, HIP | 94.93 |
+
+[Tao et al.](https://doi.org/10.1007/s41230-018-8064-8) measured 861 MPa yield strength and 13.0% elongation for HIP. Elongation limited the score for both retained routes. The measured gain from switching to HIP was **5.11 points** using unrounded scores.
+
+<details>
+<summary>View Fig. 5 and trace the measurements, evidence and rankings</summary>
+
+![Figure 5. Expected scores, measured tensile properties and changes in retained score for the five matched series.](docs/figures/fig5.png)
+
+Look up `LPBF/09` and `lpbf:xlsx:1310` in the [measurements](data/conditions.csv), [matched comparisons](data/literature_matches.csv) and [candidate rankings](data/hip_rankings.csv). In the [trial records](data/selection_by_series.csv), compare `second` with `retained`. A trial can leave the earlier route ahead.
+
+</details>
+
+## Run the analysis
+
+Clone the repository or extract the downloaded ZIP. Run the commands from its root in a writable location. The examples use macOS or Linux. On Windows, use the Python executable under the environment's `Scripts` directory. Run Python without optimisation so the checks stay active.
+
+### Quick start
+
+```sh
+python3 reproduce.py --check-only
+python3 reproduce.py
+```
+
+Python 3.10 or later suffices. The first command verifies the [checksums](SHA256SUMS). The second also reconstructs literature matches, scores recorded choices, computes intervals and verifies 24 CSV tables. Look for `All requested checks passed.` All analysis outputs go to `generated/`. No API key or third-party package is required.
+
+### Replay the example or refit the models
+
+```sh
+python3.12 -m venv .analysis
+.analysis/bin/python -m pip install -r requirements.txt
+.analysis/bin/python examples/ti64.py --replay
+.analysis/bin/python reproduce.py --full
+```
+
+The example calls the [selection algorithm](code/model/replay_main.py) with saved predictions, fitted parameters and matched evidence. It recomputes both second choices and checks all eight expected scores before reading candidate outcomes. The full run refits the predictors and feedback models, verifies 31 CSV tables and checks 14,256 parameter settings. See the [verification log](docs/verification.txt).
+
+The numerical environment was tested with CPython 3.12.13 on macOS. If tree predictions differ on x86-64 Linux, follow the [optional FMA build instructions](docs/numerical_environment.md). After dependency installation, all analyses run offline.
+
+### Regenerate figures and tables
+
+```sh
+python3.10 -m venv .graphics
+.graphics/bin/python -m pip install -r code/plotting/requirements.txt
+.graphics/bin/python redraw.py --zh
+```
+
+The [graphics environment](code/plotting/README.md) uses a different NumPy version. The command generates 13 English figures as PDF and SVG, their captions, a Chinese version of Fig. 1 and 10 editable LaTeX tables. Use `python3 redraw.py --tables-only` for the tables with the standard library.
+
+## Data and result checks
+
+The 43 main series come from 36 publications. Borg/02 and Wang/02 share three yield-strength measurements but have different objectives. They count as two tasks and one source for resampling. We excluded the target source, related publications and equivalent inputs from each refit.
+
+**How sensitive is the result?** The combined method gained 4.34 points over the initial ranking across all series. Excluding Borg/05 reduced the difference to 2.40 points. With both restrictions in Table S9, the intervals for the score and hit-rate differences include zero.
+
+<details>
+<summary>Table S9 · Source overlap, the contribution of Borg/05 and paired intervals</summary>
+
+The [original fitting data](data/robustness_overlap.csv) shared 124 condition identifiers and outcomes with the 254 main records. The validation set used for early model selection shared 39 of its 48 records with 21 main series by identifier and outcome. Inputs matched for 38. In Wang/01 the final annealing time was corrected from 50 min to 50 h. At the source level, 25 series overlapped with early fitting, including 22 that also overlapped with early model selection.
+
+In the [series audit](data/robustness_series.csv), 18 series came from 16 sources absent from early fitting and model selection (91 conditions). The R0, R5 and R11 rules recovered 12, 14 and 15 optima in this subset, with mean gains of 44.67, 52.46 and 52.81 points. Borg/05 belonged to this subset and contributed 86.23 of the 186.83 net points gained across the full evaluation (46.2%). We repeated the scoring with fixed choices. Parentheses give 95% percentile intervals from 2,000 paired resamples of publication sources. Differences use unrounded scores.
 
 | Selection of series | Series | Sources | Hit difference in percentage points | Mean gain difference in points |
 | --- | ---: | ---: | ---: | ---: |
@@ -58,56 +143,27 @@ The mean gain over R0 was 3.96 points for feedback alone. Adding literature to f
 
 Both intervals include zero when the two restrictions apply together. The literature-matching criteria were developed retrospectively, including on the 18 series without early source overlap.
 
-**Scope of comparisons.** Eight numerical rules cover all 43 series. The four language-model settings cover 30 main series (8 Borg and 22 LPBF). We excluded all 13 Wang series because correcting the Wang/02 temperatures changed predictor inputs and the Wang/13 first trial. The [record corrections](docs/record_corrections.md) explain the archived prompts, physical strain rates, sensitivity to their encoding and publication locations.
+[Outcomes by subset](data/robustness_summary.csv) · [Paired differences](data/robustness_paired.csv) · [Analysis code](code/robustness.py)
 
-We chose starting conditions for the six additional series from the measured routes in the original studies (four as-built, one solution-treated and one cold-rolled). All 12 rules cover these series. None had eligible literature matches. Feedback found four optima, compared with three under historical within-series ranking. The full 10.55-point mean difference came from the CrCoNi–AlTi series.
+</details>
 
-## Reviewed source records
+<details>
+<summary>Additional series, source corrections and sensitivity checks</summary>
+
+The six additional series started from four as-built routes, one solution-treated route and one cold-rolled route. None had eligible literature matches. Feedback found four optima, compared with three under historical within-series ranking. The entire 10.55-point difference in mean gain came from the CrCoNi–AlTi series.
+
+Correcting the Wang/02 temperatures changed the predictor inputs and the first trial in Wang/13. The archived prompts predate this correction, so all 13 Wang series were excluded from the language-model comparison.
 
 The [source notes](docs/record_corrections.md) document the orientations of LPBF/14, LPBF/15 and LPBF/17 and the room-temperature test for 17-4 PH on the EOS M280. The [temperature audit](docs/temperature_correction.md) traces the Wang/02 corrections through the model inputs. For AlSi10Mg on the SLM500 we started from the as-built condition. The original paper used T6B as its benchmark.
 
-To check the influence of the strain-rate encoding with the analysis dependencies installed, run `python code/analysis/check_rate_scale.py`. The original prompts remain archived. Four of the 30 eligible main series used a scaled rate in those prompts. Excluding them gives 20/26 hits for R11 and 18/26 for the language model supplied with measurements and literature.
+To check the influence of the strain-rate encoding with the analysis dependencies installed, run `python code/analysis/check_rate_scale.py`. The original [language-model choices](data/lm_choices.csv) remain archived. Four of the 30 eligible main series used a scaled rate in those prompts. Excluding them gives 20/26 hits for R11 and 18/26 for the language model supplied with measurements and literature.
 
-## Run the analysis
+[Paired intervals](data/paired_intervals.csv) · [Scoring references](data/reference_summary.csv) · [Sensitivity checks](data/sensitivity_checks.csv) · [Retrospective tuning](data/grid_selected.csv)
 
-Run the commands from the repository root. Use a writable location and run Python without optimisation. Example commands use macOS or Linux. On Windows use the Python executable under the corresponding virtual environment's Scripts directory.
+</details>
 
-**1. Verify and rescore.** Python 3.10 or later suffices. The first command verifies the distributed files. The second includes that check, reconstructs literature matches from curated observations, scores recorded selections, computes paired intervals, verifies the prediction comparisons and checks 24 regenerated CSV tables. It uses only the Python standard library.
-
-```sh
-python reproduce.py --check-only
-python reproduce.py
-```
-
-**2. Refit and replay.** The reviewed package was tested with CPython 3.12.13 on macOS. The pinned package versions are in requirements.txt. Installation may require network access. The analysis runs offline.
-
-```sh
-python3.12 -m venv .analysis
-.analysis/bin/python -m pip install -r requirements.txt
-.analysis/bin/python reproduce.py --full
-```
-
-For full refits on x86-64 Linux with fused multiply-add support, see [Linux x86-64 tree refit](docs/numerical_environment.md). If the tree predictions differ, install GCC, Python development headers and Cython 3.2.6, then run the following commands in the activated Python 3.12 environment.
-
-```sh
-python -m pip install Cython==3.2.6
-bash tools/prepare_fma.sh
-PYTHONPATH="$PWD/.analysis/fma:${PYTHONPATH:-}" python -B reproduce.py --full
-```
-
-Full mode checks 31 regenerated CSV tables in total and verifies the main parameter grid separately. The computations include 94 initial fits, 37 feedback fits, the within-series comparator, 168 remaining main candidates, 307 paired property observations, 82 property predictions for the additional series, the alternative scoring references and all 14,256 main-grid configurations. Successful runs end with “All requested checks passed.” A nonzero exit code indicates a failed check. See [the verification log](docs/verification.txt) for the tested run.
-
-**3. Regenerate figures and tables.** Plotting uses a separate Python environment because the NumPy requirements differ. A TeX installation is unnecessary for generating the figure files and table fragments.
-
-```sh
-python3.10 -m venv .graphics
-.graphics/bin/python -m pip install -r code/plotting/requirements.txt
-.graphics/bin/python redraw.py
-```
-
-The script writes 13 PDF and SVG pairs and their captions to generated/figures/ and ten editable LaTeX fragments to generated/tables/. Use `python redraw.py --tables-only` to generate only the tables with the standard library. The table inputs preserve the paper's display precision. For numerical work use data/. See [graphics instructions](code/plotting/README.md) for fonts, optional output formats and individual checks.
-
-## What is fixed and what is recomputed?
+<details>
+<summary>What is fixed and what is recomputed?</summary>
 
 | Analysis | Scope and limits |
 | --- | --- |
@@ -117,7 +173,9 @@ The script writes 13 PDF and SVG pairs and their captions to generated/figures/ 
 | [Scoring checks](code/methods_checks/README.md) and tuning | Repeats the main grid using fixed predictions, models, starting routes, first trials and matches. The LPBF nested tuning and transfer comparisons use saved decisions. No new tuning is performed on the six additional series. |
 | Language-model comparisons | Uses archived prompts, inputs, anonymised route mappings and choices. Of 196 rule–series entries, 108 are direct and 88 reuse choices when no evidence qualified. The analysis includes 144 entries (78 direct and 66 reused) across the main and additional series. The scripts make no external model calls. |
 
-Source inputs under inputs/records/ preserve original identifiers and protocol text. Paths and hashes embedded in those records refer to the study environment. SHA256SUMS covers code, inputs, numerical results, the figure and table index, requirements and the build script. It excludes the manifest itself, documentation and Git settings. Analysis and graphics outputs go to generated/, keeping supplied records intact. After an intentional local edit, `--skip-checksums` bypasses the release digest check. Statistical checks and reference comparisons still run.
+Source inputs under `inputs/records/` preserve original identifiers and protocol text. Paths and hashes embedded in those records refer to the study environment. `SHA256SUMS` covers the example, analysis code, inputs, numerical results, the figure and table index, requirements and the build script. It excludes the manifest itself, documentation, figure previews and Git settings. Analysis and graphics outputs go to `generated/`, keeping supplied records intact. After an intentional local edit, `--skip-checksums` bypasses the release digest check. Statistical checks and reference comparisons still run.
+
+</details>
 
 ## Attribution and provenance
 
