@@ -1,197 +1,197 @@
-series,arm,case_id,included_in_analysis,exclusion_reason,input_origin,chosen_alias,chosen_condition
-Borg/06,LM,case_001,1,,direct,C04,Gu2023-Ni2CoFe-CR90/A550
-Borg/07,LM,case_002,1,,direct,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min
-Borg/08,LM,case_003,1,,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A
-Borg/05,LM,case_004,1,,direct,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)
-Borg/02,LM,case_005,1,,direct,C01,borg:690
-Borg/04,LM,case_006,1,,direct,C01,borg:767
-Borg/03,LM,case_007,1,,direct,C01,borg:764
-Borg/01,LM,case_008,1,,direct,C02,borg:632
-Zenodo/13,LM,case_009,0,Wang inputs predate the temperature correction,direct,C01,zenodo:raw:335
-Zenodo/12,LM,case_010,0,Wang inputs predate the temperature correction,direct,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min
-Zenodo/11,LM,case_011,0,Wang inputs predate the temperature correction,direct,C02,Dasari2020-Al0.3CoFeNi/CR700
-Zenodo/10,LM,case_012,0,Wang inputs predate the temperature correction,direct,C02,peyrouzet2022/ht620
-Zenodo/05,LM,case_013,0,Wang inputs predate the temperature correction,direct,C01,POOL|676608aa|101
-Zenodo/09,LM,case_014,0,Wang inputs predate the temperature correction,direct,C01,POOL|5d1ac72d|16
-Zenodo/02,LM,case_015,0,Wang inputs predate the temperature correction,direct,C01,POOL|c771dd22|31
-Zenodo/04,LM,case_016,0,Wang inputs predate the temperature correction,direct,C01,POOL|c1a9370c|83
-Zenodo/01,LM,case_017,0,Wang inputs predate the temperature correction,direct,C01,POOL|a4333bd7|11
-Zenodo/07,LM,case_018,0,Wang inputs predate the temperature correction,direct,C01,POOL|fbb154b5|118
-Zenodo/08,LM,case_019,0,Wang inputs predate the temperature correction,direct,C01,POOL|09920283|6
-Zenodo/06,LM,case_020,0,Wang inputs predate the temperature correction,direct,C04,POOL|f999ea17|115
-Zenodo/03,LM,case_021,0,Wang inputs predate the temperature correction,direct,C01,POOL|077533fc|35
-LPBF/21,LM,case_022,1,,direct,C01,Feng2025-TD/SA
-LPBF/14,LM,case_023,1,,direct,C02,Pereira2021-SLM-IN718-Y/TT1
-LPBF/15,LM,case_024,1,,direct,C02,Pereira2021-SLM-IN718-Z/TT1
-LPBF/16,LM,case_025,1,,direct,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W
-LPBF/22,LM,case_026,1,,direct,C01,Zhao2020-before-erosion/SA
-LPBF/18,LM,case_027,1,,direct,C01,Heo2024-IN718-horizontal/HSA
-LPBF/19,LM,case_028,1,,direct,C02,Heo2024-IN718-vertical/SA
-LPBF/20,LM,case_029,1,,direct,C01,Efremenko2025-316L/A1050
-LPBF/17,LM,case_030,1,,direct,C01,Petrousek2025-316L-Z/IS–HT0–AR 20%
-LPBF/07,LM,case_031,1,,direct,C04,lpbf:xlsx:1033
-LPBF/12,LM,case_032,1,,direct,C05,lpbf:xlsx:1925
-LPBF/03,LM,case_033,1,,direct,C02,lpbf:xlsx:602
-LPBF/04,LM,case_034,1,,direct,C03,lpbf:xlsx:609
-LPBF/01,LM,case_035,1,,direct,C10,lpbf:xlsx:476
-LPBF/10,LM,case_036,1,,direct,C01,lpbf:xlsx:1963
-LPBF/11,LM,case_037,1,,direct,C01,lpbf:xlsx:1964
-LPBF/05,LM,case_038,1,,direct,C04,lpbf:xlsx:806
-LPBF/06,LM,case_039,1,,direct,C01,lpbf:xlsx:836
-LPBF/08,LM,case_040,1,,direct,C02,lpbf:xlsx:1299
-LPBF/09,LM,case_041,1,,direct,C03,lpbf:xlsx:1306
-LPBF/13,LM,case_042,1,,direct,C01,rottler_ti64/as-built
-LPBF/02,LM,case_043,1,,direct,C04,lpbf:xlsx:565
-LPBF/17-4PH-AM250,LM,case_044,1,,direct,C05,930-H1025
-LPBF/AlSi10Mg-SLM500,LM,case_045,1,,direct,C01,T6R
-LPBF/AlSi10Mg-RenAM500S,LM,case_046,1,,direct,C02,T6-ISQ
-LPBF/17-4PH-EOSM280,LM,case_047,1,,direct,C02,H1025
-LPBF/TA15-EOSM280,LM,case_048,1,,direct,C03,HT3
-Borg/CrCoNi-AlTi-anneal,LM,case_049,1,,direct,C04,A500
-Borg/06,LM+M,case_001,1,,direct,C04,Gu2023-Ni2CoFe-CR90/A550
-Borg/07,LM+M,case_002,1,,direct,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min
-Borg/08,LM+M,case_003,1,,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A
-Borg/05,LM+M,case_004,1,,direct,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)
-Borg/02,LM+M,case_005,1,,direct,C01,borg:690
-Borg/04,LM+M,case_006,1,,direct,C01,borg:767
-Borg/03,LM+M,case_007,1,,direct,C01,borg:764
-Borg/01,LM+M,case_008,1,,direct,C02,borg:632
-Zenodo/13,LM+M,case_009,0,Wang inputs predate the temperature correction,direct,C01,zenodo:raw:335
-Zenodo/12,LM+M,case_010,0,Wang inputs predate the temperature correction,direct,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min
-Zenodo/11,LM+M,case_011,0,Wang inputs predate the temperature correction,direct,C02,Dasari2020-Al0.3CoFeNi/CR700
-Zenodo/10,LM+M,case_012,0,Wang inputs predate the temperature correction,direct,C02,peyrouzet2022/ht620
-Zenodo/05,LM+M,case_013,0,Wang inputs predate the temperature correction,direct,C01,POOL|676608aa|101
-Zenodo/09,LM+M,case_014,0,Wang inputs predate the temperature correction,direct,C01,POOL|5d1ac72d|16
-Zenodo/02,LM+M,case_015,0,Wang inputs predate the temperature correction,direct,C01,POOL|c771dd22|31
-Zenodo/04,LM+M,case_016,0,Wang inputs predate the temperature correction,direct,C01,POOL|c1a9370c|83
-Zenodo/01,LM+M,case_017,0,Wang inputs predate the temperature correction,direct,C01,POOL|a4333bd7|11
-Zenodo/07,LM+M,case_018,0,Wang inputs predate the temperature correction,direct,C01,POOL|fbb154b5|118
-Zenodo/08,LM+M,case_019,0,Wang inputs predate the temperature correction,direct,C02,POOL|09920283|7
-Zenodo/06,LM+M,case_020,0,Wang inputs predate the temperature correction,direct,C06,POOL|f999ea17|116
-Zenodo/03,LM+M,case_021,0,Wang inputs predate the temperature correction,direct,C01,POOL|077533fc|35
-LPBF/21,LM+M,case_022,1,,direct,C01,Feng2025-TD/SA
-LPBF/14,LM+M,case_023,1,,direct,C02,Pereira2021-SLM-IN718-Y/TT1
-LPBF/15,LM+M,case_024,1,,direct,C02,Pereira2021-SLM-IN718-Z/TT1
-LPBF/16,LM+M,case_025,1,,direct,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W
-LPBF/22,LM+M,case_026,1,,direct,C01,Zhao2020-before-erosion/SA
-LPBF/18,LM+M,case_027,1,,direct,C02,Heo2024-IN718-horizontal/HA
-LPBF/19,LM+M,case_028,1,,direct,C02,Heo2024-IN718-vertical/SA
-LPBF/20,LM+M,case_029,1,,direct,C01,Efremenko2025-316L/A1050
-LPBF/17,LM+M,case_030,1,,direct,C08,Petrousek2025-316L-Z/IS–HT1
-LPBF/07,LM+M,case_031,1,,direct,C05,lpbf:xlsx:1035
-LPBF/12,LM+M,case_032,1,,direct,C05,lpbf:xlsx:1925
-LPBF/03,LM+M,case_033,1,,direct,C02,lpbf:xlsx:602
-LPBF/04,LM+M,case_034,1,,direct,C03,lpbf:xlsx:609
-LPBF/01,LM+M,case_035,1,,direct,C08,lpbf:xlsx:483
-LPBF/10,LM+M,case_036,1,,direct,C01,lpbf:xlsx:1963
-LPBF/11,LM+M,case_037,1,,direct,C01,lpbf:xlsx:1964
-LPBF/05,LM+M,case_038,1,,direct,C05,lpbf:xlsx:796
-LPBF/06,LM+M,case_039,1,,direct,C15,lpbf:xlsx:831
-LPBF/08,LM+M,case_040,1,,direct,C03,lpbf:xlsx:1304
-LPBF/09,LM+M,case_041,1,,direct,C03,lpbf:xlsx:1306
-LPBF/13,LM+M,case_042,1,,direct,C01,rottler_ti64/as-built
-LPBF/02,LM+M,case_043,1,,direct,C04,lpbf:xlsx:565
-LPBF/17-4PH-AM250,LM+M,case_044,1,,direct,C02,930-H1150
-LPBF/AlSi10Mg-SLM500,LM+M,case_045,1,,direct,C02,T6B
-LPBF/AlSi10Mg-RenAM500S,LM+M,case_046,1,,direct,C02,T6-ISQ
-LPBF/17-4PH-EOSM280,LM+M,case_047,1,,direct,C02,H1025
-LPBF/TA15-EOSM280,LM+M,case_048,1,,direct,C03,HT3
-Borg/CrCoNi-AlTi-anneal,LM+M,case_049,1,,direct,C04,A500
-Borg/06,LM+L,case_001,1,,reused from LM,C04,Gu2023-Ni2CoFe-CR90/A550
-Borg/07,LM+L,case_002,1,,reused from LM,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min
-Borg/08,LM+L,case_003,1,,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A
-Borg/05,LM+L,case_004,1,,reused from LM,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)
-Borg/02,LM+L,case_005,1,,reused from LM,C01,borg:690
-Borg/04,LM+L,case_006,1,,reused from LM,C01,borg:767
-Borg/03,LM+L,case_007,1,,reused from LM,C01,borg:764
-Borg/01,LM+L,case_008,1,,reused from LM,C02,borg:632
-Zenodo/13,LM+L,case_009,0,Wang inputs predate the temperature correction,reused from LM,C01,zenodo:raw:335
-Zenodo/12,LM+L,case_010,0,Wang inputs predate the temperature correction,reused from LM,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min
-Zenodo/11,LM+L,case_011,0,Wang inputs predate the temperature correction,reused from LM,C02,Dasari2020-Al0.3CoFeNi/CR700
-Zenodo/10,LM+L,case_012,0,Wang inputs predate the temperature correction,reused from LM,C02,peyrouzet2022/ht620
-Zenodo/05,LM+L,case_013,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|676608aa|101
-Zenodo/09,LM+L,case_014,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|5d1ac72d|16
-Zenodo/02,LM+L,case_015,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|c771dd22|31
-Zenodo/04,LM+L,case_016,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|c1a9370c|83
-Zenodo/01,LM+L,case_017,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|a4333bd7|11
-Zenodo/07,LM+L,case_018,0,Wang inputs predate the temperature correction,direct,C01,POOL|fbb154b5|118
-Zenodo/08,LM+L,case_019,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|09920283|6
-Zenodo/06,LM+L,case_020,0,Wang inputs predate the temperature correction,direct,C04,POOL|f999ea17|115
-Zenodo/03,LM+L,case_021,0,Wang inputs predate the temperature correction,reused from LM,C01,POOL|077533fc|35
-LPBF/21,LM+L,case_022,1,,reused from LM,C01,Feng2025-TD/SA
-LPBF/14,LM+L,case_023,1,,reused from LM,C02,Pereira2021-SLM-IN718-Y/TT1
-LPBF/15,LM+L,case_024,1,,reused from LM,C02,Pereira2021-SLM-IN718-Z/TT1
-LPBF/16,LM+L,case_025,1,,reused from LM,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W
-LPBF/22,LM+L,case_026,1,,reused from LM,C01,Zhao2020-before-erosion/SA
-LPBF/18,LM+L,case_027,1,,reused from LM,C01,Heo2024-IN718-horizontal/HSA
-LPBF/19,LM+L,case_028,1,,reused from LM,C02,Heo2024-IN718-vertical/SA
-LPBF/20,LM+L,case_029,1,,reused from LM,C01,Efremenko2025-316L/A1050
-LPBF/17,LM+L,case_030,1,,reused from LM,C01,Petrousek2025-316L-Z/IS–HT0–AR 20%
-LPBF/07,LM+L,case_031,1,,reused from LM,C04,lpbf:xlsx:1033
-LPBF/12,LM+L,case_032,1,,reused from LM,C05,lpbf:xlsx:1925
-LPBF/03,LM+L,case_033,1,,reused from LM,C02,lpbf:xlsx:602
-LPBF/04,LM+L,case_034,1,,reused from LM,C03,lpbf:xlsx:609
-LPBF/01,LM+L,case_035,1,,reused from LM,C10,lpbf:xlsx:476
-LPBF/10,LM+L,case_036,1,,reused from LM,C01,lpbf:xlsx:1963
-LPBF/11,LM+L,case_037,1,,reused from LM,C01,lpbf:xlsx:1964
-LPBF/05,LM+L,case_038,1,,reused from LM,C04,lpbf:xlsx:806
-LPBF/06,LM+L,case_039,1,,reused from LM,C01,lpbf:xlsx:836
-LPBF/08,LM+L,case_040,1,,direct,C02,lpbf:xlsx:1299
-LPBF/09,LM+L,case_041,1,,direct,C01,lpbf:xlsx:1310
-LPBF/13,LM+L,case_042,1,,reused from LM,C01,rottler_ti64/as-built
-LPBF/02,LM+L,case_043,1,,reused from LM,C04,lpbf:xlsx:565
-LPBF/17-4PH-AM250,LM+L,case_044,1,,reused from LM,C05,930-H1025
-LPBF/AlSi10Mg-SLM500,LM+L,case_045,1,,reused from LM,C01,T6R
-LPBF/AlSi10Mg-RenAM500S,LM+L,case_046,1,,reused from LM,C02,T6-ISQ
-LPBF/17-4PH-EOSM280,LM+L,case_047,1,,reused from LM,C02,H1025
-LPBF/TA15-EOSM280,LM+L,case_048,1,,reused from LM,C03,HT3
-Borg/CrCoNi-AlTi-anneal,LM+L,case_049,1,,reused from LM,C04,A500
-Borg/06,LM+M+L,case_001,1,,reused from LM+M,C04,Gu2023-Ni2CoFe-CR90/A550
-Borg/07,LM+M+L,case_002,1,,reused from LM+M,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min
-Borg/08,LM+M+L,case_003,1,,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A
-Borg/05,LM+M+L,case_004,1,,reused from LM+M,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h)
-Borg/02,LM+M+L,case_005,1,,reused from LM+M,C01,borg:690
-Borg/04,LM+M+L,case_006,1,,reused from LM+M,C01,borg:767
-Borg/03,LM+M+L,case_007,1,,reused from LM+M,C01,borg:764
-Borg/01,LM+M+L,case_008,1,,reused from LM+M,C02,borg:632
-Zenodo/13,LM+M+L,case_009,0,Wang inputs predate the temperature correction,reused from LM+M,C01,zenodo:raw:335
-Zenodo/12,LM+M+L,case_010,0,Wang inputs predate the temperature correction,reused from LM+M,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min
-Zenodo/11,LM+M+L,case_011,0,Wang inputs predate the temperature correction,reused from LM+M,C02,Dasari2020-Al0.3CoFeNi/CR700
-Zenodo/10,LM+M+L,case_012,0,Wang inputs predate the temperature correction,reused from LM+M,C02,peyrouzet2022/ht620
-Zenodo/05,LM+M+L,case_013,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|676608aa|101
-Zenodo/09,LM+M+L,case_014,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|5d1ac72d|16
-Zenodo/02,LM+M+L,case_015,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|c771dd22|31
-Zenodo/04,LM+M+L,case_016,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|c1a9370c|83
-Zenodo/01,LM+M+L,case_017,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|a4333bd7|11
-Zenodo/07,LM+M+L,case_018,0,Wang inputs predate the temperature correction,direct,C01,POOL|fbb154b5|118
-Zenodo/08,LM+M+L,case_019,0,Wang inputs predate the temperature correction,reused from LM+M,C02,POOL|09920283|7
-Zenodo/06,LM+M+L,case_020,0,Wang inputs predate the temperature correction,direct,C06,POOL|f999ea17|116
-Zenodo/03,LM+M+L,case_021,0,Wang inputs predate the temperature correction,reused from LM+M,C01,POOL|077533fc|35
-LPBF/21,LM+M+L,case_022,1,,reused from LM+M,C01,Feng2025-TD/SA
-LPBF/14,LM+M+L,case_023,1,,reused from LM+M,C02,Pereira2021-SLM-IN718-Y/TT1
-LPBF/15,LM+M+L,case_024,1,,reused from LM+M,C02,Pereira2021-SLM-IN718-Z/TT1
-LPBF/16,LM+M+L,case_025,1,,reused from LM+M,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W
-LPBF/22,LM+M+L,case_026,1,,reused from LM+M,C01,Zhao2020-before-erosion/SA
-LPBF/18,LM+M+L,case_027,1,,reused from LM+M,C02,Heo2024-IN718-horizontal/HA
-LPBF/19,LM+M+L,case_028,1,,reused from LM+M,C02,Heo2024-IN718-vertical/SA
-LPBF/20,LM+M+L,case_029,1,,reused from LM+M,C01,Efremenko2025-316L/A1050
-LPBF/17,LM+M+L,case_030,1,,reused from LM+M,C08,Petrousek2025-316L-Z/IS–HT1
-LPBF/07,LM+M+L,case_031,1,,reused from LM+M,C05,lpbf:xlsx:1035
-LPBF/12,LM+M+L,case_032,1,,reused from LM+M,C05,lpbf:xlsx:1925
-LPBF/03,LM+M+L,case_033,1,,reused from LM+M,C02,lpbf:xlsx:602
-LPBF/04,LM+M+L,case_034,1,,reused from LM+M,C03,lpbf:xlsx:609
-LPBF/01,LM+M+L,case_035,1,,reused from LM+M,C08,lpbf:xlsx:483
-LPBF/10,LM+M+L,case_036,1,,reused from LM+M,C01,lpbf:xlsx:1963
-LPBF/11,LM+M+L,case_037,1,,reused from LM+M,C01,lpbf:xlsx:1964
-LPBF/05,LM+M+L,case_038,1,,reused from LM+M,C05,lpbf:xlsx:796
-LPBF/06,LM+M+L,case_039,1,,reused from LM+M,C15,lpbf:xlsx:831
-LPBF/08,LM+M+L,case_040,1,,direct,C03,lpbf:xlsx:1304
-LPBF/09,LM+M+L,case_041,1,,direct,C01,lpbf:xlsx:1310
-LPBF/13,LM+M+L,case_042,1,,reused from LM+M,C01,rottler_ti64/as-built
-LPBF/02,LM+M+L,case_043,1,,reused from LM+M,C04,lpbf:xlsx:565
-LPBF/17-4PH-AM250,LM+M+L,case_044,1,,reused from LM+M,C02,930-H1150
-LPBF/AlSi10Mg-SLM500,LM+M+L,case_045,1,,reused from LM+M,C02,T6B
-LPBF/AlSi10Mg-RenAM500S,LM+M+L,case_046,1,,reused from LM+M,C02,T6-ISQ
-LPBF/17-4PH-EOSM280,LM+M+L,case_047,1,,reused from LM+M,C02,H1025
-LPBF/TA15-EOSM280,LM+M+L,case_048,1,,reused from LM+M,C03,HT3
-Borg/CrCoNi-AlTi-anneal,LM+M+L,case_049,1,,reused from LM+M,C04,A500
+series,arm,case_id,input_origin,chosen_alias,chosen_condition,included,exclusion_reason
+Borg/06,LM,case_001,direct,C04,Gu2023-Ni2CoFe-CR90/A550,1,
+Borg/07,LM,case_002,direct,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min,1,
+Borg/08,LM,case_003,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A,1,
+Borg/05,LM,case_004,direct,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h),1,
+Borg/02,LM,case_005,direct,C01,borg:690,1,
+Borg/04,LM,case_006,direct,C01,borg:767,1,
+Borg/03,LM,case_007,direct,C01,borg:764,1,
+Borg/01,LM,case_008,direct,C02,borg:632,1,
+Zenodo/13,LM,case_009,direct,C01,zenodo:raw:335,0,Wang prompts predate the temperature correction
+Zenodo/12,LM,case_010,direct,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min,0,Wang prompts predate the temperature correction
+Zenodo/11,LM,case_011,direct,C02,Dasari2020-Al0.3CoFeNi/CR700,0,Wang prompts predate the temperature correction
+Zenodo/10,LM,case_012,direct,C02,peyrouzet2022/ht620,0,Wang prompts predate the temperature correction
+Zenodo/05,LM,case_013,direct,C01,POOL|676608aa|101,0,Wang prompts predate the temperature correction
+Zenodo/09,LM,case_014,direct,C01,POOL|5d1ac72d|16,0,Wang prompts predate the temperature correction
+Zenodo/02,LM,case_015,direct,C01,POOL|c771dd22|31,0,Wang prompts predate the temperature correction
+Zenodo/04,LM,case_016,direct,C01,POOL|c1a9370c|83,0,Wang prompts predate the temperature correction
+Zenodo/01,LM,case_017,direct,C01,POOL|a4333bd7|11,0,Wang prompts predate the temperature correction
+Zenodo/07,LM,case_018,direct,C01,POOL|fbb154b5|118,0,Wang prompts predate the temperature correction
+Zenodo/08,LM,case_019,direct,C01,POOL|09920283|6,0,Wang prompts predate the temperature correction
+Zenodo/06,LM,case_020,direct,C04,POOL|f999ea17|115,0,Wang prompts predate the temperature correction
+Zenodo/03,LM,case_021,direct,C01,POOL|077533fc|35,0,Wang prompts predate the temperature correction
+LPBF/21,LM,case_022,direct,C01,Feng2025-TD/SA,1,
+LPBF/14,LM,case_023,direct,C02,Pereira2021-SLM-IN718-Y/TT1,1,
+LPBF/15,LM,case_024,direct,C02,Pereira2021-SLM-IN718-Z/TT1,1,
+LPBF/16,LM,case_025,direct,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W,1,
+LPBF/22,LM,case_026,direct,C01,Zhao2020-before-erosion/SA,1,
+LPBF/18,LM,case_027,direct,C01,Heo2024-IN718-horizontal/HSA,1,
+LPBF/19,LM,case_028,direct,C02,Heo2024-IN718-vertical/SA,1,
+LPBF/20,LM,case_029,direct,C01,Efremenko2025-316L/A1050,1,
+LPBF/17,LM,case_030,direct,C01,Petrousek2025-316L-Z/IS–HT0–AR 20%,1,
+LPBF/07,LM,case_031,direct,C04,lpbf:xlsx:1033,1,
+LPBF/12,LM,case_032,direct,C05,lpbf:xlsx:1925,1,
+LPBF/03,LM,case_033,direct,C02,lpbf:xlsx:602,1,
+LPBF/04,LM,case_034,direct,C03,lpbf:xlsx:609,1,
+LPBF/01,LM,case_035,direct,C10,lpbf:xlsx:476,1,
+LPBF/10,LM,case_036,direct,C01,lpbf:xlsx:1963,1,
+LPBF/11,LM,case_037,direct,C01,lpbf:xlsx:1964,1,
+LPBF/05,LM,case_038,direct,C04,lpbf:xlsx:806,1,
+LPBF/06,LM,case_039,direct,C01,lpbf:xlsx:836,1,
+LPBF/08,LM,case_040,direct,C02,lpbf:xlsx:1299,1,
+LPBF/09,LM,case_041,direct,C03,lpbf:xlsx:1306,1,
+LPBF/13,LM,case_042,direct,C01,rottler_ti64/as-built,1,
+LPBF/02,LM,case_043,direct,C04,lpbf:xlsx:565,1,
+LPBF/17-4PH-AM250,LM,case_044,direct,C05,930-H1025,1,
+LPBF/AlSi10Mg-SLM500,LM,case_045,direct,C01,T6R,1,
+LPBF/AlSi10Mg-RenAM500S,LM,case_046,direct,C02,T6-ISQ,1,
+LPBF/17-4PH-EOSM280,LM,case_047,direct,C02,H1025,1,
+LPBF/TA15-EOSM280,LM,case_048,direct,C03,HT3,1,
+Borg/CrCoNi-AlTi-anneal,LM,case_049,direct,C04,A500,1,
+Borg/06,LM+M,case_001,direct,C04,Gu2023-Ni2CoFe-CR90/A550,1,
+Borg/07,LM+M,case_002,direct,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min,1,
+Borg/08,LM+M,case_003,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A,1,
+Borg/05,LM+M,case_004,direct,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h),1,
+Borg/02,LM+M,case_005,direct,C01,borg:690,1,
+Borg/04,LM+M,case_006,direct,C01,borg:767,1,
+Borg/03,LM+M,case_007,direct,C01,borg:764,1,
+Borg/01,LM+M,case_008,direct,C02,borg:632,1,
+Zenodo/13,LM+M,case_009,direct,C01,zenodo:raw:335,0,Wang prompts predate the temperature correction
+Zenodo/12,LM+M,case_010,direct,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min,0,Wang prompts predate the temperature correction
+Zenodo/11,LM+M,case_011,direct,C02,Dasari2020-Al0.3CoFeNi/CR700,0,Wang prompts predate the temperature correction
+Zenodo/10,LM+M,case_012,direct,C02,peyrouzet2022/ht620,0,Wang prompts predate the temperature correction
+Zenodo/05,LM+M,case_013,direct,C01,POOL|676608aa|101,0,Wang prompts predate the temperature correction
+Zenodo/09,LM+M,case_014,direct,C01,POOL|5d1ac72d|16,0,Wang prompts predate the temperature correction
+Zenodo/02,LM+M,case_015,direct,C01,POOL|c771dd22|31,0,Wang prompts predate the temperature correction
+Zenodo/04,LM+M,case_016,direct,C01,POOL|c1a9370c|83,0,Wang prompts predate the temperature correction
+Zenodo/01,LM+M,case_017,direct,C01,POOL|a4333bd7|11,0,Wang prompts predate the temperature correction
+Zenodo/07,LM+M,case_018,direct,C01,POOL|fbb154b5|118,0,Wang prompts predate the temperature correction
+Zenodo/08,LM+M,case_019,direct,C02,POOL|09920283|7,0,Wang prompts predate the temperature correction
+Zenodo/06,LM+M,case_020,direct,C06,POOL|f999ea17|116,0,Wang prompts predate the temperature correction
+Zenodo/03,LM+M,case_021,direct,C01,POOL|077533fc|35,0,Wang prompts predate the temperature correction
+LPBF/21,LM+M,case_022,direct,C01,Feng2025-TD/SA,1,
+LPBF/14,LM+M,case_023,direct,C02,Pereira2021-SLM-IN718-Y/TT1,1,
+LPBF/15,LM+M,case_024,direct,C02,Pereira2021-SLM-IN718-Z/TT1,1,
+LPBF/16,LM+M,case_025,direct,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W,1,
+LPBF/22,LM+M,case_026,direct,C01,Zhao2020-before-erosion/SA,1,
+LPBF/18,LM+M,case_027,direct,C02,Heo2024-IN718-horizontal/HA,1,
+LPBF/19,LM+M,case_028,direct,C02,Heo2024-IN718-vertical/SA,1,
+LPBF/20,LM+M,case_029,direct,C01,Efremenko2025-316L/A1050,1,
+LPBF/17,LM+M,case_030,direct,C08,Petrousek2025-316L-Z/IS–HT1,1,
+LPBF/07,LM+M,case_031,direct,C05,lpbf:xlsx:1035,1,
+LPBF/12,LM+M,case_032,direct,C05,lpbf:xlsx:1925,1,
+LPBF/03,LM+M,case_033,direct,C02,lpbf:xlsx:602,1,
+LPBF/04,LM+M,case_034,direct,C03,lpbf:xlsx:609,1,
+LPBF/01,LM+M,case_035,direct,C08,lpbf:xlsx:483,1,
+LPBF/10,LM+M,case_036,direct,C01,lpbf:xlsx:1963,1,
+LPBF/11,LM+M,case_037,direct,C01,lpbf:xlsx:1964,1,
+LPBF/05,LM+M,case_038,direct,C05,lpbf:xlsx:796,1,
+LPBF/06,LM+M,case_039,direct,C15,lpbf:xlsx:831,1,
+LPBF/08,LM+M,case_040,direct,C03,lpbf:xlsx:1304,1,
+LPBF/09,LM+M,case_041,direct,C03,lpbf:xlsx:1306,1,
+LPBF/13,LM+M,case_042,direct,C01,rottler_ti64/as-built,1,
+LPBF/02,LM+M,case_043,direct,C04,lpbf:xlsx:565,1,
+LPBF/17-4PH-AM250,LM+M,case_044,direct,C02,930-H1150,1,
+LPBF/AlSi10Mg-SLM500,LM+M,case_045,direct,C02,T6B,1,
+LPBF/AlSi10Mg-RenAM500S,LM+M,case_046,direct,C02,T6-ISQ,1,
+LPBF/17-4PH-EOSM280,LM+M,case_047,direct,C02,H1025,1,
+LPBF/TA15-EOSM280,LM+M,case_048,direct,C03,HT3,1,
+Borg/CrCoNi-AlTi-anneal,LM+M,case_049,direct,C04,A500,1,
+Borg/06,LM+L,case_001,reused from LM,C04,Gu2023-Ni2CoFe-CR90/A550,1,
+Borg/07,LM+L,case_002,reused from LM,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min,1,
+Borg/08,LM+L,case_003,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A,1,
+Borg/05,LM+L,case_004,reused from LM,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h),1,
+Borg/02,LM+L,case_005,reused from LM,C01,borg:690,1,
+Borg/04,LM+L,case_006,reused from LM,C01,borg:767,1,
+Borg/03,LM+L,case_007,reused from LM,C01,borg:764,1,
+Borg/01,LM+L,case_008,reused from LM,C02,borg:632,1,
+Zenodo/13,LM+L,case_009,reused from LM,C01,zenodo:raw:335,0,Wang prompts predate the temperature correction
+Zenodo/12,LM+L,case_010,reused from LM,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min,0,Wang prompts predate the temperature correction
+Zenodo/11,LM+L,case_011,reused from LM,C02,Dasari2020-Al0.3CoFeNi/CR700,0,Wang prompts predate the temperature correction
+Zenodo/10,LM+L,case_012,reused from LM,C02,peyrouzet2022/ht620,0,Wang prompts predate the temperature correction
+Zenodo/05,LM+L,case_013,reused from LM,C01,POOL|676608aa|101,0,Wang prompts predate the temperature correction
+Zenodo/09,LM+L,case_014,reused from LM,C01,POOL|5d1ac72d|16,0,Wang prompts predate the temperature correction
+Zenodo/02,LM+L,case_015,reused from LM,C01,POOL|c771dd22|31,0,Wang prompts predate the temperature correction
+Zenodo/04,LM+L,case_016,reused from LM,C01,POOL|c1a9370c|83,0,Wang prompts predate the temperature correction
+Zenodo/01,LM+L,case_017,reused from LM,C01,POOL|a4333bd7|11,0,Wang prompts predate the temperature correction
+Zenodo/07,LM+L,case_018,direct,C01,POOL|fbb154b5|118,0,Wang prompts predate the temperature correction
+Zenodo/08,LM+L,case_019,reused from LM,C01,POOL|09920283|6,0,Wang prompts predate the temperature correction
+Zenodo/06,LM+L,case_020,direct,C04,POOL|f999ea17|115,0,Wang prompts predate the temperature correction
+Zenodo/03,LM+L,case_021,reused from LM,C01,POOL|077533fc|35,0,Wang prompts predate the temperature correction
+LPBF/21,LM+L,case_022,reused from LM,C01,Feng2025-TD/SA,1,
+LPBF/14,LM+L,case_023,reused from LM,C02,Pereira2021-SLM-IN718-Y/TT1,1,
+LPBF/15,LM+L,case_024,reused from LM,C02,Pereira2021-SLM-IN718-Z/TT1,1,
+LPBF/16,LM+L,case_025,reused from LM,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W,1,
+LPBF/22,LM+L,case_026,reused from LM,C01,Zhao2020-before-erosion/SA,1,
+LPBF/18,LM+L,case_027,reused from LM,C01,Heo2024-IN718-horizontal/HSA,1,
+LPBF/19,LM+L,case_028,reused from LM,C02,Heo2024-IN718-vertical/SA,1,
+LPBF/20,LM+L,case_029,reused from LM,C01,Efremenko2025-316L/A1050,1,
+LPBF/17,LM+L,case_030,reused from LM,C01,Petrousek2025-316L-Z/IS–HT0–AR 20%,1,
+LPBF/07,LM+L,case_031,reused from LM,C04,lpbf:xlsx:1033,1,
+LPBF/12,LM+L,case_032,reused from LM,C05,lpbf:xlsx:1925,1,
+LPBF/03,LM+L,case_033,reused from LM,C02,lpbf:xlsx:602,1,
+LPBF/04,LM+L,case_034,reused from LM,C03,lpbf:xlsx:609,1,
+LPBF/01,LM+L,case_035,reused from LM,C10,lpbf:xlsx:476,1,
+LPBF/10,LM+L,case_036,reused from LM,C01,lpbf:xlsx:1963,1,
+LPBF/11,LM+L,case_037,reused from LM,C01,lpbf:xlsx:1964,1,
+LPBF/05,LM+L,case_038,reused from LM,C04,lpbf:xlsx:806,1,
+LPBF/06,LM+L,case_039,reused from LM,C01,lpbf:xlsx:836,1,
+LPBF/08,LM+L,case_040,direct,C02,lpbf:xlsx:1299,1,
+LPBF/09,LM+L,case_041,direct,C01,lpbf:xlsx:1310,1,
+LPBF/13,LM+L,case_042,reused from LM,C01,rottler_ti64/as-built,1,
+LPBF/02,LM+L,case_043,reused from LM,C04,lpbf:xlsx:565,1,
+LPBF/17-4PH-AM250,LM+L,case_044,reused from LM,C05,930-H1025,1,
+LPBF/AlSi10Mg-SLM500,LM+L,case_045,reused from LM,C01,T6R,1,
+LPBF/AlSi10Mg-RenAM500S,LM+L,case_046,reused from LM,C02,T6-ISQ,1,
+LPBF/17-4PH-EOSM280,LM+L,case_047,reused from LM,C02,H1025,1,
+LPBF/TA15-EOSM280,LM+L,case_048,reused from LM,C03,HT3,1,
+Borg/CrCoNi-AlTi-anneal,LM+L,case_049,reused from LM,C04,A500,1,
+Borg/06,LM+M+L,case_001,reused from LM+M,C04,Gu2023-Ni2CoFe-CR90/A550,1,
+Borg/07,LM+M+L,case_002,reused from LM+M,C03,Werner2024-CoCrFeNi-CR80-RD/Annealed 600 °C/30 min,1,
+Borg/08,LM+M+L,case_003,direct,C01,Sunkari2020-CoCrFeNi2.1Nb0.2/Cryo-A,1,
+Borg/05,LM+M+L,case_004,reused from LM+M,C03,Li2019-CoCrFeNiMo0.2-RD/700 °C (12 h),1,
+Borg/02,LM+M+L,case_005,reused from LM+M,C01,borg:690,1,
+Borg/04,LM+M+L,case_006,reused from LM+M,C01,borg:767,1,
+Borg/03,LM+M+L,case_007,reused from LM+M,C01,borg:764,1,
+Borg/01,LM+M+L,case_008,reused from LM+M,C02,borg:632,1,
+Zenodo/13,LM+M+L,case_009,reused from LM+M,C01,zenodo:raw:335,0,Wang prompts predate the temperature correction
+Zenodo/12,LM+M+L,case_010,reused from LM+M,C01,Lozinko2022-AlCoCrFeNi2.1/A800-60min,0,Wang prompts predate the temperature correction
+Zenodo/11,LM+M+L,case_011,reused from LM+M,C02,Dasari2020-Al0.3CoFeNi/CR700,0,Wang prompts predate the temperature correction
+Zenodo/10,LM+M+L,case_012,reused from LM+M,C02,peyrouzet2022/ht620,0,Wang prompts predate the temperature correction
+Zenodo/05,LM+M+L,case_013,reused from LM+M,C01,POOL|676608aa|101,0,Wang prompts predate the temperature correction
+Zenodo/09,LM+M+L,case_014,reused from LM+M,C01,POOL|5d1ac72d|16,0,Wang prompts predate the temperature correction
+Zenodo/02,LM+M+L,case_015,reused from LM+M,C01,POOL|c771dd22|31,0,Wang prompts predate the temperature correction
+Zenodo/04,LM+M+L,case_016,reused from LM+M,C01,POOL|c1a9370c|83,0,Wang prompts predate the temperature correction
+Zenodo/01,LM+M+L,case_017,reused from LM+M,C01,POOL|a4333bd7|11,0,Wang prompts predate the temperature correction
+Zenodo/07,LM+M+L,case_018,direct,C01,POOL|fbb154b5|118,0,Wang prompts predate the temperature correction
+Zenodo/08,LM+M+L,case_019,reused from LM+M,C02,POOL|09920283|7,0,Wang prompts predate the temperature correction
+Zenodo/06,LM+M+L,case_020,direct,C06,POOL|f999ea17|116,0,Wang prompts predate the temperature correction
+Zenodo/03,LM+M+L,case_021,reused from LM+M,C01,POOL|077533fc|35,0,Wang prompts predate the temperature correction
+LPBF/21,LM+M+L,case_022,reused from LM+M,C01,Feng2025-TD/SA,1,
+LPBF/14,LM+M+L,case_023,reused from LM+M,C02,Pereira2021-SLM-IN718-Y/TT1,1,
+LPBF/15,LM+M+L,case_024,reused from LM+M,C02,Pereira2021-SLM-IN718-Z/TT1,1,
+LPBF/16,LM+M+L,case_025,reused from LM+M,C02,Sarafan2022-LPBF-316L-BD/As-built 320 W,1,
+LPBF/22,LM+M+L,case_026,reused from LM+M,C01,Zhao2020-before-erosion/SA,1,
+LPBF/18,LM+M+L,case_027,reused from LM+M,C02,Heo2024-IN718-horizontal/HA,1,
+LPBF/19,LM+M+L,case_028,reused from LM+M,C02,Heo2024-IN718-vertical/SA,1,
+LPBF/20,LM+M+L,case_029,reused from LM+M,C01,Efremenko2025-316L/A1050,1,
+LPBF/17,LM+M+L,case_030,reused from LM+M,C08,Petrousek2025-316L-Z/IS–HT1,1,
+LPBF/07,LM+M+L,case_031,reused from LM+M,C05,lpbf:xlsx:1035,1,
+LPBF/12,LM+M+L,case_032,reused from LM+M,C05,lpbf:xlsx:1925,1,
+LPBF/03,LM+M+L,case_033,reused from LM+M,C02,lpbf:xlsx:602,1,
+LPBF/04,LM+M+L,case_034,reused from LM+M,C03,lpbf:xlsx:609,1,
+LPBF/01,LM+M+L,case_035,reused from LM+M,C08,lpbf:xlsx:483,1,
+LPBF/10,LM+M+L,case_036,reused from LM+M,C01,lpbf:xlsx:1963,1,
+LPBF/11,LM+M+L,case_037,reused from LM+M,C01,lpbf:xlsx:1964,1,
+LPBF/05,LM+M+L,case_038,reused from LM+M,C05,lpbf:xlsx:796,1,
+LPBF/06,LM+M+L,case_039,reused from LM+M,C15,lpbf:xlsx:831,1,
+LPBF/08,LM+M+L,case_040,direct,C03,lpbf:xlsx:1304,1,
+LPBF/09,LM+M+L,case_041,direct,C01,lpbf:xlsx:1310,1,
+LPBF/13,LM+M+L,case_042,reused from LM+M,C01,rottler_ti64/as-built,1,
+LPBF/02,LM+M+L,case_043,reused from LM+M,C04,lpbf:xlsx:565,1,
+LPBF/17-4PH-AM250,LM+M+L,case_044,reused from LM+M,C02,930-H1150,1,
+LPBF/AlSi10Mg-SLM500,LM+M+L,case_045,reused from LM+M,C02,T6B,1,
+LPBF/AlSi10Mg-RenAM500S,LM+M+L,case_046,reused from LM+M,C02,T6-ISQ,1,
+LPBF/17-4PH-EOSM280,LM+M+L,case_047,reused from LM+M,C02,H1025,1,
+LPBF/TA15-EOSM280,LM+M+L,case_048,reused from LM+M,C03,HT3,1,
+Borg/CrCoNi-AlTi-anneal,LM+M+L,case_049,reused from LM+M,C04,A500,1,

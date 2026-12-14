@@ -4,6 +4,7 @@ Adapted from recipe_literature.py. The input recipes already contain split steps
 The source-disjoint R11 rule uses the low-temperature age direction.
 """
 import argparse
+import sys
 import csv
 import json
 from collections import Counter
@@ -11,17 +12,15 @@ from dataclasses import asdict, dataclass
 from itertools import combinations
 from math import hypot, isclose
 from pathlib import Path
-import sys
+
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from condition_units import physical_recipe
-
+from condition_units import physical_settings
 
 HERE = Path(__file__).resolve().parents[2] / "inputs/matching"
 OUTPUTS = HERE.parent / "records"
 KNOWLEDGE = OUTPUTS / "recipe_selection_knowledge_2026-11-24_v2"
 PLAN = OUTPUTS / "recipe_selection_shortfalls_2026-11-24_v1"
-RECIPES = OUTPUTS / "recipe_selection_agent_2026-11-30_v1"
 POINT_TOL = 1e-6
 
 
@@ -175,13 +174,9 @@ def analog_contrasts(dataset, points, observations, sources, blocked):
             if ((old.get("kind/anneal") or old.get("kind/stress_relief"))
                     and in_range(old.get("temp_c"), 630., 700.) and in_range(old.get("hold_h"), 2., 6.)):
                 record = sources["ti64_hip_stress_relief"]
-                # The within-study scale is the sum of the two reported dispersions.
-                reported = record["reported_dispersions"]
                 for j, sign in enumerate((-1, 1)):
-                    spread = reported["stress_relief"][j] + reported["hip"][j]
-                    require(isclose(spread, record["spread"][j]), "LPBF/08 dispersion sum")
                     add("ti64_hip_stress_relief", a, b, j, sign, record["delta"][j],
-                        float(hypot(spread, (100., 4.)[j])))
+                        float(hypot(record["spread"][j], (100., 4.)[j])))
     return results
 
 
@@ -194,50 +189,59 @@ def require(condition, reason):
         raise ValueError(reason)
 
 
-def parse_recipe(recipe):
+def parse_recipe(recipe, series):
     material = tuple(tuple(v) if isinstance(v, list) else v for v in recipe["material"])
     steps = tuple(tuple(sorted(step.items())) for step in recipe["ordered_process_steps"])
-    return material, steps, recipe["other_process_and_test_settings"]
+    return material, steps, physical_settings(series, recipe["other_process_and_test_settings"])
 
 
 def load_groups():
-    """Use the process fields of the archived input cases, with the original state order."""
-    cases = load(RECIPES / "agent_inputs.json")
-    mapping = load(RECIPES / "replay_mapping.json")
+    """Match the original process order with the two observations in the updated trial plan."""
+    recipes = load(HERE.parent / "routes.json")
     plans = load(PLAN / "choices_before_scoring.json")
     groups = {}
-    for key, meta in mapping.items():
-        if meta["cohort"] != "development":
-            continue
-        data, name = cases[key], meta["group"]
-        plan = plans[name]
-        require(name not in groups and meta["dataset"] == name.split("/")[0], f"Group identity: {name}")
-        # The archived prompt identifies recipes, not the new numerical trial order.
-        require(meta["start"] == plan["start"], f"Starting condition: {name}")
-        by_role = {item["role"]: item for item in data["measured"]}
-        anchors = {meta["start"]: by_role["start"], meta["first"]: by_role["first_trial"]}
-        observed = plan["revealed_for_second_trial"]
-        require(len(observed) == 2 and set(observed) == {plan["start"], plan["first"]},
-                f"Anchors: {name}")
-        for sid in anchors.keys() & observed.keys():
-            require(anchors[sid]["observed"] == observed[sid], f"Measurements: {name}, {sid}")
-        candidates = {meta["aliases"][row["candidate_id"]]: row for row in data["candidates"]}
-        require(set(candidates) == set(meta["remaining"]), f"Archived candidates: {name}")
-        require(not (set(candidates) & set(anchors)), f"Repeated observation: {name}")
-        entries = {**anchors, **candidates}
-        # Only the keys supply the process order. Prediction values are ignored.
+    for name, plan in plans.items():
         order = list(plan["baseline_predictions"])
-        require(set(order) == set(entries), f"State order: {name}")
-        require(set(entries) - set(observed) == set(plan["remaining"]), f"Candidates: {name}")
-        points = {sid: parse_recipe(physical_recipe(name, sid, entries[sid]["recipe"])) for sid in order}
-        groups[name] = (meta["dataset"], points, observed)
+        observed = plan["revealed_for_second_trial"]
+        require(set(order)==set(recipes[name]), f"State order: {name}")
+        require(set(observed)=={plan["start"],plan["first"]} and len(observed)==2, f"Anchors: {name}")
+        require(set(plan["remaining"])==set(order)-set(observed), f"Candidate set: {name}")
+        points = {sid: parse_recipe(recipes[name][sid], name) for sid in order}
+        groups[name] = (name.split("/")[0], points, observed)
     require(len(groups) == 43 and set(groups) == set(plans), "Main group coverage")
     require(sum(len(p) for _, p, _ in groups.values()) == 254, "Main condition count")
     return groups
 
 
-def regenerate():
+def current_locator(rule, doi, archived, corrections):
+    """Correct citations without changing historical inputs or numeric evidence."""
+    if rule not in corrections:
+        return archived
+    entry = corrections[rule]
+    require((doi, archived) == (entry["doi"], entry["archived_locator"]),
+            f"Unexpected archived source for {rule}")
+    return entry["locator"]
+
+
+def current_protocol():
     protocol = load(KNOWLEDGE / "protocol.json")
+    corrections = load(HERE / "source_corrections.json")
+    for rule in corrections:
+        source = protocol["sources"][rule]
+        source["locator"] = current_locator(rule, source["doi"], source["locator"], corrections)
+    # Verify both endpoint contrasts and the conservative sums of reported spreads.
+    rule = "ti64_hip_stress_relief"
+    record, source = corrections[rule], protocol["sources"][rule]
+    for i in range(2):
+        delta = record["HIP_mean"][i] - record["ASR_mean"][i]
+        spread = record["ASR_spread"][i] + record["HIP_spread"][i]
+        require(isclose(delta, source["delta"][i], rel_tol=0, abs_tol=1e-10), "HIP contrast")
+        require(isclose(spread, source["spread"][i], rel_tol=0, abs_tol=1e-10), "HIP spread")
+    return protocol
+
+
+def regenerate():
+    protocol = current_protocol()
     training = set(protocol["r5_training_dois_excluded_from_r10_and_r11"])
     excluded = set(protocol["excluded_dois"])
     blocked = excluded | training
@@ -260,6 +264,7 @@ def regenerate():
 def check(result):
     # The reference evidence is used only after all matches have been generated.
     locked = load(KNOWLEDGE / "choices_before_scoring.json")
+    corrections = load(HERE / "source_corrections.json")
     require(set(result) == set(locked), "Series mismatch")
     for name, edges in result.items():
         expected = locked[name]["evidence_by_version"]["R11"]
@@ -269,6 +274,8 @@ def check(result):
             require(actual.keys() == ref.keys(), f"Evidence fields: {name}")
             for field, value in actual.items():
                 target = ref[field]
+                if field == "reference":
+                    target = current_locator(ref["rule"], ref["source"], target, corrections)
                 if isinstance(value, float) and isinstance(target, (int, float)):
                     equal = isclose(value, target, rel_tol=0, abs_tol=1e-10)
                 else:

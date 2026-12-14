@@ -2613,7 +2613,7 @@
         "source_bootstrap_95_high": 8.388925782389485,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 1.5196463330415149
+        "mean_delta_without_largest_source_pp": 1.5196463330415146
       }
     },
     {
@@ -2622,7 +2622,7 @@
       "baseline": "R0",
       "changed_choices": 17,
       "hit_delta_pp": 4.651162790697675,
-      "gain_delta_points": 3.9766866399622343,
+      "gain_delta_points": 3.9766866399622347,
       "hit": {
         "sources": 36,
         "source_bootstrap_95_low": -7.317073170731708,
@@ -2637,7 +2637,7 @@
         "source_bootstrap_95_high": 9.32866065496899,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 2.01827291519567
+        "mean_delta_without_largest_source_pp": 2.018272915195669
       }
     },
     {
@@ -2661,7 +2661,7 @@
         "source_bootstrap_95_high": 8.137584537591424,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 1.3222572526870813
+        "mean_delta_without_largest_source_pp": 1.3222572526870806
       }
     },
     {
@@ -2709,7 +2709,7 @@
         "source_bootstrap_95_high": 8.887670811413761,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 1.9507951303641555
+        "mean_delta_without_largest_source_pp": 1.9507951303641549
       }
     },
     {
@@ -2757,7 +2757,7 @@
         "source_bootstrap_95_high": 8.887670811413761,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 1.9507951303641555
+        "mean_delta_without_largest_source_pp": 1.9507951303641549
       }
     },
     {
@@ -2781,7 +2781,7 @@
         "source_bootstrap_95_high": 8.388925782389485,
         "largest_contributing_source": "archive:10.3390/e21090833",
         "largest_source_sum_delta_pp": 86.23006308015795,
-        "mean_delta_without_largest_source_pp": 1.5315610238552881
+        "mean_delta_without_largest_source_pp": 1.531561023855288
       }
     },
     {
@@ -3093,7 +3093,7 @@
         "source_bootstrap_95_high": 0.6010468404826199,
         "largest_contributing_source": "archive:10.1016/j.jmrt.2023.02.066",
         "largest_source_sum_delta_pp": -29.570747217806048,
-        "mean_delta_without_largest_source_pp": 0.023488059895269333
+        "mean_delta_without_largest_source_pp": 0.023488059895269416
       }
     },
     {
@@ -3309,7 +3309,7 @@
         "source_bootstrap_95_high": 0.04630512775833721,
         "largest_contributing_source": "archive:10.1016/j.jmrt.2023.02.066",
         "largest_source_sum_delta_pp": -29.570747217806048,
-        "mean_delta_without_largest_source_pp": -0.36888797055053824
+        "mean_delta_without_largest_source_pp": -0.3688879705505381
       }
     },
     {
@@ -3318,7 +3318,7 @@
       "baseline": "R11",
       "changed_choices": 5,
       "hit_delta_pp": -11.627906976744185,
-      "gain_delta_points": -0.8173312650515221,
+      "gain_delta_points": -0.817331265051522,
       "hit": {
         "sources": 36,
         "source_bootstrap_95_low": -21.9579945799458,
@@ -3333,7 +3333,7 @@
         "source_bootstrap_95_high": -0.12812055992471244,
         "largest_contributing_source": "archive:10.1016/j.jmrt.2023.02.066",
         "largest_source_sum_delta_pp": -18.165034104313047,
-        "mean_delta_without_largest_source_pp": -0.40429072125958093
+        "mean_delta_without_largest_source_pp": -0.404290721259581
       }
     },
     {
@@ -3366,7 +3366,7 @@
       "baseline": "R11",
       "changed_choices": 5,
       "hit_delta_pp": -11.627906976744185,
-      "gain_delta_points": -0.8173312650515221,
+      "gain_delta_points": -0.817331265051522,
       "hit": {
         "sources": 36,
         "source_bootstrap_95_low": -21.9579945799458,
@@ -3381,7 +3381,7 @@
         "source_bootstrap_95_high": -0.12812055992471244,
         "largest_contributing_source": "archive:10.1016/j.jmrt.2023.02.066",
         "largest_source_sum_delta_pp": -18.165034104313047,
-        "mean_delta_without_largest_source_pp": -0.40429072125958093
+        "mean_delta_without_largest_source_pp": -0.404290721259581
       }
     },
     {

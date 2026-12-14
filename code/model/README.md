@@ -6,7 +6,7 @@ Run these commands from the archive root in the numerical environment. The two m
 (cd code && python -m model.replay_main && python -m model.test_replay)
 ```
 
-The first module recalculates the first trial, candidate distributions, scores and second trials in the 43 main series. It reads the frozen initial predictions, fitted feedback parameters and eligible literature contrasts by default. The second module runs four tests on the transverse Ti–6Al–4V series. They check the rejection of undisclosed measurements, the effect of removing evidence, the change induced by matched evidence and the independence of the start-only scores from the first-trial measurement.
+The first module recalculates the first trial, candidate distributions, scores and second trials in the 43 main series. It reads the frozen initial predictions, fitted feedback parameters and eligible literature contrasts by default. The second module verifies both Wang/02 conversions and runs four tests on the transverse Ti–6Al–4V series. They check the rejection of undisclosed measurements, the effect of removing evidence, the change induced by matched evidence and the independence of the start-only scores from the first-trial measurement.
 
 To substitute freshly computed inputs, run these commands in a clean copy of the archive.
 

@@ -1,44 +1,29 @@
-"""Translate fixed-width archival model fields into physical process and test values.
+"""Convert the archived tensile feature to a physical value for export and matching.
 
-These transformations are applied to *copies* of route descriptions from the
-historical prompts. They do not change the original requests or responses.
-See docs/record_corrections.md for the sources and scope of each conversion.
+The original model designs and recorded prompts retain the archived encoding.
+See docs/record_corrections.md for the source of each conversion.
 """
 
-from copy import deepcopy
-
 RATE = "test/strain_rate_s_inv"
-TEMPERATURE_K = {"POOL|c771dd22|31": 1123.0, "POOL|c771dd22|32": 1173.0}
-
-# Series -> (archived value, verified rate in s^-1, number of conditions).
-# LPBF/21 has no verified physical rate for the conventional tensile test.
-RATE_RECORDS = {
-    "Borg/02": (1.0, 0.001, 3),
-    "Borg/08": (1.0, 0.001, 4),
-    "Zenodo/11": (1.0, 0.001, 4),
-    "Zenodo/12": (0.83, 0.00083, 7),
-    "LPBF/21": (1.0, None, 4),
-    "LPBF/22": (0.833, 0.000833, 4),
-}
+# Per-series validation prevents accidental double conversion or filling missing rates.
+ENCODED = {"Borg/02": 1., "Borg/08": 1., "Zenodo/11": 1., "Zenodo/12": .83,
+           "LPBF/22": .833, "LPBF/21": 1.}
+COUNT = {"Borg/02": 3, "Borg/08": 4, "Zenodo/11": 4, "Zenodo/12": 7,
+         "LPBF/22": 4, "LPBF/21": 4}
+UNVERIFIED = "LPBF/21"
 
 
-def physical_recipe(series, condition, recipe):
-    """Return a corrected process description without altering the model archive."""
-    recipe = deepcopy(recipe)
-    if series == "Zenodo/02" and condition in TEMPERATURE_K:
-        steps = recipe["ordered_process_steps"]
-        kelvin = TEMPERATURE_K[condition]
-        if len(steps) != 2 or steps[1]["temp_c"] != kelvin:
-            raise ValueError(f"{condition}: unexpected archival temperature")
-        steps[1]["temp_c"] = round(kelvin - 273.15, 2)
-
-    settings = recipe["other_process_and_test_settings"]
-    if series in RATE_RECORDS:
-        encoded, rate, _ = RATE_RECORDS[series]
-        if settings.pop(RATE, None) != encoded:
-            raise ValueError(f"{series} {condition}: unexpected strain-rate encoding")
-        if rate is not None:
-            settings[RATE] = rate
-    elif RATE in settings:
-        raise ValueError(f"{series} {condition}: unreviewed strain-rate encoding")
-    return recipe
+def physical_settings(series, archived):
+    """Return a copy with strain rate in inverse seconds when independently verified."""
+    other = dict(archived)
+    if series in ENCODED:
+        if other.get(RATE) != ENCODED[series]:
+            raise ValueError(f"Unexpected archived strain-rate feature in {series}")
+        if series == UNVERIFIED:
+            # Do not substitute the quasi-in-situ rate for conventional tensile testing.
+            del other[RATE]
+        else:
+            other[RATE] = round(other[RATE] * .001, 9)
+    elif RATE in other:
+        raise ValueError(f"Unreviewed strain-rate feature in {series}")
+    return other

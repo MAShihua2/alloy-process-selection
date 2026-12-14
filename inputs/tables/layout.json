@@ -1,8 +1,7 @@
 {
   "table1": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Information and selection criteria for the second trial.}\n\\label{tab:rules}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.5pt}\n\\renewcommand{\\arraystretch}{1.12}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.233\\linewidth}>{\\raggedright\\arraybackslash}p{.192\\linewidth}>{\\raggedright\\arraybackslash}X@{}}\n\\toprule\n\\TCH{Rule} & \\TCH{Measurements} & \\TCH{Inputs and selection criterion} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nRules compared within each series share the starting route and first trial. The second column lists measurements used to select the second trial. Language model (LM) comparisons cover the 30 Borg and LPBF series. LM only defines the base inputs.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Information and selection criteria for the second trial.}\n\\label{tab:rules}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.5pt}\n\\renewcommand{\\arraystretch}{1.12}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.233\\linewidth}>{\\raggedright\\arraybackslash}p{.192\\linewidth}>{\\raggedright\\arraybackslash}X@{}}\n\\toprule\n\\TCH{Rule} & \\TCH{Measurements} & \\TCH{Inputs and selection criterion} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nRules compared within each series share the starting route and first trial. The second column lists measurements used to select the second trial. Language model (LM) comparisons cover the 30 Borg and LPBF series. LM only defines the base inputs.\n\\end{minipage}\n\\end{table}",
     "gaps": {
       "1": "\\addlinespace[1.5pt]",
       "2": "\\addlinespace[1.5pt]",
@@ -36,9 +35,8 @@
     ]
   },
   "tableS1": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Initial predictions in the fitting, model-selection and source-held-out sets, with error diagnostics for all 254 held-out processing conditions.}\n\\label{tab:S1}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{4.8pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xlrrrrrr@{}}\n\\toprule\n& & \\multicolumn{3}{c}{\\TCH{Pooled $R^2$}} & \\multicolumn{3}{c}{\\TCH{Source-held-out diagnostics}} \\\\\n\\cmidrule(lr){3-5}\\cmidrule(l){6-8}\n\\TCH{Dataset} & \\TCH{Property} & \\TCH{Fit} & \\TCH{\\shortstack[r]{Model\\\\selection}} & \\TCH{\\shortstack[r]{Source\\\\held out}} & \\TCH{MAE} & \\TCH{\\shortstack[r]{Within-group\\\\$R^2$}} & \\TCH{\\shortstack[r]{Group mean\\\\share (\\%)}} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nYS denotes yield strength and EF denotes elongation at fracture. Mean absolute error (MAE) is given in MPa for YS and in percentage points for EF. For the four tasks with negative pooled $R^2$ after source exclusion, group mean offsets accounted for 75.2--90.0\\% of the sum of squared errors. The dash denotes a task for which the error was not decomposed. The Methods of the main article give the samples and formulas.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Initial predictions in the fitting, model-selection and source-held-out sets, with error diagnostics for all 254 held-out processing conditions.}\n\\label{tab:S1}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{4.8pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xlrrrrrr@{}}\n\\toprule\n& & \\multicolumn{3}{c}{\\TCH{Pooled $R^2$}} & \\multicolumn{3}{c}{\\TCH{Source-held-out diagnostics}} \\\\\n\\cmidrule(lr){3-5}\\cmidrule(l){6-8}\n\\TCH{Dataset} & \\TCH{Property} & \\TCH{Fit} & \\TCH{\\shortstack[r]{Model\\\\selection}} & \\TCH{\\shortstack[r]{Source\\\\held out}} & \\TCH{MAE} & \\TCH{\\shortstack[r]{Within-group\\\\$R^2$}} & \\TCH{\\shortstack[r]{Group mean\\\\share (\\%)}} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nYS denotes yield strength and EF denotes elongation at fracture. Mean absolute error (MAE) is given in MPa for YS and in percentage points for EF. For the four tasks with negative pooled $R^2$ after source exclusion, group mean offsets accounted for 75.2--90.0\\% of the sum of squared errors. The dash denotes a task for which the error was not decomposed. The Methods of the main article describe the samples and formulas.\n\\end{minipage}\n\\end{table}",
     "gaps": {},
     "columns": [
       8,
@@ -49,9 +47,8 @@
     ]
   },
   "tableS2": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Optimum hits and mean cumulative gain for two exploratory settings and the default rule with matched literature.}\n\\label{tab:S2}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrr@{}}\n\\toprule\n\\TCH{Second-trial rule} & \\TCH{Borg ($n=8$)} & \\TCH{Wang ($n=13$)} & \\TCH{LPBF ($n=22$)} & \\TCH{All ($n=43$)} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nEach cell gives the number of optimum hits divided by the number of groups, followed by mean cumulative gain in score points. Dashes indicate settings that were not compared in the corresponding samples. Differences were calculated from unrounded group-level results.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Optimum hits and mean cumulative gain for two exploratory settings and the default rule with matched literature.}\n\\label{tab:S2}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrr@{}}\n\\toprule\n\\TCH{Second-trial rule} & \\TCH{Borg ($n=8$)} & \\TCH{Wang ($n=13$)} & \\TCH{LPBF ($n=22$)} & \\TCH{All ($n=43$)} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nEach cell gives the number of optimum hits divided by the number of groups, followed by mean cumulative gain in score points. Dashes indicate settings that were not compared in the corresponding samples. Differences were calculated from unrounded group-level results.\n\\end{minipage}\n\\end{table}",
     "gaps": {},
     "columns": [
       5,
@@ -60,9 +57,8 @@
     ]
   },
   "tableS3": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Paired outcomes across six additional processing series.}\n\\label{tab:S3}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{2.9pt}\n\\renewcommand{\\arraystretch}{1.0}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrr@{}}\n\\toprule\n\\TCH{\\shortstack[l]{Rules compared\\\\(first versus second)}} & \\TCH{\\shortstack[r]{Optimum hits\\\\(first, second)}} & \\TCH{\\shortstack[r]{Hit-rate difference\\\\(percentage points)}} & \\TCH{\\shortstack[r]{Mean gain\\\\difference (points)}} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nSeries received equal weight. Differences are the first rule minus the second. Ranking by expected improvement yielded a mean cumulative gain of 25.04 points. For default feedback relative to within-series ranking, the source-resampled 95\\% percentile intervals were 0.00 to 31.64 score points for mean cumulative gain and 0.00 to 50.00 percentage points for hit rate. Source Data include the group-level trajectories and the results for alternative ranking rules.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Paired outcomes across six additional processing series.}\n\\label{tab:S3}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{2.9pt}\n\\renewcommand{\\arraystretch}{1.0}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrr@{}}\n\\toprule\n\\TCH{\\shortstack[l]{Rules compared\\\\(first versus second)}} & \\TCH{\\shortstack[r]{Optimum hits\\\\(first, second)}} & \\TCH{\\shortstack[r]{Hit-rate difference\\\\(percentage points)}} & \\TCH{\\shortstack[r]{Mean gain\\\\difference (points)}} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nSeries received equal weight. Differences are the first rule minus the second. Ranking by expected improvement yielded a mean cumulative gain of 25.04 points. For default feedback relative to within-series ranking, the source-resampled 95\\% percentile intervals were 0.00 to 31.64 score points for mean cumulative gain and 0.00 to 50.00 percentage points for hit rate. Source Data include the group-level trajectories and the results for alternative ranking rules.\n\\end{minipage}\n\\end{table}",
     "gaps": {
       "1": "\\addlinespace[1.5pt]",
       "2": "\\addlinespace[1.5pt]",
@@ -84,9 +80,8 @@
     ]
   },
   "tableS4": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Second trials and retained conditions under three selection rules in six additional series.}\n\\label{tab:S4}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3pt}\n\\renewcommand{\\arraystretch}{1.0}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.225\\linewidth}>{\\raggedright\\arraybackslash}p{.198\\linewidth}>{\\raggedright\\arraybackslash}p{.282\\linewidth}>{\\raggedright\\arraybackslash}X@{}}\n\\toprule\n\\TCH{Series and source} & \\TCH{Start $\\rightarrow$ common first~trial} & \\TCH{Second trial} & \\TCH{Retained condition (yield strength, elongation)} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nW denotes within-series ranking, R residual transfer and F default measurement feedback. ST denotes solution treatment. All CrCoNi--AlTi anneals lasted 1~h. The Methods of the main article and source audit in Source Data document the elongation fields.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Second trials and retained conditions under three selection rules in six additional series.}\n\\label{tab:S4}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3pt}\n\\renewcommand{\\arraystretch}{1.0}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.225\\linewidth}>{\\raggedright\\arraybackslash}p{.198\\linewidth}>{\\raggedright\\arraybackslash}p{.282\\linewidth}>{\\raggedright\\arraybackslash}X@{}}\n\\toprule\n\\TCH{Series and source} & \\TCH{Start $\\rightarrow$ common first~trial} & \\TCH{Second trial} & \\TCH{Retained condition (yield strength, elongation)} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nW denotes within-series ranking, R residual transfer and F default measurement feedback. ST denotes solution treatment. All CrCoNi--AlTi anneals lasted 1~h. The Methods of the main article document the elongation fields. We used the as-built condition as the start for SLM500. The original study used T6B as its benchmark.\n\\end{minipage}\n\\end{table}",
     "gaps": {
       "1": "\\addlinespace[2.5pt]",
       "2": "\\addlinespace[2.5pt]",
@@ -113,9 +108,8 @@
     ]
   },
   "tableS5": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Fixed parameter settings and parameter selection with the target paper held out in the 22 LPBF groups.}\n\\label{tab:S5}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrr@{}}\n\\toprule\n\\TCH{Second-trial setting} & \\TCH{Optimum hits} & \\TCH{\\shortstack[r]{Mean cumulative\\\\gain (points)}} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Fixed parameter settings and parameter selection with the target paper held out in the 22 LPBF groups.}\n\\label{tab:S5}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrr@{}}\n\\toprule\n\\TCH{Second-trial setting} & \\TCH{Optimum hits} & \\TCH{\\shortstack[r]{Mean cumulative\\\\gain (points)}} \\\\",
+    "footer": "\\end{tabularx}\n\\end{table}",
     "gaps": {},
     "columns": [
       3,
@@ -128,9 +122,8 @@
     ]
   },
   "tableS6": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Performance when parameter selection and scoring use the same groups within each dataset.}\n\\label{tab:S6}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{16pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrr@{}}\n\\toprule\n\\TCH{Dataset} & \\TCH{Measurement feedback} & \\TCH{Feedback + literature} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nEntries give the optimum hit count divided by the number of groups, followed by mean cumulative gain in score points.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Performance when parameter selection and scoring use the same groups within each dataset.}\n\\label{tab:S6}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{16pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrr@{}}\n\\toprule\n\\TCH{Dataset} & \\TCH{Measurement feedback} & \\TCH{Feedback + literature} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nEntries give the optimum hit count divided by the number of groups, followed by mean cumulative gain in score points.\n\\end{minipage}\n\\end{table}",
     "gaps": {},
     "columns": [
       3,
@@ -140,9 +133,8 @@
     ]
   },
   "tableS7": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Prediction errors for 168 routes across 43 series and selection outcomes in the 32 series with at least two candidates remaining.}\n\\label{tab:S7}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrr@{}}\n\\toprule\n\\TCH{Dataset, property} & \\TCH{Routes} & \\TCH{Pooled $R^2$} & \\TCH{MAE} & \\TCH{Within-series $R^2$} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nCells count series. We assessed YS and EF in Borg and LPBF, and YS alone in Wang. Higher, equal and lower compare the retained score with feedback to that with the initial ranking. Scores within $10^{-8}$ points were considered equal.\n\\end{minipage}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Prediction errors for 168 routes across 43 series and selection outcomes in the 32 series with at least two candidates remaining.}\n\\label{tab:S7}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{5pt}\n\\renewcommand{\\arraystretch}{1.14}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrr@{}}\n\\toprule\n\\TCH{Dataset, property} & \\TCH{Routes} & \\TCH{Pooled $R^2$} & \\TCH{MAE} & \\TCH{Within-series $R^2$} \\\\",
+    "footer": "\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nCells count series. We assessed YS and EF in Borg and LPBF, and YS alone in Wang. Higher, equal and lower compare the retained score with feedback to that with the initial ranking. Scores within $10^{-8}$ points were considered equal.\n\\end{minipage}\n\\end{table}",
     "gaps": {
       "5": "\\bottomrule\n\\end{tabularx}\n\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nArrows show changes from initial predictions to predictions with measurement feedback. The 168 routes contributed 307 observations. Mean absolute error (MAE) is in MPa for yield strength (YS) and percentage points for elongation at fracture (EF).\n\\par\\smallskip\nFor within-series $R^2$, we centred measurements and predictions separately within each series before pooling deviations by dataset and property (Methods of the main article). The 11 series with one remaining route contributed zero to both sums of squares.\n\\end{minipage}\n\n\\par\\medskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\n\\textbf{Second choices and retained scores.}\nWe compared feedback alone with the initial ranking, grouping series by the change in MAE across the remaining routes for each property.\n\\end{minipage}\n\n\\smallskip\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrrrr@{}}\n\\toprule\n& & \\multicolumn{4}{c}{\\TCH{Changed second choice}} & \\\\\n\\cmidrule(lr){3-6}\n\\TCH{Change in MAE} & \\TCH{\\shortstack[r]{Same second\\\\choice}} & \\TCH{Higher} & \\TCH{Equal} & \\TCH{Lower} & \\TCH{Subtotal} & \\TCH{Total} \\\\\n\\midrule",
       "7": "\\midrule"
@@ -159,9 +151,8 @@
     ]
   },
   "tableS8": {
-    "row_suffix": " \\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Evidence from independent studies and its effect on the second trial and final retained score in the five matched groups.}\n\\label{tab:S8}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.2pt}\n\\renewcommand{\\arraystretch}{1.10}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.207\\linewidth}>{\\raggedright\\arraybackslash}X>{\\raggedright\\arraybackslash}p{.231\\linewidth}>{\\raggedleft\\arraybackslash}p{.101\\linewidth}@{}}\n\\toprule\n\\TCH{Target group and measurement source} & \\TCH{Property change in the independent study} & \\TCH{Second trial before and after the update} & \\TCH{Score change (points)} \\\\\n\\midrule",
-    "footer": "\\bottomrule\n\\end{tabularx}\n\\end{table}",
+    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Evidence from independent studies and its effect on the second trial and final retained score in the five matched groups.}\n\\label{tab:S8}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3.2pt}\n\\renewcommand{\\arraystretch}{1.10}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}p{.207\\linewidth}>{\\raggedright\\arraybackslash}X>{\\raggedright\\arraybackslash}p{.231\\linewidth}>{\\raggedleft\\arraybackslash}p{.101\\linewidth}@{}}\n\\toprule\n\\TCH{Target group and measurement source} & \\TCH{Property change in the independent study} & \\TCH{Second trial before and after the update} & \\TCH{Score change (points)} \\\\",
+    "footer": "\\end{tabularx}\n\\end{table}",
     "gaps": {
       "1": "\\addlinespace[5pt]",
       "2": "\\addlinespace[5pt]",
@@ -179,24 +170,6 @@
       "Ti--6Al--4V",
       "hot isostatic pressing",
       "for 48~h"
-    ]
-  },
-  "tableS9": {
-    "row_suffix": "\\\\",
-    "header": "\\begin{table}[!htbp]\n\\centering\n\\caption{Sensitivity of route selection to overlap with early model development and to the contribution of Borg/05.}\n\\label{tab:S9}\n\\tablebodyfont\n\\setlength{\\tabcolsep}{3pt}\n\\renewcommand{\\arraystretch}{1.13}\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrrrr@{}}\n\\toprule\n\\TCH{Series included} & \\TCH{Sources} & \\TCH{Initial} & \\TCH{Feedback} & \\TCH{Combined}\\\\\n\\midrule\n\\multicolumn{5}{@{}l}{\\textit{Optimum hits / series and mean cumulative gain (points)}}\\\\",
-    "footer": "\\bottomrule\n\\end{tabularx}\\par\\smallskip\n\\begin{minipage}{\\linewidth}\\tablefootnotefont\nInitial denotes the initial ranking, feedback uses measurements and combined uses measurements with matched literature. No early overlap excludes publication sources represented in the original fitting or model-selection data. The four rows cover 254, 91, 248 and 85 conditions, respectively. All analyses retain the same predictions and choices within each series. Parentheses give 95\\% percentile intervals from 2,000 paired bootstrap samples of publication sources. Differences use unrounded scores.\n\\end{minipage}\n\\end{table}",
-    "gaps": {
-      "4": "\\bottomrule\n\\end{tabularx}\n\\par\\medskip\n\\begin{tabularx}{\\linewidth}{@{}>{\\raggedright\\arraybackslash}Xrr@{}}\n\\toprule\n\\TCH{Combined minus initial} & \\TCH{Hit rate (percentage points)} & \\TCH{Score (points)}\\\\\n\\midrule"
-    },
-    "columns": [
-      5,
-      5,
-      5,
-      5,
-      3,
-      3,
-      3,
-      3
     ]
   }
 }

@@ -2,7 +2,6 @@ dataset,method,method_zh,n_groups,optimal_hit_count,hit_pct,mean_gain_points,hit
 all,random_second,首测后随机选样,43,29.368113553113552,68.29793849561291,44.57615151032727,expectation
 all,R0,按初始预测排序,43,28,65.11627906976744,41.9958837872672,observed
 all,pure,组内预测排序,43,32,74.4186046511628,45.79224036681609,observed
-all,Agent+实测,语言模型＋实测及更新预测,30,21,70.0,36.65550791384321,observed
 all,R5,默认实测反馈,43,31,72.09302325581395,45.95749114529557,observed
 Borg,random_second,首测后随机选样,8,5.283333333333333,66.04166666666667,41.563242559447495,expectation
 Borg,R0,按初始预测排序,8,6,75.0,36.982024719216376,observed

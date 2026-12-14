@@ -12,7 +12,7 @@ class MatchingTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.groups = replay.load_groups()
-        cls.sources = replay.load(replay.KNOWLEDGE / "protocol.json")["sources"]
+        cls.sources = replay.current_protocol()["sources"]
 
     def test_reproduce_and_reject_reversed_sign(self):
         matches = replay.regenerate()
@@ -20,6 +20,14 @@ class MatchingTests(unittest.TestCase):
         original = matches["LPBF/09"][0]
         matches["LPBF/09"][0] = replace(original, sign=-original.sign)
         with self.assertRaisesRegex(ValueError, "sign"):
+            replay.check(matches)
+
+    def test_corrected_source_locators(self):
+        matches = replay.regenerate()
+        self.assertIn("Table 1 and Figure 7", matches["Zenodo/06"][0].reference)
+        self.assertIn("Section 4", matches["LPBF/08"][0].reference)
+        matches["Zenodo/06"][0] = replace(matches["Zenodo/06"][0], reference="wrong")
+        with self.assertRaisesRegex(ValueError, "reference"):
             replay.check(matches)
 
     def test_blocked_dois(self):

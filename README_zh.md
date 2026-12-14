@@ -62,4 +62,6 @@ PYTHONPATH="$PWD/.analysis/fma:${PYTHONPATH:-}" python -B reproduce.py --full
 
 正文中的 Wang 对应存档里的 Zenodo。Wang 只评价屈服强度，延伸率空白不表示 0。Wang/02 的 1123 K 和 1173 K 已换算为 849.85 °C 和 899.85 °C。修正后，预测输入和 Wang/13 的首测选择发生变化，因此语言模型比较排除 Wang 全部 13 组，仅保留 Borg 的 8 组和 LPBF 的 22 组。[数据修订说明](docs/record_corrections.md) 记录了温度、拉伸应变率、历史提示词及原文定位。图 2c 的 14 个改选系列比较 R11 与 R0，表 S7 的 13 个改选系列比较 R5 与 R0。
 
-[核验记录](docs/verification.txt) 可用于对照本次复算。
+[来源核查记录](docs/record_corrections.md) 补充了 LPBF/14、LPBF/15 和 LPBF/17 的试样方向，以及 EOS M280 制备的 17-4 PH 试样的室温测试条件。AlSi10Mg–SLM500 系列从成形态（AB）开始，原文以 T6B 为基准。[温度核查记录](docs/temperature_correction.md) 说明了 Wang/02 的更正及其对预测输入的影响。
+
+安装分析依赖后，运行 `python code/analysis/check_rate_scale.py` 可检查应变率编码对预测的影响。排除提示词中含缩放应变率的 4 个主系列后，融合方法命中 20/26，同时使用实测和文献的语言模型命中 18/26。完整复算结果见[核验记录](docs/verification.txt)。

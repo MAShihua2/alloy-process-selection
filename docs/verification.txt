@@ -1,8 +1,4 @@
-Numerical replay on Linux x86-64, CPython 3.12.16, dependencies in requirements.txt.
-The tree extensions used FMA as described in docs/numerical_environment.md.
-OPENBLAS_NUM_THREADS and OMP_NUM_THREADS were both set to 1.
-Each [code] command ran with code/ as its working directory.
-The SHA256SUMS manifest was created after this log.
+Numerical replay with CPython 3.12.13 on macOS. Commands ran from code/.
 
 [code] python matching/replay.py --csv ../generated/literature_matches.csv --json ../generated/literature_matches.json
 Borg/08: 2 endpoint contrasts, 10.1016/j.msea.2021.141964
@@ -13,37 +9,37 @@ Zenodo/07: 2 endpoint contrasts, 10.46813/2023-147-059
 R11 matches verified: 5/43 series, 6 directional and 4 quantitative contrasts.
 
 [code] python matching/test_matching.py
-....
+.....
 ----------------------------------------------------------------------
-Ran 4 tests in 0.039s
+Ran 5 tests in 0.017s
 
 OK
 
 [code] python training/refit.py --output ../generated/predictions.json
-Matched 94 fits, 2038 fit–condition pairs, 3562 property predictions. Maximum absolute difference 1.31e-12.
+Matched 94 fits, 2038 fit–condition pairs, 3562 property predictions. Maximum absolute difference 1.08e-12.
 
 [code] python feedback_fit/refit_feedback.py --predictions ../generated/predictions.json
 Feedback model checks passed for 37 folds across 36 sources.
-  Largest absolute difference in coefficients: 8.09e-08
-  Largest absolute difference in covariance_components: 6.11e-10
+  Largest absolute difference in coefficients: 8.38e-08
+  Largest absolute difference in covariance_components: 9.02e-10
 
 [code] python -m model.replay_main --predictions ../generated/predictions.json --models ../generated/response_models.json --evidence ../generated/literature_matches.json
 Verified 37 folds, 43 first trials, R0-R5 and R11 scores and choices for 168 candidates,
 307 paired property predictions, 32 start-only comparisons and 5 literature-matched series.
-Maximum absolute score or prediction difference 4.75e-07 (tolerance 1e-06).
+Maximum absolute score or prediction difference 4.62e-07 (tolerance 1e-06).
 
 [code] python -m model.test_replay
-....
+.....
 ----------------------------------------------------------------------
-Ran 4 tests in 0.104s
+Ran 5 tests in 0.053s
 
 OK
 
 [code] python training/refit_diagnostics.py
-Matched the original fitting and model-selection diagnostics for 397 property values. Maximum absolute difference 5.12e-13.
+Matched the original fitting and model-selection diagnostics for 397 property values. Maximum absolute difference 4.55e-13.
 
 [code] python replay_independent.py --refit
-Matched 6 reference series, 41 routes, 82 property predictions. Maximum absolute difference 3.41e-13.
+Matched 6 reference series, 41 routes, 82 property predictions. Maximum absolute difference 2.84e-13.
 LPBF/17-4PH-AM250: first = 930-H900, second with feedback = 1040-H900
 LPBF/AlSi10Mg-SLM500: first = T5, second with feedback = T6R
 LPBF/AlSi10Mg-RenAM500S: first = DA, second with feedback = T6-ISQ
@@ -54,7 +50,7 @@ Reproduced 6 shared first trials and 30 second-trial choices.
 
 [code] python analysis/refit_ranking.py
 Within-series ranking: 40 fits, 197 candidate scores, 43 main and 6 independent choices verified.
-Maximum absolute score difference: 1.47e-14.
+Maximum absolute score difference: 8.88e-15.
 
 [code] python bootstrap/generate_draws.py
 Verified the 2,000 bootstrap samples for each set of 6, 15, 16, 27, 35 and 36 sources.
@@ -106,7 +102,7 @@ Independent evaluation (six sources, 41 conditions)
 All reported checks passed.
 
 [code] python analysis/diagnostics.py
-Verified four LM input sets, 108 direct records and 196 choices including reuse.
+Verified original LM records. Retained 144 choices on 30 main and 6 additional series with unchanged inputs.
 Verified fitting, validation and held-out diagnostics and five paired tasks (Tables S1, S7).
 Verified 49 source records and five paired intervals (2,000 source resamples each).
 
@@ -149,18 +145,15 @@ training_fold R11: 35/43 hits, mean gain 43.88 points
 Verified 86 series records and 24 summaries.
 
 [code] python robustness.py
-Prior fitting: ID, ID and outcomes, series by source, sources: 124 124 25 20
-Prior selection: 39 shared conditions, 38 identical inputs, 22 series from 18 shared sources.
-Largest source gain, total and share: 86.23006308015795 186.828909673944 0.4615456099949824
-Recomputed four evaluations, 24 paired contrasts and source-clustered percentile intervals.
+Earlier fitting: 124 shared conditions. Earlier selection: 39/48 shared, 38 identical inputs.
+Largest contributor: Borg/05, 86.23 of 186.83 points.
+Rebuilt four subsets, 24 summary rows and 24 source-bootstrap comparisons.
 
 [code] python analysis/check_tables.py --full
 Verified 31 regenerated CSV tables against data/.
 
 All requested checks passed. Tables are in generated/.
+Borg: 11 fits, 324 predictions. Maximum absolute difference after rescaling: 8.53e-13.
+LPBF: identical active matrices in 37 fits. Wang: fixed predictor columns exclude the rate in 46 fits.
 
-Graphics and tables
-The clean graphics run used Matplotlib 3.9.1, NumPy 1.26.4 and PyQt5 5.15.11.
-Regenerated 13 English figures and the optional Chinese version of Fig. 1.
-All 13 English captions and ten LaTeX tables matched the manuscript sources.
-The Fig. 2 and Fig. 3 comparison files and the 43-series audit matched data/.
+Clean figure check at 190 dpi. All 13 PDF figures matched the manuscript. The 13 captions, 10 table fragments and three plotting audit CSV files matched byte for byte.

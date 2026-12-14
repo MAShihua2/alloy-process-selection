@@ -15,7 +15,7 @@ PLOT = ROOT / "code/plotting"
 DATA = ROOT / "inputs"
 SRC = PLOT / "src"
 FIGURES = [f"fig{i}" for i in range(1, 7)] + [f"figS{i}" for i in range(1, 8)]
-TABLES = ["table1"] + [f"tableS{i}" for i in range(1, 10)]
+CSV_TABLES = ["table1"] + [f"tableS{i}" for i in range(1, 9)]
 
 
 def verify_inputs():
@@ -93,38 +93,46 @@ def check_comparison_tables(name, rows):
         raise ValueError(f"{name} differs from the {cohort} entries in comparison_metrics.json.")
 
 
-def robustness_rows():
-    """Build both panels of Table S9 from the full-precision paired comparisons."""
-    def records(filename):
-        with (ROOT / "data" / filename).open(encoding="utf-8-sig", newline="") as f:
-            return list(csv.DictReader(f))
-
-    def interval(row, metric):
-        def number(key):
-            value = f"{float(row[key]):.2f}"
-            return f"${value}$" if value.startswith("-") else value
-        return f"{number(metric)} ({number(metric + '_lo')} to {number(metric + '_hi')})"
-
-    summary = {(r["subset"], r["code"]): r for r in records("robustness_summary.csv")}
-    paired = {r["subset"]: r for r in records("robustness_paired.csv")
-              if r["method"] == "R11" and r["comparator"] == "R0"}
+def robustness_table():
+    """Populate both panels of Table S9 from the full-precision results."""
+    with (ROOT / "data/robustness_summary.csv").open(encoding="utf-8-sig", newline="") as f:
+        summary = {(row["subset"], row["code"]): row for row in csv.DictReader(f)}
+    with (ROOT / "data/robustness_paired.csv").open(encoding="utf-8-sig", newline="") as f:
+        paired = {row["subset"]: row for row in csv.DictReader(f)
+                  if row["method"] == "R11" and row["comparator"] == "R0"}
     subsets = (("all", "All series"), ("no_early_overlap", "No early overlap"),
-               ("omit_largest", "Excluding Borg/05"), ("both", "Both restrictions"))
+               ("exclude_largest", "Excluding Borg/05"), ("both", "Both restrictions"))
+
+    def decimal(value):
+        number = float(value)
+        return f"${number:.2f}$" if number < 0 else f"{number:.2f}"
+
+    def interval(row, key):
+        difference = "hit_difference_pp" if key == "hit" else "score_difference"
+        low, high = (decimal(row[f"{key}_{end}_95"]) for end in ("lower", "upper"))
+        return f"{decimal(row[difference])} ({low} to {high})"
+
     levels, differences = [], []
-    for key, label in subsets:
-        pair = paired[key]
-        values = [label, pair["sources"]]
+    for subset, label in subsets:
+        row = paired[subset]
+        values = [label, row["sources"]]
         for method in ("R0", "R5", "R11"):
-            row = summary[key, method]
-            if any(row[k] != pair[k] for k in ("series", "sources", "conditions")):
-                raise ValueError(f"Mismatched sample for {key} in Table S9.")
-            hits = float(row["hits"])
-            if not hits.is_integer():
-                raise ValueError(f"Expected integer hit count for {key}, {method}.")
-            values.append(f"{int(hits)}/{row['series']}, {float(row['mean_gain']):.2f}")
+            result = summary[subset, method]
+            if any(result[k] != row[k] for k in ("series", "sources")):
+                raise ValueError(f"Inconsistent sample size for Table S9, {subset}")
+            if not float(result["hits"]).is_integer():
+                raise ValueError(f"Non-integer hit count for {subset}, {method}")
+            values.append(f'{int(float(result["hits"]))}/{result["series"]}, {decimal(result["mean_gain"])}')
         levels.append(values)
-        differences.append([label, interval(pair, "hit_pp"), interval(pair, "score")])
-    return levels + differences
+        differences.append([label, interval(row, "hit"), interval(row, "score")])
+    with (DATA / "tables/tableS9.csv").open(encoding="utf-8-sig", newline="") as f:
+        if levels + differences != list(csv.reader(f)):
+            raise ValueError("Table S9 disagrees with the robustness analysis.")
+    template = (DATA / "tables/tableS9.tex").read_text(encoding="utf-8")
+    def render(rows):
+        return "\n".join(" & ".join(row) + r"\\" for row in rows)
+
+    return template.replace("%OUTCOMES%", render(levels)).replace("%PAIRED%", render(differences))
 
 
 def draw_tables(tmp):
@@ -132,19 +140,15 @@ def draw_tables(tmp):
     out = tmp / "tables"
     out.mkdir()
     layouts = json.loads((records / "layout.json").read_text(encoding="utf-8"))
-    if set(layouts) != set(TABLES):
-        raise ValueError("Expected one main table and nine supplementary tables.")
+    if set(layouts) != set(CSV_TABLES):
+        raise ValueError("Expected CSV layouts for Table 1 and Tables S1 to S8.")
+    (out / "tableS9.tex").write_text(robustness_table(), encoding="utf-8")
     for name, layout in layouts.items():
-        lines = [layout["header"]]
+        lines = [layout["header"], r"\midrule"]
         with (records / (name + ".csv")).open(encoding="utf-8-sig", newline="") as f:
             rows = list(csv.reader(f))
         if [len(row) for row in rows] != layout["columns"]:
             raise ValueError(f"Check the row and column counts for {name}.")
-        if name == "tableS9":
-            published = rows
-            rows = robustness_rows()
-            if rows != published:
-                raise ValueError("Table S9 disagrees with the robustness analysis.")
         if name in ("tableS1", "tableS7"):
             check_prediction_tables(name, rows)
         if name in ("tableS2", "tableS6"):
@@ -162,8 +166,8 @@ def draw_tables(tmp):
                 cells = [cell.replace(term, r"\mbox{" + term + "}") for cell in cells]
             if name == "tableS4":
                 cells[3] = cells[3].replace("~MPa, ", "~MPa,~")
-            lines.append(" & ".join(cells) + layout["row_suffix"])
-        lines.append(layout["footer"])
+            lines.append(" & ".join(cells) + r" \\")
+        lines.extend([r"\bottomrule", layout["footer"]])
         (out / (name + ".tex")).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

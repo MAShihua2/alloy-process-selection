@@ -1,18 +1,18 @@
 # Rebuild the figures and tables
 
-Run these commands from the extracted archive root in a separate Python 3.10–3.12 environment. The model fitting environment uses a different NumPy version. The graphics were checked with Python 3.12.16, Matplotlib 3.9.1, NumPy 1.26.4 and PyQt5 5.15.11 on Linux.
+Run these commands from the repository root in a separate Python 3.10 environment. The model fitting environment uses a different NumPy version. The graphics were checked with Python 3.10.8, Matplotlib 3.9.1, NumPy 1.26.4 and PyQt5 5.15.4 on macOS.
 
 ```sh
 python -m pip install -r code/plotting/requirements.txt
 python redraw.py
 ```
 
-The command writes six main figures and seven supplementary figures as PDF and SVG, copies 13 LaTeX captions to `generated/figures/`, and generates ten LaTeX table fragments (Table 1 and Tables S1–S9) in `generated/tables/`. It replaces files of the same name. No TeX installation, model refitting or network connection is required after installation. Figures and tables use records supplied in the archive. The captions and tables are fragments for use in the manuscript, with citation keys and cross-references.
+The command writes six main figures and seven supplementary figures as PDF and SVG, copies 13 LaTeX captions to `generated/figures/`, and generates ten LaTeX table fragments in `generated/tables/`. It replaces files of the same name. No TeX installation, model refitting or network connection is required after installation. Figures and tables use records supplied in the archive. The captions and tables are fragments for use in the manuscript, with citation keys and cross-references.
 
 - Use `python redraw.py --tables-only` to generate the ten tables with the Python standard library.
 - Use `python redraw.py --figures-only` for the English figures and captions.
 - Add `--zh` to include a Chinese version of Fig. 1. Add `--png 600` to export raster images with Poppler's `pdftocairo`.
-- The original fonts are Arial, Times New Roman and STIX Two Math. The Chinese figure also uses PingFang SC. Matplotlib falls back to Liberation Sans or DejaVu Sans when Arial is unavailable. Qt uses the local font configuration. Use a font with Chinese glyphs for the optional Chinese figure. Font substitution can affect spacing. The archive excludes font files.
+- The original fonts are Arial, Times New Roman and STIX Two Math. The Chinese figure also uses PingFang SC. System substitutions can change the spacing and placement of text. The font files are excluded.
 
 ## Check the records
 
@@ -26,11 +26,7 @@ python code/plotting/src/prediction_choices.py --csv generated/plotting_audit/Fi
 
 The first command reconstructs 43 series from the roster, archived choices, fit audit and scored trajectories. It compares the result with `data/series_audit.csv` and saves the audit and the LPBF/09 example under `generated/plotting_audit/`.
 
-The Fig. 2 file contains all 43 series. Panel c displays the 14 series with different second choices. The paired estimates use all series and 2,000 resamples of the 36 publication sources, with seed 20261123. In Fig. 2d,e the four language-model rules cover 30 series from Borg and LPBF. Dashes mark Wang and the all-43-series comparison. The 30-series summaries remain in the records.
-
-The Fig. 3 file compares initial and feedback predictions in the 32 series with at least two remaining routes. Its counts are checked against the lower part of Table S7.
-
-The table generator checks Tables S1 and S7 against the unrounded prediction metrics and checks Tables S2 and S6 against the inputs for Figs. S2 and S7. It builds both panels of Table S9 from `data/robustness_summary.csv` and `data/robustness_paired.csv` and checks them against the rounded display values. Run `python code/robustness.py` to reproduce those analyses separately.
+The Fig. 2 file contains all 43 series. Panel c displays the 14 series with different second choices. The paired estimates use all series and 2,000 resamples of the 36 publication sources, with seed 20261123. Panels d and e use all 43 series for the eight numerical rules. The four language-model rows are restricted to Borg and LPBF (30 series), with dashes for Wang and the 43-series aggregate. The Fig. 3 file compares initial and feedback predictions in the 32 series with at least two remaining routes. Its counts are checked against the lower part of Table S7.
 
 ## Locate the inputs
 
@@ -44,6 +40,9 @@ The table generator checks Tables S1 and S7 against the unrounded prediction met
 | Figs. 5 and 6 | `code/plotting/src/case_panels.py` |
 | Figs. S1–S5 and S7 | `code/plotting/src/draw_supp.py` |
 | Figure captions | `inputs/captions/` |
-| Table display values, LaTeX markup and layout | `inputs/tables/` |
+| Table 1 and Tables S1–S8 display values, LaTeX markup and layout | `inputs/tables/` |
+| Table S9 | `data/robustness_summary.csv`, `data/robustness_paired.csv`, `inputs/tables/tableS9.tex` |
 
-The five routes in Fig. 1 illustrate the procedure. The Ti–6Al–4V case in Fig. 5 contains six actual routes. The label Wang corresponds to Zenodo in the archived identifiers. The table CSV files preserve manuscript rounding. Use the numerical records for further analysis. Before drawing, the script checks the SHA-256 digests of the underlying records, plot inputs, numerical summaries, captions, table values and layout listed in `code/plotting/checksums.json`.
+Table S9 is regenerated from unrounded source-level comparisons and checked against the display values in `inputs/tables/tableS9.csv`. The drawing script also checks Tables S1, S2, S6 and S7 against the archived metrics. The four cohorts share the same recorded trial choices. Fig. S3 shows 18 groups whose publication sources were absent from both early fitting and model selection.
+
+The five routes in Fig. 1 illustrate the procedure. The Ti–6Al–4V case in Fig. 5 contains six actual routes. The label Wang corresponds to Zenodo in the archived identifiers. The table CSV files preserve manuscript rounding. Use the numerical records for further analysis. The graphics script checks all input digests listed in `code/plotting/checksums.json` before drawing.

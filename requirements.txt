@@ -1,4 +1,4 @@
-# Tested with CPython 3.12.12. Offline analysis after installation.
+# Tested with CPython 3.12.13. Offline analysis after installation.
 numpy==2.4.2
 scipy==1.17.1
 scikit-learn==1.9.0

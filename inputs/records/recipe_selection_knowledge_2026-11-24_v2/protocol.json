@@ -129,8 +129,8 @@
     "al02_age_direction": {
       "doi": "10.1016/j.msea.2019.138526",
       "title": "Evolution of Guinier-Preston zones in cold-rolled Al0.2CoCrFeNi high-entropy alloy studied by synchrotron small-angle X-ray scattering",
-      "locator": "Section 3.4, Table 1 and Figure 7, tensile yield strength of cold-rolled Al0.2CoCrFeNi",
-      "support": "The reported 0.2% proof stress after 25 h or 100 h of ageing at 550 °C exceeded that of the as-rolled control. Figure 8 concerns the hardness of a different treatment series and is excluded.",
+      "locator": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
+      "support": "After 550 C aging for 25 h or 100 h, tensile yield strength was higher than in the as-rolled control. In a separate recrystallized series, hardness rose during 550 C aging.",
       "transfer": "Use the sign of strengthening only for a documented low-temperature added age in Al0.3CoCrFeNi. Al content and prior annealing differ. No hardness-to-strength numerical conversion is used. The authors' separate CoCrFeMnNi report used a different alloy batch."
     },
     "ti_cr_al_roll": {
@@ -156,7 +156,7 @@
     "ti64_hip_stress_relief": {
       "doi": "10.3390/met11111671",
       "title": "Mechanical Behavior Assessment of Ti-6Al-4V ELI Alloy Produced by Laser Powder Bed Fusion",
-      "locator": "Section 4, tensile averages across X, Y and Z builds for stress relief and HIP",
+      "locator": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
       "support": "Stress-relieved versus HIP mean values were 1141 versus 928 MPa for yield and 6.9 versus 16.1% for fracture elongation. The two groups use the same LPBF parameters.",
       "delta": [
         -213.0,
@@ -166,18 +166,7 @@
         34.0,
         2.9
       ],
-      "transfer": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty.",
-      "spread_basis": "Sum of the two reported dispersions for each endpoint. Yield strength: 22 + 12 = 34 MPa. Elongation: 2.3 + 0.6 = 2.9 percentage points. These are conservative analysis scales, not published standard deviations of the differences.",
-      "reported_dispersions": {
-        "stress_relief": [
-          22.0,
-          2.3
-        ],
-        "hip": [
-          12.0,
-          0.6
-        ]
-      }
+      "transfer": "Compare a low-temperature stress relief with 920 C, 2 h, 100 MPa HIP. Grade 5 versus ELI Grade 23, cross-build differences and cooling differences widen uncertainty."
     }
   },
   "excluded_dois": [
@@ -313,12 +302,11 @@
     },
     {
       "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/protocol.json",
-      "sha256": "34e331f2b1bdef87d3ac893428cc79069dbaa475d1f9027331b5ca9ef75d85d0"
+      "sha256": "7a816060f9d133df5da9b22fe401a204256c7cae7128e053ec8e8b5a6184813f"
     },
     {
       "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/report.json",
-      "sha256": "3bef30068a7fff35f127f808c84bfc4778d9908764d5181d1f4d8a2d30596075"
+      "sha256": "c80c4bcf180ed707d1941c9d6a5300380e099409bfa14daf447c2763d2f2e99a"
     }
-  ],
-  "historical_metadata": "Original source and model file identifiers describe the earlier development snapshot. The archive manifest identifies current files. The two corrected Wang/02 temperatures were used for the numerical refit."
+  ]
 }

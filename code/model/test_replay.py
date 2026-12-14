@@ -5,7 +5,35 @@ import unittest
 import numpy as np
 from threadpoolctl import threadpool_limits
 
+from .decision_process_features import encode_process
 from .replay_main import HERE, MAIN, LIT, Contrast, decide, process_embedding, read
+
+
+class TestTemperatureInputs(unittest.TestCase):
+    def test_wang02_kelvin_to_celsius(self):
+        """Liu et al., Acta Materialia 116 (2016), Table 3, DOI 10.1016/j.actamat.2016.06.063."""
+        routes = read(HERE.parent / "routes.json")["Zenodo/02"]
+        encoded = read(HERE.parent / "training/encoded_inputs.json")
+        physical = read(HERE / "physical_descriptors.json")
+        for suffix, kelvin, hours in [(31, 1123, 1.), (32, 1173, 5.)]:
+            key = f"POOL|c771dd22|{suffix}"
+            with self.subTest(route=key):
+                celsius = kelvin - 273.15
+                steps = routes[key]["ordered_process_steps"]
+                self.assertAlmostEqual(steps[1]["temp_c"], celsius)
+                self.assertEqual(steps[1]["hold_h"], hours)
+                self.assertEqual(steps[1]["kind/age"], 1.)
+                self.assertAlmostEqual(encoded[key]["stage2/temp_c"], celsius / 1000)
+                expected = encode_process({
+                    "steps": [{"kind": "cold_roll", "temp_c": 20., "reduction_pct": 60.},
+                              {"kind": "age", "temp_c": celsius, "hold_h": hours}],
+                    "status": {"homogenize": "no", "recrystallize": "no"},
+                })
+                self.assertEqual(physical[key].keys(), expected.keys())
+                for field, value in expected.items():
+                    self.assertAlmostEqual(physical[key][field], value, msg=field)
+                exposure = "physical/thermal/temperature_hold"
+                self.assertAlmostEqual(encoded[key][exposure], expected[exposure])
 
 
 class TestReplay(unittest.TestCase):

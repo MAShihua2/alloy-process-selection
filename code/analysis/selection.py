@@ -4,8 +4,6 @@ Run with Python 3.10+ from any directory. No packages or network are required.
 Inputs are never modified. All reported statistics use unrounded scores.
 This script evaluates recorded selections, including the language-model
 selections. It does not train predictors or issue new model requests.
-Wang prompts predate the temperature correction. We check their original
-candidate aliases but exclude these series from all four LM comparisons.
 """
 
 import csv
@@ -132,8 +130,14 @@ def language_choices():
     return by_group
 
 
+def lm_eligible(group):
+    # New Wang predictions invalidate the former LM inputs, including a changed first trial.
+    # Preserve the original prompt/answer checksums but never pool them with the current run.
+    return not group.startswith("Zenodo/")
+
+
 def cases():
-    """Reconstruct all 12 rules from the pre-scoring files."""
+    """Reconstruct eight rules on the main cohort and four LM rules where inputs remain valid."""
     main = load(BASE / CHOICES)
     measured = measurements(main)
     published = load(LIT / CHOICES)
@@ -159,10 +163,7 @@ def cases():
             label, lm_picks = lm[group]
             check(label["cohort"] == cohort, group)
             start, first, remaining = (plan[x] for x in ("start", "first", "remaining"))
-            # A corrected Wang predictor changed the first trial in Wang/13.
-            # The archived Wang prompts do not correspond to the new fits.
-            include_lm = not group.startswith("Zenodo/")
-            for other in ((extra, label) if include_lm else (extra,)):
+            for other in ((extra, label) if lm_eligible(group) else (extra,)):
                 check((other["start"], other["first"], other["remaining"]) ==
                       (start, first, remaining), f"{group} candidate set")
             scale = SCALES[group.split("/")[0]]
@@ -219,7 +220,7 @@ def cases():
                     near(values[sid], max(values.values()), f"{group} {code} score")
             if not matched:
                 check(picks["R11"] == picks["R5"], f"{group} no matched evidence")
-            if include_lm:
+            if lm_eligible(group):
                 picks.update(lm_picks)
             yield ("main" if cohort == "development" else "independent", group, source,
                    obs, start, first, remaining, picks, matched)
@@ -241,10 +242,9 @@ def evaluate():
                                    elongation_pct=y[1] if len(y) == 2 else "",
                                    score=score[state], optimum=int(optimum - score[state] <= EPS)))
         for rule, name in RULES.items():
-            if rule in LM_CODES.values() and rule not in picks:
-                check(dataset == "Zenodo", (group, rule))
-                continue
             # Uniform sampling is integrated exactly, separately within each series.
+            if rule in LM_CODES.values() and not lm_eligible(group):
+                continue
             uniform = rule == "random"
             second = remaining if uniform else [picks[rule]]
             check(set(second) <= set(remaining), f"{group} {rule} eligibility")
@@ -294,10 +294,12 @@ def verify(rows, summary):
             for field, header in (("series", "工艺组数"), ("hits", "命中组数"),
                                   ("hit_rate_pct", "最优命中率（%）"), ("mean_gain", "平均累计提升（分）")):
                 near(summary[key][field], float(row[header]), (key, field))
-    check(keys == {k for k in summary if k[0] == "main"} and len(keys) == 44, "Fig. 2 coverage")
-    for rule in RULES:
-        n = 30 if rule in LM_CODES.values() else 43
-        check(summary["main",rule,"All"]["series"] == n, (rule, "series count"))
+    plotted = {k for k in summary if k[0] == "main" and not (k[1] in LM_CODES.values() and k[2] == "All")}
+    check(keys == plotted and len(keys) == 40, "Fig. 2 coverage")
+    for method in LM_CODES.values():
+        check(summary["main", method, "All"]["series"] == 30 and
+              ("main", method, "Wang") not in summary, "Main LM analysis limited to Borg and LPBF")
+    check(len(rows)==536, "Scored results")
     main = [summary["main", code, "All"] for code in ("R0", "R5", "R11")]
     check([x["hits"] for x in main] == [28, 31, 34] and main[0]["first_hits"] == 18,
           "Fig. 2 hit totals")
@@ -310,7 +312,7 @@ def verify(rows, summary):
     better = [r for r in changed if r["retained_score"] > by_key[r["series"], "R5"]["retained_score"] + EPS]
     check((len(matched), len(changed), len(better)) == (5, 4, 3), "Fig. 5")
     for record in load(CONTROLS / "trajectories.json"):
-        if record["budget"] == 2 and not record["group"].startswith("Zenodo/"):
+        if record["budget"] == 2 and lm_eligible(record["group"]):
             r = by_key[record["group"], LM_CODES[record["version"]]]
             check([r["first"], r["second"]] == record["tested"]
                   and r["retained"] == record["retained"] and r["hit"] == record["optimal_hit"],

@@ -390,20 +390,25 @@
   "uncertainty_intervals": "Illustrative paired 95% bootstrap intervals from resampling papers 2000 times.",
   "temperature_correction": {
     "source": "10.1016/j.actamat.2016.06.063",
-    "table": 3,
-    "zenodo_excel_rows": [
+    "location": "Table 3",
+    "group": "Zenodo/02",
+    "Wang_output_sheet_rows": [
       100,
       101
     ],
-    "temperatures_K": [
+    "state_ids": [
+      "POOL|c771dd22|31",
+      "POOL|c771dd22|32"
+    ],
+    "source_temperatures_kelvin": [
       1123,
       1173
     ],
-    "temperatures_C": [
+    "converted_temperatures_celsius": [
       849.85,
       899.85
     ],
-    "scope": "Numerical predictors and derived choices. Archived language model requests remain unchanged."
-  },
-  "historical_metadata": "Original source and model file identifiers describe the earlier development snapshot. The archive manifest identifies current files. The two corrected Wang/02 temperatures were used for the numerical refit."
+    "description": "Converted the temperatures shown in kelvin to degrees Celsius. The treatment category and hold times were kept as encoded. Initial and feedback models were fitted again using the existing split and model settings. Historical source-file hashes describe the input snapshot prior to this correction.",
+    "python": "3.12.13"
+  }
 }

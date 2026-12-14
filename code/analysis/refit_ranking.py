@@ -61,7 +61,15 @@ def score(coefs, process):
 
 def main():
     design = read(INPUTS / "training/holdouts.json")
-    locked = read(REPLAY / "frozen.json")
+    # The historical replay includes no Wang series among the six additional
+    # tests. Keep its original files and hashes intact. Only the all-Wang
+    # coefficients were refitted after converting 1123 K and 1173 K to °C.
+    historical = read(REPLAY / "frozen.json")
+    locked = read(REPLAY / "frozen_temperature_corrected.json")
+    require(historical["scales"] == locked["scales"], "Changed reference scales")
+    for ds in ("Borg", "LPBF"):
+        require(historical["models"][ds] == locked["models"][ds],
+                f"Unexpected change in {ds} reference model")
     alpha = locked["future_groups"]["ridge_alpha_for_pure"]
     scales = locked["scales"]
     readings, recipes = input_data()

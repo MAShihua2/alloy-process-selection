@@ -55,7 +55,9 @@ def selection_ramp(name, colors):
 
 def matrix(ax, values, cmap, norm, names):
     nrows, ncols = values.shape
-    ax.pcolormesh(np.arange(ncols+1), np.arange(nrows+1), values,
+    cmap = cmap.copy()
+    cmap.set_bad("#F0F2F4")
+    ax.pcolormesh(np.arange(ncols+1), np.arange(nrows+1), np.ma.masked_invalid(values),
                   cmap=cmap, norm=norm, edgecolors=WHITE, linewidth=.65)
     ax.set(xlim=(0, ncols), ylim=(nrows, 0),
            xticks=np.arange(ncols)+.5, xticklabels=["Borg", "Wang", "LPBF", "All"], yticks=[])
@@ -70,7 +72,8 @@ def matrix(ax, values, cmap, norm, names):
     for spine in ax.spines.values():
         spine.set_visible(False)
     for (i,j), value in np.ndenumerate(values):
-        ax.text(j+.5, i+.5, ('—' if np.isnan(value) else format(value,'.2f')), ha="center", va="center",
+        label = format(value, '.2f') if np.isfinite(value) else "—"
+        ax.text(j+.5, i+.5, label, ha="center", va="center",
                 color="black", family=SANS, fontsize=7.6, weight="normal")
     for pos in (3,5,8):
         ax.axhline(pos,color=WHITE,lw=2.3)
@@ -180,8 +183,8 @@ def selection_figure(root):
         ax.set(ylim=(-.52,2.52),yticks=[])
         ax.spines["left"].set_visible(False)
         ax.grid(axis="x")
-    ax1.text(.221,1.082,"Shared first trial",ha="center",transform=ax1.transAxes,color="black",fontsize=7.35)
-    ax1.text(.629,1.082,"Additional hits",ha="center",transform=ax1.transAxes,color="black",fontsize=7.35)
+    ax1.text(.210,1.082,"Shared first trial",ha="center",transform=ax1.transAxes,color="black",fontsize=7.35)
+    ax1.text(.595,1.082,"Additional hits",ha="center",transform=ax1.transAxes,color="black",fontsize=7.35)
     ax2.text(1.19,1.082,"Mean",transform=ax2.transAxes,ha="right",color="black",fontsize=7.35)
     ax2.plot(1.027,1.116,marker='D',ms=3.9,color=INK,transform=ax2.transAxes,clip_on=False)
     selection_heading(fig,.015,from_top(143),"c","Change in retained score across the 14 series with different second choices")
@@ -196,19 +199,16 @@ def selection_figure(root):
                                           (Normalize(50,100),Normalize(0,65)))):
         x=(left,right)[j]
         ax=fig.add_axes([x,from_top(448),width,163/height])
-        # The All column here is restricted to 43-series methods. The four
-        # language-model rules cover just 30 series and have no Wang results.
-        vals = np.full((len(RULES), len(DATASETS)), np.nan)
-        for i, key in enumerate(RULES):
-            is_lm = RULES[key].startswith("LM")
-            for c, (ds, n) in enumerate(zip(DATASETS, (8, 13, 22, 43))):
-                if is_lm and ds in ("Wang", "合计"):
-                    if ds == "合计":
-                        assert int(tab[key, ds]["工艺组数"]) == 30
-                    continue
-                assert int(tab[key, ds]["工艺组数"]) == n
-                vals[i, c] = float(tab[key, ds][field])
-        assert np.isnan(vals).sum() == 8
+        # Each LM comparison uses archived inputs from Borg and LPBF only.
+        # Omit Wang and the all-43 aggregate rather than pool unequal cohorts.
+        expected = {(k, ds) for k in RULES for ds in DATASETS
+                    if not k.startswith("语言模型") or ds in ("Borg", "LPBF")}
+        assert set(tab) == expected and len(tab) == 40
+        sizes = dict(zip(DATASETS, (8, 13, 22, 43)))
+        assert all(int(row["工艺组数"]) == sizes[ds] for (_, ds), row in tab.items())
+        vals = np.array([[float(tab[k, ds][field]) if (k, ds) in expected
+                          else np.nan for ds in DATASETS] for k in RULES])
+        assert np.isfinite(vals).sum() == len(expected)
         assert norm.vmin <= np.nanmin(vals) and np.nanmax(vals) <= norm.vmax
         ramp = ramps[j]
         matrix(ax,vals,ramp,norm,j==0)

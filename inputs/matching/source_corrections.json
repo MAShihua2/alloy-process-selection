@@ -1,0 +1,34 @@
+{
+  "al02_age_direction": {
+    "doi": "10.1016/j.msea.2019.138526",
+    "archived_locator": "Table 1 and Figure 8, authors' own Al0.2CoCrFeNi alloy",
+    "locator": "Section 3.4, Table 1 and Figure 7. Tensile properties of cold-rolled Al0.2CoCrFeNi before and after ageing at 550 °C.",
+    "note": "The yield-strength comparison uses tensile results. Figure 8 in the source describes hardness after recrystallization."
+  },
+  "ti64_hip_stress_relief": {
+    "doi": "10.3390/met11111671",
+    "archived_locator": "Sections 2.1 and 5, tensile averages across X, Y and Z builds",
+    "locator": "Section 4, tensile averages for stress-relieved (ASR) and hot isostatically pressed (HIP) specimens across build directions.",
+    "endpoints": [
+      "yield_strength_MPa",
+      "elongation_pct"
+    ],
+    "ASR_mean": [
+      1141.0,
+      6.9
+    ],
+    "HIP_mean": [
+      928.0,
+      16.1
+    ],
+    "ASR_spread": [
+      22.0,
+      2.3
+    ],
+    "HIP_spread": [
+      12.0,
+      0.6
+    ],
+    "note": "We added the two reported spreads for each property to obtain conservative scales of 34 MPa and 2.9 percentage points. We combined those scales in quadrature with transfer allowances of 100 MPa and 4 percentage points."
+  }
+}

@@ -1,7 +1,7 @@
 {
   "records/process_recipe_groups_2026-11-24_v1/roster.json": "ebdd7f23f864ebb2fd7ec363f2fafe48636d046b6e91dd868a6c868d778c1b70",
-  "records/recipe_selection_shortfalls_2026-11-24_v1/choices_before_scoring.json": "bf0a3bdafee357b3208347b60648a640a9965c69375ef09f945362e1dabcb617",
-  "records/recipe_selection_knowledge_2026-11-24_v2/choices_before_scoring.json": "669c7908aef59147affbab34dcfb2deb416c2e199a7ba69f0d0924a4f70dfbb3",
+  "records/recipe_selection_shortfalls_2026-11-24_v1/choices_before_scoring.json": "fd61291732c07a584566465f9b1b2cd95cae0a0e186f4492d31aff359f4e88de",
+  "records/recipe_selection_knowledge_2026-11-24_v2/choices_before_scoring.json": "cba99ec59bfe37047b22fc3aa4e09b2c76a8cd449c02e9cac772630441ffd92b",
   "records/recipe_selection_shortfalls_2026-11-24_v1/fit_audit.json": "82906e95cddf5356cee9474a670bea2fc6efa1159e428396b32f3bb04028b763",
   "records/recipe_selection_shortfalls_2026-11-24_v1/trajectories.json": "d06f35fb568c1ebbf416268cdc8806893afd5c4ce204b9cc4a7bc1ff39f53557",
   "records/recipe_selection_knowledge_2026-11-24_v2/trajectories.json": "4fc97220cffbe94deb6f077eb62c603af39f9b76a71d78ce3c8c5a489092c273"

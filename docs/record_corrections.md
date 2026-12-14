@@ -1,23 +1,25 @@
 # Processing conditions, test units and source locations
 
-Use the physical fields in [conditions.csv](../data/conditions.csv), [processing_steps.csv](../data/processing_steps.csv) and [route_features.csv](../data/route_features.csv). The archive preserves the original language-model requests, responses and identifiers. The requests contain historical encodings and selections. The numerical replay obtains the applicable first trial and measurements from the corrected plans. [condition_units.py](../code/condition_units.py) converts copies of the archived descriptions for physical export and literature matching.
+The [route records](../data/conditions.csv), [processing steps](../data/processing_steps.csv) and [route features](../data/route_features.csv) give the corrected physical values. The [series index](../data/series.csv) locates each group of measurements. The [matched comparisons](../data/literature_matches.csv) separately identify the external evidence. Original extraction notes, language-model requests, responses and identifiers remain as recorded. The corrections below supersede their historical source and unit annotations.
 
-## Wang/02 temperature
+## Shared yield strengths and processing temperatures
 
-The two single-stage temperatures recorded in cells AA100 and AA101 of the Wang workbook (sheet `output`) are in kelvin. [Liu et al., Table 3](https://doi.org/10.1016/j.actamat.2016.06.063) gives the original conditions. Subtracting 273.15 from each temperature gives the values below. The treatment labels, durations, two-stage condition and all measured endpoints are unchanged.
+Borg/02 and Wang/02 use the same three yield strengths from [Liu et al., Table 3](https://doi.org/10.1016/j.actamat.2016.06.063). Their objectives differ. These are two tasks in a single publication unit for resampling. Wang is called Zenodo in the archive.
 
-| Condition | Original temperature (K) | Temperature (°C) | Duration (h) |
+Cells AA100 and AA101 in the output sheet of the Wang workbook give temperatures in kelvin under a Celsius heading. Subtracting 273.15 gives the temperatures used for fitting and prediction. Durations, measured values and the two-stage route are unchanged.
+
+| Wang/02 route | Source (K) | Temperature (°C) | Duration (h) |
 | --- | ---: | ---: | ---: |
 | POOL&#124;c771dd22&#124;31 | 1123 | 849.85 | 1 |
 | POOL&#124;c771dd22&#124;32 | 1173 | 899.85 | 5 |
 
-The correction changes the numerical predictors, including the first trial of Wang/13. The public role field follows the corrected numerical run. For Wang/13 the first trial is `zenodo:raw:334` (634 MPa). The older prompt used `zenodo:raw:336` (855 MPa). All 13 Wang series are excluded from language-model comparisons. The numerical comparisons use all 43 main series.
+The recalculation changed the first trial for Wang/13 from zenodo:raw:336 (855 MPa) to zenodo:raw:334 (634 MPa). The language-model comparisons exclude the 13 Wang series because their archived prompts predate the correction. All 43 series enter the numerical comparison. For further details see the [temperature audit](temperature_correction.md).
 
 ## Tensile strain rates
 
-The original prompt field `test/strain_rate_s_inv` contained a scaled model feature. The exported field of this name in [route_features.csv](../data/route_features.csv) and the JSON object `other_settings` in [conditions.csv](../data/conditions.csv) now give verified rates in inverse seconds. For five series the factor is 0.001. The protocol for LPBF/21 includes conventional and quasi-in-situ experiments. We could not verify the rate for the conventional tensile endpoints and left the physical field blank for those four conditions. A blank cell means unavailable.
+Some archived requests labelled a scaled model input as a physical rate. The [unit conversion](../code/condition_units.py) converts a copy of the feature when exporting the tables and matching sources. In the public tables the field `test/strain_rate_s_inv` gives verified physical rates in inverse seconds. For LPBF/21 we could not identify the rate used for the conventional tensile endpoints. We left those four rates blank and omitted that key from the corresponding physical settings.
 
-| Series | Records | Archived feature | Physical rate (s⁻¹) | Source and location |
+| Series | Records | Model input | Rate (s⁻¹) | Source and location |
 | --- | ---: | ---: | ---: | --- |
 | Borg/02 | 3 | 1 | 0.001 | [Liu et al.](https://doi.org/10.1016/j.actamat.2016.06.063), Section 2, tensile test procedure |
 | Borg/08 | 4 | 1 | 0.001 | [Sunkari et al.](https://doi.org/10.1038/s41598-020-63038-z), Methods, ambient tensile tests |
@@ -26,13 +28,15 @@ The original prompt field `test/strain_rate_s_inv` contained a scaled model feat
 | LPBF/22 | 4 | 0.833 | 0.000833 | [Zhao et al.](https://doi.org/10.3390/met10010021), Section 2, initial strain rate at 1 mm/min |
 | LPBF/21 | 4 | 1 | — | [Feng et al.](https://doi.org/10.1007/s40195-025-01887-1), Fig. 4c, conventional tensile tests |
 
-The numerical fits use the original feature convention. From the archive root, `python code/training/check_rate_scale.py` checks what happens if every recorded rate feature is multiplied by 0.001, keeping the folds and all other columns fixed. This tests sensitivity to units only. Both Borg ridge models standardise features. Across 11 Borg fits the 324 predictions agree within 10⁻⁸. The 25 Wang input columns exclude strain rate in all 46 fits. The LPBF design matrices exclude the rate after filtering invariant fields in all 37 fits. The scale check does not establish the physical rate for LPBF/21.
+The numerical models retain their original feature convention. Run `python code/analysis/check_rate_scale.py` from the package root with the analysis dependencies to check the effect of multiplying each rate input by 0.001 at fixed folds. Both Borg ridge models standardise their features. Across 11 Borg fits, the 324 predictions agreed within 10⁻⁸. The fixed Wang predictor columns exclude strain rate in all 46 fits. The active LPBF matrices were identical across the 37 fits after removal of invariant columns. This scale test does not establish the missing physical rate for LPBF/21.
 
-Among the 30 Borg and LPBF series, four had rate encodings in the prompts (Borg/02, Borg/08, LPBF/21 and LPBF/22). Omitting these four series, R11 identified 20 optima in 26 series and the language model with both inputs identified 18. Their mean cumulative gains were 39.62 and 34.59 points, respectively. The check uses recorded responses only. Running `python reproduce.py` writes the included series, exclusions and summary to `generated/language_model_rate_subset.json`.
+Four of the 30 series in the main language-model comparisons contained rate codes in their prompts (Borg/02, Borg/08, LPBF/21 and LPBF/22). Excluding these series left 26. The combined method identified 20 optima and the language model supplied with measurements and literature identified 18. The corresponding mean gains were 39.62 and 34.59 points. The replay uses the original responses and writes `generated/language_model_rate_subset.json` with the series included, exclusions and results.
 
-## Literature evidence and trial sources
+## Sources and specimen metadata
 
-- **Wang/06.** [Huang et al.](https://doi.org/10.1016/j.msea.2019.138526), Section 3.4, Table 1 and Fig. 7, provide the tensile data for cold-rolled Al₀.₂CoCrFeNi aged at 550 °C. Fig. 8 concerns hardness after recrystallisation. The transfer uses only the direction of the tensile strength change. The historical prompts retain the earlier locator.
-- **LPBF/08.** [The original study](https://doi.org/10.3390/met11111671), Section 4, gives averages across build directions after stress relief and hot isostatic pressing. Yield strengths were 1141 ± 22 and 928 ± 12 MPa. Elongations were 6.9 ± 2.3 and 16.1 ± 0.6%. We added the two reported dispersions for each property to define conservative scales of 34 MPa and 2.9 percentage points. Combining these constructed scales in quadrature with allowances of 100 MPa and 4 percentage points gives transfer standard deviations of 105.62 MPa and 4.94 percentage points. The update uses the unrounded values.
-- **LPBF/13.** The three treatments come directly from [Rottler et al.](https://doi.org/10.1007/s40964-025-01472-z), Sections 2.2 and 3.2, Fig. 4 and Appendix 1, Table 2. In [series.csv](../data/series.csv), `v5` identifies the compilation batch. The collection URL is blank because these records came from the original article.
-- **SLM500.** We selected the as-built route as the starting condition for this additional series. [Di Egidio et al.](https://doi.org/10.1007/s11663-021-02365-6), Section 3.5 and Figs. 12–13, compared the treatments using T6B as their benchmark. [Table 2 of the later report](https://doi.org/10.3390/ma16052006) lists the tensile means. The two reports describe the same series.
+- **Wang/06.** [Huang et al.](https://doi.org/10.1016/j.msea.2019.138526), Section 3.4, Table 1 and Fig. 7, show tensile results for cold-rolled Al₀.₂CoCrFeNi aged at 550 °C. Fig. 8 concerns hardness after recrystallisation. The transfer uses only the direction of yield-strength change.
+- **LPBF/08.** [Mahmud et al.](https://doi.org/10.3390/met11111671), Section 4, report averages across build directions after stress relief and hot isostatic pressing. Yield strengths were 1141 ± 22 and 928 ± 12 MPa. Elongations were 6.9 ± 2.3 and 16.1 ± 0.6%. Adding the reported dispersions gives conservative scales of 34 MPa and 2.9 percentage points. Combining them in quadrature with allowances of 100 MPa and 4 percentage points gives transfer standard deviations of 105.62 MPa and 4.94 percentage points. The analysis uses unrounded values.
+- **LPBF/13.** The records come directly from [Rottler et al.](https://doi.org/10.1007/s40964-025-01472-z), Sections 2.2 and 3.2, Fig. 4 and Appendix 1, Table 2. The origin code v5 identifies the compilation batch. The collection URL is blank.
+- **LPBF/14, LPBF/15 and LPBF/17.** [Pereira et al., Table 4](https://doi.org/10.3390/cryst11101196) give horizontal Y and vertical Z results for LPBF/14 and LPBF/15, respectively. LPBF/17 uses Z-direction results from [Petroušek et al., Tables 4–5](https://doi.org/10.3390/met15070789). The identifiers distinguish the orientations. These models did not use them as separate input features.
+- **AlSi10Mg, SLM500.** We chose the as-built condition as the starting route. [Di Egidio et al.](https://doi.org/10.1007/s11663-021-02365-6), Section 3.5 and Figs. 12–13, took T6B as their benchmark. [Table 2 of the later report](https://doi.org/10.3390/ma16052006) lists the tensile means. The two reports describe the same series.
+- **17-4 PH, EOS M280.** [LeBrun et al.](https://doi.org/10.1016/j.matdes.2015.05.026) specify room temperature (approximately 24 °C) at the end of Section 2 of the accepted manuscript. This supersedes the temperature comment in the original extraction log. Table 3 gives the strength and total elongation. The archived feature vectors omit the test temperature.

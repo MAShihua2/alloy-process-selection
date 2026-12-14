@@ -8,7 +8,7 @@ from statistics import mean
 import sys
 from math import isclose
 from selection import BASE, CHOICES, CONTROLS, LIT, LM, LM_CODES, OUTPUTS, REPLAY, RESULTS, ROOT
-from selection import check, load, measurements, near, write
+from selection import check, load, measurements, near, write, lm_eligible
 
 sys.path.insert(0, str(ROOT.parent / "code"))
 from verify_results import paired_interval
@@ -55,15 +55,17 @@ def language_inputs():
         check(combined_arms[code] == found[code], code)
         for tag, choice in sorted(found[code].items()):
             meta = aliases[tag]
+            include = lm_eligible(meta["group"])
             rows.append(dict(series=meta["group"], arm=code, case_id=tag,
-                             included_in_analysis=int(not meta["group"].startswith("Zenodo/")),
-                             exclusion_reason="Wang inputs predate the temperature correction" if meta["group"].startswith("Zenodo/") else "",
                              input_origin="direct" if tag in cases else "reused from " + code[:-2],
-                             chosen_alias=choice, chosen_condition=meta["aliases"][choice]))
-    check(len(rows) == 196 and sum(r["included_in_analysis"] for r in rows) == 144,
-          "4 LM settings covering 30 main and 6 additional series each")
+                             chosen_alias=choice, chosen_condition=meta["aliases"][choice],
+                             included=int(include), exclusion_reason="" if include else "Wang prompts predate the temperature correction"))
+    check(len(rows)==196 and sum(r["input_origin"]=="direct" for r in rows)==108, "Archived LM coverage")
+    retained = [r for r in rows if r["included"]]
+    check(sum(r["input_origin"]=="direct" for r in retained)==78, "Included direct LM choices")
+    check(len(retained)==144 and len({r["series"] for r in retained})==36, "Post-correction LM coverage")
     write("lm_choices.csv", rows)
-    print("Verified four LM input sets, 108 direct records and 196 choices including reuse.")
+    print("Verified original LM records. Retained 144 choices on 30 main and 6 additional series with unchanged inputs.")
 
 
 def metrics(data):

@@ -59,7 +59,7 @@ def replay(root, out):
     roster = root / "records/process_recipe_groups_2026-11-24_v1/roster.json"
     choices = read(main / "choices_before_scoring.json")
     literature = read(lit / "choices_before_scoring.json")
-    protocol = read(lit / "protocol.json")
+    protocol = match.current_protocol()
     original = read(main / "protocol.json")["normalization"]
     require(original == protocol["normalization"], "Reference scales differ between archives")
     trained = read(main / "response_models.json")

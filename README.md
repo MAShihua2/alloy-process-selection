@@ -62,6 +62,12 @@ Both intervals include zero when the two restrictions apply together. The litera
 
 We chose starting conditions for the six additional series from the measured routes in the original studies (four as-built, one solution-treated and one cold-rolled). All 12 rules cover these series. None had eligible literature matches. Feedback found four optima, compared with three under historical within-series ranking. The full 10.55-point mean difference came from the CrCoNi–AlTi series.
 
+## Reviewed source records
+
+The [source notes](docs/record_corrections.md) document the orientations of LPBF/14, LPBF/15 and LPBF/17 and the room-temperature test for 17-4 PH on the EOS M280. The [temperature audit](docs/temperature_correction.md) traces the Wang/02 corrections through the model inputs. For AlSi10Mg on the SLM500 we started from the as-built condition. The original paper used T6B as its benchmark.
+
+To check the influence of the strain-rate encoding with the analysis dependencies installed, run `python code/analysis/check_rate_scale.py`. The original prompts remain archived. Four of the 30 eligible main series used a scaled rate in those prompts. Excluding them gives 20/26 hits for R11 and 18/26 for the language model supplied with measurements and literature.
+
 ## Run the analysis
 
 Run the commands from the repository root. Use a writable location and run Python without optimisation. Example commands use macOS or Linux. On Windows use the Python executable under the corresponding virtual environment's Scripts directory.
@@ -73,7 +79,7 @@ python reproduce.py --check-only
 python reproduce.py
 ```
 
-**2. Refit and replay.** The original fits used CPython 3.12.12 on macOS. We also reproduced the results with CPython 3.12.16 on x86-64 Linux using the build described below. The pinned package versions are in requirements.txt. Installation may require network access. The analysis runs offline.
+**2. Refit and replay.** The reviewed package was tested with CPython 3.12.13 on macOS. The pinned package versions are in requirements.txt. Installation may require network access. The analysis runs offline.
 
 ```sh
 python3.12 -m venv .analysis
