@@ -72,14 +72,7 @@ python3 examples/ti64.py
 
 [Tao et al.](https://doi.org/10.1007/s41230-018-8064-8) measured 861 MPa yield strength and 13.0% elongation for HIP. Elongation limited the score for both retained routes. The measured gain from switching to HIP was **5.11 points** using unrounded scores.
 
-<details>
-<summary>View Fig. 5 and trace the measurements, evidence and rankings</summary>
-
-![Figure 5. Expected scores, measured tensile properties and changes in retained score for the five matched series.](figures/fig5.png)
-
 Look up `LPBF/09` and `lpbf:xlsx:1310` in the [measurements](../data/conditions.csv), [matched comparisons](../data/literature_matches.csv) and [candidate rankings](../data/hip_rankings.csv). In the [trial records](../data/selection_by_series.csv), compare `second` with `retained`. A trial can leave the earlier route ahead.
-
-</details>
 
 ## Run the analysis
 
@@ -103,9 +96,9 @@ python3.12 -m venv .analysis
 .analysis/bin/python reproduce.py --full
 ```
 
-The example calls the [selection algorithm](../code/model/replay_main.py) with saved predictions, fitted parameters and matched evidence. It recomputes both second choices and checks all eight expected scores before reading candidate outcomes. The full run refits the predictors and feedback models, verifies 31 CSV tables and checks 14,256 parameter settings. See the [verification log](verification.txt).
+The example calls the [selection algorithm](../code/model/replay_main.py) with saved predictions, fitted parameters and matched evidence. It recomputes both second choices and checks all eight expected scores before reading candidate outcomes. The full run refits the predictors and feedback models, verifies 31 CSV tables and checks 14,256 parameter settings.
 
-The numerical environment was tested with CPython 3.12.13 on macOS. If tree predictions differ on x86-64 Linux, follow the [optional FMA build instructions](numerical_environment.md). After dependency installation, all analyses run offline.
+The numerical environment was tested with CPython 3.12.13 on macOS. If tree predictions differ on x86-64 Linux, follow the [optional FMA build instructions](../code/training/README.md#refitting-the-tree-models-on-linux). After dependency installation, all analyses run offline.
 
 ### Regenerate figures and tables
 
@@ -148,9 +141,9 @@ Both intervals include zero when the two restrictions apply together. The litera
 
 The six additional series started from four as-built routes, one solution-treated route and one cold-rolled route. None had eligible literature matches. Feedback found four optima, compared with three under historical within-series ranking. The entire 10.55-point difference in mean gain came from the CrCoNi–AlTi series.
 
-Correcting the Wang/02 temperatures changed the predictor inputs and the first trial in Wang/13. The archived prompts predate this correction, so all 13 Wang series were excluded from the language-model comparison.
+Correcting the [Wang/02 temperatures](record_corrections.md#shared-yield-strengths-and-processing-temperatures) changed the predictor inputs and the first trial in Wang/13. The archived prompts predate this correction, so all 13 Wang series were excluded from the language-model comparison.
 
-The [source notes](record_corrections.md) document the orientations of LPBF/14, LPBF/15 and LPBF/17 and the room-temperature test for 17-4 PH on the EOS M280. The [temperature audit](temperature_correction.md) traces the Wang/02 corrections through the model inputs. For AlSi10Mg on the SLM500 we started from the as-built condition. The original paper used T6B as its benchmark.
+The [source notes](record_corrections.md#sources-and-specimen-metadata) document the orientations of LPBF/14, LPBF/15 and LPBF/17 and the room-temperature test for 17-4 PH on the EOS M280. For AlSi10Mg on the SLM500 we started from the as-built condition. The original paper used T6B as its benchmark.
 
 To check the influence of the strain-rate encoding with the analysis dependencies installed, run `python code/analysis/check_rate_scale.py`. The original [language-model choices](../data/lm_choices.csv) remain archived. Four of the 30 eligible main series used a scaled rate in those prompts. Excluding them gives 20/26 hits for R11 and 18/26 for the language model supplied with measurements and literature.
 

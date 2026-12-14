@@ -6,14 +6,18 @@ The [route records](../data/conditions.csv), [processing steps](../data/processi
 
 Borg/02 and Wang/02 use the same three yield strengths from [Liu et al., Table 3](https://doi.org/10.1016/j.actamat.2016.06.063). Their objectives differ. These are two tasks in a single publication unit for resampling. Wang is called Zenodo in the archive.
 
-Cells AA100 and AA101 in the output sheet of the Wang workbook give temperatures in kelvin under a Celsius heading. Subtracting 273.15 gives the temperatures used for fitting and prediction. Durations, measured values and the two-stage route are unchanged.
+The `output` sheet in Wang's `ground_truth.xlsx` lists kelvin values under a Celsius heading. We subtracted 273.15 from the two values below. The operation (`age`), durations and measured properties were unchanged. Both stages of the third route were already in Celsius.
 
-| Wang/02 route | Source (K) | Temperature (°C) | Duration (h) |
-| --- | ---: | ---: | ---: |
-| POOL&#124;c771dd22&#124;31 | 1123 | 849.85 | 1 |
-| POOL&#124;c771dd22&#124;32 | 1173 | 899.85 | 5 |
+| Wang/02 route | Cell | Source (K) | Temperature (°C) | Duration (h) | Yield strength (MPa) | Encoded `stage2/temp_c` |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| POOL&#124;c771dd22&#124;31 | AA100 | 1123 | 849.85 | 1 | 815.5 | 0.84985 |
+| POOL&#124;c771dd22&#124;32 | AA101 | 1173 | 899.85 | 5 | 646.7 | 0.89985 |
 
-The recalculation changed the first trial for Wang/13 from zenodo:raw:336 (855 MPa) to zenodo:raw:334 (634 MPa). The language-model comparisons exclude the 13 Wang series because their archived prompts predate the correction. All 43 series enter the numerical comparison. For further details see the [temperature audit](temperature_correction.md).
+We updated the [process histories](../inputs/routes.json), [predictor inputs](../inputs/training/encoded_inputs.json), [feedback descriptors](../inputs/model/physical_descriptors.json) and training and exclusion signatures. We refitted the models and repeated both trial selections with the same settings and scoring references. The first trial for Wang/13 changed from `zenodo:raw:336` (855 MPa) to `zenodo:raw:334` (634 MPa). The comparison of first-trial information changed for Wang/08. The numerical analysis still covers all 43 series, five with matched literature. Run `python reproduce.py --full` to verify the results.
+
+The [archived prompts and responses](../DATA_DICTIONARY.md) retain their original digests and pre-correction Wang inputs. No new calls were made. All four language-model comparisons exclude the 13 Wang series. Across the remaining eight Borg and 22 LPBF series, R11 found 23 optima and the language model with both inputs found 22.
+
+The six additional series use only Borg and LPBF parameters. Their input hashes are unchanged. In the [replay archive](../inputs/records/independent_recipe_replay_2026-11-24_v1/), `frozen.json` preserves the original calibration and `frozen_temperature_corrected.json` contains the revised Wang calibration used in ranking checks. Both snapshots are covered by the checksums.
 
 ## Tensile strain rates
 

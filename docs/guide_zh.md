@@ -72,14 +72,7 @@ python3 examples/ti64.py
 
 [Tao 等报告的实测数据](https://doi.org/10.1007/s41230-018-8064-8)显示，HIP 试样的屈服强度为 861 MPa，断裂延伸率为 13.0%。两条最终保留工艺的综合分均由延伸率决定。用未舍入的实测综合分计算，改选 HIP 后提高了 **5.11 分**。
 
-<details>
-<summary>展开图 5，追溯实测值、文献对照与候选排名</summary>
-
-![图 5。文献证据改变热等静压的预期得分与候选排名，右下图列出五个匹配系列的实测得分变化。](figures/fig5.png)
-
 在[实测记录](../data/conditions.csv)、[文献对照](../data/literature_matches.csv)和[候选排名](../data/hip_rankings.csv)中查找 `LPBF/09` 和工艺编号 `lpbf:xlsx:1310`。在[选样表](../data/selection_by_series.csv)中对照 `second` 与 `retained`，可以看到 R5 试验了 2 h 退火，最终仍保留 4 h 退火。
-
-</details>
 
 ## 如何复核
 
@@ -103,9 +96,9 @@ python3.12 -m venv .analysis
 .analysis/bin/python reproduce.py --full
 ```
 
-案例的 `--replay` 模式将已保存的初始预测、模型参数和匹配的文献证据交给[选样算法](../code/model/replay_main.py)，在读取未测候选的实测结果前，重新计算两种规则的二测选择和八个期望分。完整复现还会重新拟合预测模型和反馈模型，核对 31 张 CSV 表及 14,256 组参数设置。详见[验证记录](verification.txt)。
+案例的 `--replay` 模式将已保存的初始预测、模型参数和匹配的文献证据交给[选样算法](../code/model/replay_main.py)，在读取未测候选的实测结果前，重新计算两种规则的二测选择和八个期望分。完整复现还会重新拟合预测模型和反馈模型，核对 31 张 CSV 表及 14,256 组参数设置。
 
-数值分析已在 macOS 的 CPython 3.12.13 环境中验证。若 x86-64 Linux 上的树模型预测有差异，请参阅 [Linux 编译说明](numerical_environment.md)。依赖安装完成后可离线运行。
+数值分析已在 macOS 的 CPython 3.12.13 环境中验证。若 x86-64 Linux 上的树模型预测有差异，请参阅 [Linux 编译说明](../code/training/README.md#refitting-the-tree-models-on-linux)。依赖安装完成后可离线运行。
 
 ### 重绘论文图表
 
@@ -146,11 +139,11 @@ python3.10 -m venv .graphics
 
 另有 6 个补充系列的起点由本研究从原文实测工艺中选取，包括 4 个成形态、1 个固溶态和 1 个冷轧态，均没有匹配的文献证据。相对系列内排序，反馈方法的 10.55 分平均增益差全部来自 CrCoNi–AlTi 系列。
 
-Wang/02 的 1123 K 和 1173 K 已换算为 849.85 °C 和 899.85 °C。修正后，预测输入和 Wang/13 的首测选择发生变化，因此语言模型比较排除 Wang 全部 13 组，仅保留 Borg 的 8 组和 LPBF 的 22 组。[数据修订说明](record_corrections.md) 记录了温度、拉伸应变率、历史提示词及原文定位。图 2c 中的 14 个改选系列来自 R11 与 R0 的比较，表 S7 中的 13 个改选系列来自 R5 与 R0 的比较。
+[Wang/02 的温度](record_corrections.md#shared-yield-strengths-and-processing-temperatures)从 1123 K 和 1173 K 分别换算为 849.85 °C 和 899.85 °C。修正后，预测输入和 Wang/13 的首测选择发生变化，因此语言模型比较排除 Wang 全部 13 组，仅保留 Borg 的 8 组和 LPBF 的 22 组。图 2c 中的 14 个改选系列来自 R11 与 R0 的比较，表 S7 中的 13 个改选系列来自 R5 与 R0 的比较。
 
-[来源核查记录](record_corrections.md) 补充了 LPBF/14、LPBF/15 和 LPBF/17 的试样方向，以及 EOS M280 制备的 17-4 PH 试样的室温测试条件。AlSi10Mg–SLM500 系列从成形态（AB）开始，原文以 T6B 为基准。[温度核查记录](temperature_correction.md) 说明了 Wang/02 的更正及其对预测输入的影响。
+[来源核查记录](record_corrections.md#sources-and-specimen-metadata) 补充了 LPBF/14、LPBF/15 和 LPBF/17 的试样方向，以及 EOS M280 制备的 17-4 PH 试样的室温测试条件。AlSi10Mg–SLM500 系列从成形态（AB）开始，原文以 T6B 为基准。
 
-安装分析依赖后，运行 `python code/analysis/check_rate_scale.py` 可检查应变率编码对预测的影响。排除提示词中含缩放应变率的 4 个主系列后，融合方法命中 20/26，同时使用实测和文献的语言模型命中 18/26。完整复算结果见[核验记录](verification.txt)。
+安装分析依赖后，运行 `python code/analysis/check_rate_scale.py` 可检查应变率编码对预测的影响。排除提示词中含缩放应变率的 4 个主系列后，融合方法命中 20/26，同时使用实测和文献的语言模型命中 18/26。
 
 [配对区间](../data/paired_intervals.csv) · [评分参照](../data/reference_summary.csv) · [敏感性分析](../data/sensitivity_checks.csv) · [参数选择](../data/grid_selected.csv)
 

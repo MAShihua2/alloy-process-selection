@@ -417,6 +417,9 @@ def run():
     }
     rows, selected = [], []
     choices = read(SWEEP / "selected_choices_scored.json")
+    # Both objectives selected the same settings in this archive. Check each
+    # objective independently against the shared summary and its own choices.
+    selected_metrics = read_csv("selected_metrics.csv")
     for (dataset, method), settings in grids.items():
         subset = datasets[dataset]
         scores = ordered(settings, subset, plans, outcomes)
@@ -439,7 +442,7 @@ def run():
             summary = record(best)
             saved = [
                 r
-                for r in read_csv(label + "_metrics.csv")
+                for r in selected_metrics
                 if r["cohort"] == "development"
                 and r["dataset"] == dataset
                 and r["method"] == method
