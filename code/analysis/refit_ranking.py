@@ -61,11 +61,11 @@ def score(coefs, process):
 
 def main():
     design = read(INPUTS / "training/holdouts.json")
-    # The historical replay includes no Wang series among the six additional
-    # tests. Keep its original files and hashes intact. Only the all-Wang
-    # coefficients were refitted after converting 1123 K and 1173 K to °C.
+    # The six additional series use only Borg and LPBF. Check those
+    # models against their calibration snapshot. The main ranking fit
+    # uses the same Wang processing and alloy features as the predictors.
     historical = read(REPLAY / "frozen.json")
-    locked = read(REPLAY / "frozen_temperature_corrected.json")
+    locked = read(REPLAY / "ranking_calibration.json")
     require(historical["scales"] == locked["scales"], "Changed reference scales")
     for ds in ("Borg", "LPBF"):
         require(historical["models"][ds] == locked["models"][ds],

@@ -68,9 +68,9 @@
   },
   "Zenodo/13": {
     "start": "zenodo:raw:333",
-    "first": "zenodo:raw:334",
+    "first": "zenodo:raw:335",
     "remaining": [
-      "zenodo:raw:335",
+      "zenodo:raw:334",
       "zenodo:raw:336"
     ]
   },
@@ -95,9 +95,9 @@
   },
   "Zenodo/10": {
     "start": "peyrouzet2022/hip",
-    "first": "peyrouzet2022/ht750",
+    "first": "peyrouzet2022/ht620",
     "remaining": [
-      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750",
       "peyrouzet2022/ht850"
     ]
   },
@@ -158,12 +158,12 @@
     "first": "POOL|f999ea17|109",
     "remaining": [
       "POOL|f999ea17|115",
-      "POOL|f999ea17|116",
       "POOL|f999ea17|112",
-      "POOL|f999ea17|113",
+      "POOL|f999ea17|116",
       "POOL|f999ea17|110",
-      "POOL|f999ea17|114",
-      "POOL|f999ea17|111"
+      "POOL|f999ea17|113",
+      "POOL|f999ea17|111",
+      "POOL|f999ea17|114"
     ]
   },
   "Zenodo/03": {

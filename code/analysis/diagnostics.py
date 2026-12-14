@@ -1,14 +1,10 @@
-"""Verify tables S1, S3, S7 and S8, source mappings and the four LM comparisons."""
+"""Verify prediction diagnostics, source mappings and paired intervals."""
 from collections import Counter, defaultdict
 import csv
-from hashlib import sha256
-import json
-from pathlib import Path
 from statistics import mean
 import sys
-from math import isclose
-from selection import BASE, CHOICES, CONTROLS, LIT, LM, LM_CODES, OUTPUTS, REPLAY, RESULTS, ROOT
-from selection import check, load, measurements, near, write, lm_eligible
+from selection import BASE, CHOICES, LIT, REPLAY, RESULTS, ROOT
+from selection import check, load, measurements, near, write
 
 sys.path.insert(0, str(ROOT.parent / "code"))
 from verify_results import paired_interval
@@ -19,53 +15,6 @@ DATA = ROOT / "analysis"
 def read(path):
     with path.open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
-
-
-def digest(path):
-    return sha256(path.read_bytes()).hexdigest()
-
-
-def language_inputs():
-    controls = OUTPUTS / "recipe_selection_agent_controls_2026-11-30_v1"
-    combined = load(CONTROLS / CHOICES)
-    combined_arms = {LM_CODES[k]: v for k, v in combined["choices"].items()}
-    matched = set(combined["literature_matched"])
-    aliases = load(LM / "replay_mapping.json")
-    check(len(matched) == 5 and len(aliases) == 49, "LM case counts")
-    found, rows = {}, []
-    for code, folder in [("LM", controls / "agent"), ("LM+M", LM),
-                         ("LM+L", controls / "literature"), ("LM+M+L", CONTROLS / "joint")]:
-        protocol = load(folder / "protocol.json")
-        actual = load(folder / CHOICES)
-        check(digest(folder / "protocol.json") == actual["protocol_sha256"], code)
-        for name, expected in protocol["input_sha256"].items():
-            check(digest(folder / name) == expected, (code, name))
-        cases = load(folder / "agent_inputs.json")
-        key = load(folder / "replay_mapping.json")
-        check(len(protocol["system_prompt"]) > 0 and protocol["candidate_order_seed"] == 20261130, code)
-        check(set(cases) == set(key) == set(actual["choices"]) ==
-              (matched if "+L" in code else set(aliases)), code)
-        for tag, data in cases.items():
-            check(key[tag] == aliases[tag], (code, tag))
-            check(set(key[tag]["aliases"]) == {c["candidate_id"] for c in data["candidates"]}, tag)
-        found[code] = dict(actual["choices"])
-        if "+L" in code:
-            parent = code[:-2]
-            found[code] = {**found[parent], **found[code]}
-        check(combined_arms[code] == found[code], code)
-        for tag, choice in sorted(found[code].items()):
-            meta = aliases[tag]
-            include = lm_eligible(meta["group"])
-            rows.append(dict(series=meta["group"], arm=code, case_id=tag,
-                             input_origin="direct" if tag in cases else "reused from " + code[:-2],
-                             chosen_alias=choice, chosen_condition=meta["aliases"][choice],
-                             included=int(include), exclusion_reason="" if include else "Wang prompts predate the temperature correction"))
-    check(len(rows)==196 and sum(r["input_origin"]=="direct" for r in rows)==108, "Archived LM coverage")
-    retained = [r for r in rows if r["included"]]
-    check(sum(r["input_origin"]=="direct" for r in retained)==78, "Included direct LM choices")
-    check(len(retained)==144 and len({r["series"] for r in retained})==36, "Post-correction LM coverage")
-    write("lm_choices.csv", rows)
-    print("Verified original LM records. Retained 144 choices on 30 main and 6 additional series with unchanged inputs.")
 
 
 def metrics(data):
@@ -89,15 +38,16 @@ def metrics(data):
 
 
 def diagnostics():
-    # Printed Table S1. The last entry is omitted in the paper for LPBF strength.
+    # Table S1 reports the error decomposition for each of the five held-out tasks.
     printed = {("Borg",0):(.846,.909,-.976,451.55,-.270,75.2),
                ("Borg",1):(.797,.919,-1.590,29.28,-.076,82.0),
-               ("Zenodo",0):(1.,.767,-.017,260.24,.389,79.0),
-               ("LPBF",0):(.988,.929,.204,167.22,-.197,None),
+               ("Zenodo",0):(1.,.758,-.025,267.24,.365,78.4),
+               ("LPBF",0):(.988,.929,.204,167.22,-.197,78.0),
                ("LPBF",1):(.958,.953,-.256,24.32,.130,90.)}
     split = load(DATA / "predictor_diagnostics.json")
     plan = load(BASE / CHOICES)
     obs = measurements(plan)
+    feedback = load(LIT / CHOICES)
     rows = []
     for (ds, j), values in printed.items():
         label = "Wang" if ds=="Zenodo" else ds
@@ -115,9 +65,7 @@ def diagnostics():
             check(round(m["pooled_r2"],3)==values[i], (stage,label,ep,m))
             if i==2:
                 for f,k,precision in [("mae",3,2),("within_r2",4,3),("offset_share_pct",5,1)]:
-                    check(values[k] is None or round(m[f],precision)==values[k], (ds,ep,f,m))
-                if values[5] is None:
-                    m.pop("offset_share_pct")
+                    check(round(m[f],precision)==values[k], (ds,ep,f,m))
             rows.append(dict(dataset=label,endpoint=ep,split=stage,model="initial",
                              within_r2="",offset_share_pct="") | m)
     raw = read(DATA / "candidate_predictions.csv")
@@ -127,15 +75,22 @@ def diagnostics():
     for ds, ep in tasks:
         ix = 0 if ep.startswith("yield") else 1
         selected = [r for r in raw if r["dataset"]==ds and r["endpoint"]==ep]
+        prefix = "Zenodo" if ds == "Wang" else ds
+        candidates = {(g, s) for g, v in plan.items() if g.startswith(prefix + "/")
+                      for s in v["remaining"]}
+        keys = {(r["group_id"], r["candidate_id"]) for r in selected}
+        check(len(selected) == len(keys) and keys == candidates, ("Table S7 candidates", ds, ep))
         for r in selected:
             g,s = r["group_id"],r["candidate_id"]
             check(s in plan[g]["remaining"], (g,s))
             near(obs[g][s][ix],float(r["observed"]), (g,s))
             near(plan[g]["baseline_predictions"][s][ix],float(r["initial_prediction"]), (g,s))
+            near(feedback[g]["candidate_means"]["R5"][s][ix],float(r["feedback_prediction"]), (g,s))
         for model in ("initial","feedback"):
             m = metrics([(float(r["observed"]),float(r[model+"_prediction"]),r["group_id"]) for r in selected])
             m.pop("offset_share_pct")
             rows.append(dict(dataset=ds,endpoint=ep,split="untested",model=model) | m)
+    # check_tables.py compares all five tasks to the archived numerical results.
     write("prediction_metrics.csv", rows)
     print("Verified fitting, validation and held-out diagnostics and five paired tasks (Tables S1, S7).")
 
@@ -176,6 +131,5 @@ def intervals():
 
 if __name__=="__main__":
     RESULTS.mkdir(exist_ok=True)
-    language_inputs()
     diagnostics()
     intervals()

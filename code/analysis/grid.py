@@ -1,4 +1,4 @@
-"""Repeat the 14,256-setting development grid in Supplementary Fig. S7 and Table S6.
+"""Repeat the main grid and verify the selections in Figs. S2 and S7 and Tables S2 and S6.
 
 Adapted from the study's parameter sweep and LPBF calibration scripts.
 Candidate pools, initial predictions, response models, measured anchors,
@@ -356,6 +356,27 @@ def verify_defaults(groups, choices):
                 )
 
 
+def verify_s2(groups, plans):
+    """Check both fixed variants against the same locked anchors and the default R11 rule."""
+    with (ROOT / "data/analysis/s2_choices.csv").open(encoding="utf-8", newline="") as f:
+        records = list(csv.DictReader(f))
+    rows = {row["group"]: row for row in records}
+    require(len(rows) == len(records) == len(groups), "Incomplete S2 series")
+    for g in groups:
+        row = rows[g.name]
+        require((row["start"], row["first"]) == tuple(g.forecast.anchors), g.name)
+        baseline = default(g.dataset, "R11")
+        settings = {
+            "default_k2": baseline,
+            "filter_k2": replace(baseline, shortlist_band=1.0),
+            "unfiltered_k8": replace(baseline, feedback_shrinkage=8.0),
+        }
+        for field, setting in settings.items():
+            sid = g.forecast.ids[plans[g.name][setting]]
+            require(sid == row[field], f"S2 choice differs for {g.name}, {field}")
+    print(f"Verified all three S2 rules for {len(groups)} series.")
+
+
 def ordered(settings, groups, plans, outcomes):
     """Keep the grid's raw group-weighted hit counts and mean cumulative gains."""
     choices = np.array([[plans[g.name][p] for p in settings] for g in groups])
@@ -408,6 +429,7 @@ def run():
     require({f"{d}/{m}": len(v) for (d, m), v in grids.items()} == GRID["grid_sizes"], "Grid size")
     plans = {g.name: choose(g, (*grids[g.dataset, "R5"], *grids[g.dataset, "R11"])) for g in groups}
     verify_defaults(groups, plans)
+    verify_s2(groups, plans)
     # Reveal the remaining measurements only after generating all choices.
     outcomes = {
         g.name: Outcomes.score(

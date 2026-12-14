@@ -226,9 +226,9 @@
           "dataset": "Zenodo",
           "source": "archive:10.1016/j.msea.2019.138803",
           "start": "zenodo:raw:333",
-          "first": "zenodo:raw:334",
+          "first": "zenodo:raw:335",
           "remaining": [
-            "zenodo:raw:335",
+            "zenodo:raw:334",
             "zenodo:raw:336"
           ],
           "choice": "zenodo:raw:336",
@@ -241,7 +241,7 @@
           "oracle_gain": 76.62627766871996,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -271,7 +271,7 @@
           "oracle_gain": 37.90699248629258,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -298,7 +298,7 @@
           "oracle_gain": 94.2259527516415,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -310,14 +310,14 @@
           "dataset": "Zenodo",
           "source": "archive:hal:tel-04368934",
           "start": "peyrouzet2022/hip",
-          "first": "peyrouzet2022/ht750",
+          "first": "peyrouzet2022/ht620",
           "remaining": [
-            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht750",
             "peyrouzet2022/ht850"
           ],
-          "choice": "peyrouzet2022/ht620",
+          "choice": "peyrouzet2022/ht750",
           "retained": "peyrouzet2022/ht620",
-          "default_choice": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht750",
           "optimal_hit": 1,
           "gain": 59.56813104988832,
           "default_hit": 1,
@@ -325,7 +325,7 @@
           "oracle_gain": 59.56813104988832,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -351,7 +351,7 @@
           "oracle_gain": 15.907398632640628,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -377,7 +377,7 @@
           "oracle_gain": 78.90069721789753,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -403,7 +403,7 @@
           "oracle_gain": 22.852501184593493,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -430,7 +430,7 @@
           "oracle_gain": 29.784065524944168,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -456,7 +456,7 @@
           "oracle_gain": 82.58309077370879,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -483,7 +483,7 @@
           "oracle_gain": 48.2637243620118,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -500,17 +500,17 @@
             "POOL|09920283|6",
             "POOL|09920283|7"
           ],
-          "choice": "POOL|09920283|6",
-          "retained": "POOL|09920283|6",
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
           "default_choice": "POOL|09920283|6",
-          "optimal_hit": 0,
-          "gain": 104.10884722128206,
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
           "default_hit": 0,
           "default_gain": 104.10884722128206,
           "oracle_gain": 138.4959046909903,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -525,12 +525,12 @@
           "first": "POOL|f999ea17|109",
           "remaining": [
             "POOL|f999ea17|115",
-            "POOL|f999ea17|116",
             "POOL|f999ea17|112",
-            "POOL|f999ea17|113",
+            "POOL|f999ea17|116",
             "POOL|f999ea17|110",
-            "POOL|f999ea17|114",
-            "POOL|f999ea17|111"
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
           ],
           "choice": "POOL|f999ea17|115",
           "retained": "POOL|f999ea17|115",
@@ -542,7 +542,7 @@
           "oracle_gain": 67.14952954714683,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -568,7 +568,7 @@
           "oracle_gain": 83.26000135382115,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -1471,9 +1471,9 @@
           "dataset": "Zenodo",
           "source": "archive:10.1016/j.msea.2019.138803",
           "start": "zenodo:raw:333",
-          "first": "zenodo:raw:334",
+          "first": "zenodo:raw:335",
           "remaining": [
-            "zenodo:raw:335",
+            "zenodo:raw:334",
             "zenodo:raw:336"
           ],
           "choice": "zenodo:raw:336",
@@ -1486,7 +1486,7 @@
           "oracle_gain": 76.62627766871996,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1516,7 +1516,7 @@
           "oracle_gain": 37.90699248629258,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1543,7 +1543,7 @@
           "oracle_gain": 94.2259527516415,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1555,14 +1555,14 @@
           "dataset": "Zenodo",
           "source": "archive:hal:tel-04368934",
           "start": "peyrouzet2022/hip",
-          "first": "peyrouzet2022/ht750",
+          "first": "peyrouzet2022/ht620",
           "remaining": [
-            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht750",
             "peyrouzet2022/ht850"
           ],
-          "choice": "peyrouzet2022/ht620",
+          "choice": "peyrouzet2022/ht750",
           "retained": "peyrouzet2022/ht620",
-          "default_choice": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht750",
           "optimal_hit": 1,
           "gain": 59.56813104988832,
           "default_hit": 1,
@@ -1570,7 +1570,7 @@
           "oracle_gain": 59.56813104988832,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1596,7 +1596,7 @@
           "oracle_gain": 15.907398632640628,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1622,7 +1622,7 @@
           "oracle_gain": 78.90069721789753,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1648,7 +1648,7 @@
           "oracle_gain": 22.852501184593493,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1675,7 +1675,7 @@
           "oracle_gain": 29.784065524944168,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1701,7 +1701,7 @@
           "oracle_gain": 82.58309077370879,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1728,7 +1728,7 @@
           "oracle_gain": 48.2637243620118,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1745,17 +1745,17 @@
             "POOL|09920283|6",
             "POOL|09920283|7"
           ],
-          "choice": "POOL|09920283|6",
-          "retained": "POOL|09920283|6",
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
           "default_choice": "POOL|09920283|6",
-          "optimal_hit": 0,
-          "gain": 104.10884722128206,
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
           "default_hit": 0,
           "default_gain": 104.10884722128206,
           "oracle_gain": 138.4959046909903,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1770,12 +1770,12 @@
           "first": "POOL|f999ea17|109",
           "remaining": [
             "POOL|f999ea17|115",
-            "POOL|f999ea17|116",
             "POOL|f999ea17|112",
-            "POOL|f999ea17|113",
+            "POOL|f999ea17|116",
             "POOL|f999ea17|110",
-            "POOL|f999ea17|114",
-            "POOL|f999ea17|111"
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
           ],
           "choice": "POOL|f999ea17|113",
           "retained": "POOL|f999ea17|113",
@@ -1787,7 +1787,7 @@
           "oracle_gain": 67.14952954714683,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -1813,7 +1813,7 @@
           "oracle_gain": 83.26000135382115,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -3084,9 +3084,9 @@
           "dataset": "Zenodo",
           "source": "archive:10.1016/j.msea.2019.138803",
           "start": "zenodo:raw:333",
-          "first": "zenodo:raw:334",
+          "first": "zenodo:raw:335",
           "remaining": [
-            "zenodo:raw:335",
+            "zenodo:raw:334",
             "zenodo:raw:336"
           ],
           "choice": "zenodo:raw:336",
@@ -3099,7 +3099,7 @@
           "oracle_gain": 76.62627766871996,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3129,7 +3129,7 @@
           "oracle_gain": 37.90699248629258,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3156,7 +3156,7 @@
           "oracle_gain": 94.2259527516415,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3168,14 +3168,14 @@
           "dataset": "Zenodo",
           "source": "archive:hal:tel-04368934",
           "start": "peyrouzet2022/hip",
-          "first": "peyrouzet2022/ht750",
+          "first": "peyrouzet2022/ht620",
           "remaining": [
-            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht750",
             "peyrouzet2022/ht850"
           ],
-          "choice": "peyrouzet2022/ht620",
+          "choice": "peyrouzet2022/ht750",
           "retained": "peyrouzet2022/ht620",
-          "default_choice": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht750",
           "optimal_hit": 1,
           "gain": 59.56813104988832,
           "default_hit": 1,
@@ -3183,7 +3183,7 @@
           "oracle_gain": 59.56813104988832,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3209,7 +3209,7 @@
           "oracle_gain": 15.907398632640628,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3235,7 +3235,7 @@
           "oracle_gain": 78.90069721789753,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3261,7 +3261,7 @@
           "oracle_gain": 22.852501184593493,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3288,7 +3288,7 @@
           "oracle_gain": 29.784065524944168,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3314,7 +3314,7 @@
           "oracle_gain": 82.58309077370879,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3341,7 +3341,7 @@
           "oracle_gain": 48.2637243620118,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3358,17 +3358,17 @@
             "POOL|09920283|6",
             "POOL|09920283|7"
           ],
-          "choice": "POOL|09920283|6",
-          "retained": "POOL|09920283|6",
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
           "default_choice": "POOL|09920283|6",
-          "optimal_hit": 0,
-          "gain": 104.10884722128206,
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
           "default_hit": 0,
           "default_gain": 104.10884722128206,
           "oracle_gain": 138.4959046909903,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3383,12 +3383,12 @@
           "first": "POOL|f999ea17|109",
           "remaining": [
             "POOL|f999ea17|115",
-            "POOL|f999ea17|116",
             "POOL|f999ea17|112",
-            "POOL|f999ea17|113",
+            "POOL|f999ea17|116",
             "POOL|f999ea17|110",
-            "POOL|f999ea17|114",
-            "POOL|f999ea17|111"
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
           ],
           "choice": "POOL|f999ea17|115",
           "retained": "POOL|f999ea17|115",
@@ -3400,7 +3400,7 @@
           "oracle_gain": 67.14952954714683,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -3426,7 +3426,7 @@
           "oracle_gain": 83.26000135382115,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 2.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 0.0,
@@ -4329,9 +4329,9 @@
           "dataset": "Zenodo",
           "source": "archive:10.1016/j.msea.2019.138803",
           "start": "zenodo:raw:333",
-          "first": "zenodo:raw:334",
+          "first": "zenodo:raw:335",
           "remaining": [
-            "zenodo:raw:335",
+            "zenodo:raw:334",
             "zenodo:raw:336"
           ],
           "choice": "zenodo:raw:336",
@@ -4344,7 +4344,7 @@
           "oracle_gain": 76.62627766871996,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4374,7 +4374,7 @@
           "oracle_gain": 37.90699248629258,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4401,7 +4401,7 @@
           "oracle_gain": 94.2259527516415,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4413,14 +4413,14 @@
           "dataset": "Zenodo",
           "source": "archive:hal:tel-04368934",
           "start": "peyrouzet2022/hip",
-          "first": "peyrouzet2022/ht750",
+          "first": "peyrouzet2022/ht620",
           "remaining": [
-            "peyrouzet2022/ht620",
+            "peyrouzet2022/ht750",
             "peyrouzet2022/ht850"
           ],
-          "choice": "peyrouzet2022/ht620",
+          "choice": "peyrouzet2022/ht750",
           "retained": "peyrouzet2022/ht620",
-          "default_choice": "peyrouzet2022/ht620",
+          "default_choice": "peyrouzet2022/ht750",
           "optimal_hit": 1,
           "gain": 59.56813104988832,
           "default_hit": 1,
@@ -4428,7 +4428,7 @@
           "oracle_gain": 59.56813104988832,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4454,7 +4454,7 @@
           "oracle_gain": 15.907398632640628,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4480,7 +4480,7 @@
           "oracle_gain": 78.90069721789753,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4506,7 +4506,7 @@
           "oracle_gain": 22.852501184593493,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4533,7 +4533,7 @@
           "oracle_gain": 29.784065524944168,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4559,7 +4559,7 @@
           "oracle_gain": 82.58309077370879,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4586,7 +4586,7 @@
           "oracle_gain": 48.2637243620118,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4603,17 +4603,17 @@
             "POOL|09920283|6",
             "POOL|09920283|7"
           ],
-          "choice": "POOL|09920283|6",
-          "retained": "POOL|09920283|6",
+          "choice": "POOL|09920283|7",
+          "retained": "POOL|09920283|7",
           "default_choice": "POOL|09920283|6",
-          "optimal_hit": 0,
-          "gain": 104.10884722128206,
+          "optimal_hit": 1,
+          "gain": 138.4959046909903,
           "default_hit": 0,
           "default_gain": 104.10884722128206,
           "oracle_gain": 138.4959046909903,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4628,12 +4628,12 @@
           "first": "POOL|f999ea17|109",
           "remaining": [
             "POOL|f999ea17|115",
-            "POOL|f999ea17|116",
             "POOL|f999ea17|112",
-            "POOL|f999ea17|113",
+            "POOL|f999ea17|116",
             "POOL|f999ea17|110",
-            "POOL|f999ea17|114",
-            "POOL|f999ea17|111"
+            "POOL|f999ea17|113",
+            "POOL|f999ea17|111",
+            "POOL|f999ea17|114"
           ],
           "choice": "POOL|f999ea17|113",
           "retained": "POOL|f999ea17|113",
@@ -4645,7 +4645,7 @@
           "oracle_gain": 67.14952954714683,
           "matched_edges": 2,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,
@@ -4671,7 +4671,7 @@
           "oracle_gain": 83.26000135382115,
           "matched_edges": 0,
           "parameters": {
-            "feedback_shrinkage": 1.0,
+            "feedback_shrinkage": 0.0,
             "strength_sd": 1.0,
             "elongation_sd": null,
             "literature_weight": 1.0,

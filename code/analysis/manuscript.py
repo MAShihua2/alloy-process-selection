@@ -92,7 +92,7 @@ def paired():
     check(prediction_choices.counts(records) == expected_counts, "Table S7")
     groups = [dict(subset=label, series=n, R0_hits=x, R5_hits=y, R11_hits=z)
               for label, (n, x, y, z) in prediction_choices.second_trial_scope(ROOT)]
-    check([g["series"] for g in groups] == [18, 5, 20, 43], "second trial scope")
+    check([g["series"] for g in groups] == [19, 5, 19, 43], "second trial scope")
     write("second_trial_scope.csv", groups)
     print("Checked 43 Fig. 2 comparisons, 32 Fig. 3 series and Table S7.")
 

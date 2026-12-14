@@ -36,6 +36,26 @@ class TestTemperatureInputs(unittest.TestCase):
                 self.assertAlmostEqual(encoded[key][exposure], expected[exposure])
 
 
+class TestMaterialInputs(unittest.TestCase):
+    def test_wang04_composition(self):
+        """Ming et al., DOI 10.1016/j.ijplas.2017.10.005, Wang rows 242, 243, 245, 247."""
+        routes = read(HERE.parent / "routes.json")["Zenodo/04"]
+        encoded = read(HERE.parent / "training/encoded_inputs.json")
+        shares = {"Al": 3.6, "Co": 27.3, "Cr": 18.2, "Fe": 18.2, "Ni": 27.3, "Ti": 5.5}
+        total = sum(shares.values())
+        expected = {"element/" + e: v / total for e, v in shares.items()}
+        self.assertEqual(set(routes), {f"POOL|c1a9370c|{n}" for n in range(82, 86)})
+        for sid, route in routes.items():
+            with self.subTest(route=sid):
+                material = dict(route["material"])
+                inputs = {k: v for k, v in encoded[sid].items() if k.startswith("element/")}
+                self.assertEqual(set(material), set(expected))
+                self.assertEqual(set(inputs), set(expected))
+                for key, value in expected.items():
+                    self.assertAlmostEqual(material[key], value, places=7)
+                    self.assertAlmostEqual(inputs[key], value, places=12)
+
+
 class TestReplay(unittest.TestCase):
 
     @classmethod

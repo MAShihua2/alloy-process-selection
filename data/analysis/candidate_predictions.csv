@@ -37,35 +37,35 @@ Borg,Borg,Borg/01,10.1016/j.actamat.2017.03.069,borg:633,yield_strength_mpa,280.
 Borg,Borg,Borg/01,10.1016/j.actamat.2017.03.069,borg:633,fracture_elongation_pct,65.0,33.12085471966434,52.96067629174279
 Borg,Borg,Borg/01,10.1016/j.actamat.2017.03.069,borg:632,yield_strength_mpa,330.0,437.8700929301773,383.06031717150296
 Borg,Borg,Borg/01,10.1016/j.actamat.2017.03.069,borg:632,fracture_elongation_pct,75.0,33.187376066774604,52.857171265930496
-Wang,Zenodo,Zenodo/13,10.1016/j.msea.2019.138803,zenodo:raw:335,yield_strength_mpa,703.0,707.23046875,609.2598050895082
-Wang,Zenodo,Zenodo/13,10.1016/j.msea.2019.138803,zenodo:raw:336,yield_strength_mpa,855.0,706.68359375,610.6440563890272
-Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-10min,yield_strength_mpa,1372.0,830.8570312500003,1132.47973660367
-Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-2.5min,yield_strength_mpa,1507.0,830.8570312500003,1123.548493129512
-Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-30min,yield_strength_mpa,1260.0,830.8570312500003,1151.8925115988018
-Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-5min,yield_strength_mpa,1430.0,830.8570312500003,1126.6491517468862
-Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-60min,yield_strength_mpa,1249.0,830.2789062500003,1172.7758116345335
-Wang,Zenodo,Zenodo/11,10.1038/s41598-020-61538-6,Dasari2020-Al0.3CoFeNi/CR700,yield_strength_mpa,893.0,972.1765625,760.8486068916786
-Wang,Zenodo,Zenodo/11,10.1038/s41598-020-61538-6,Dasari2020-Al0.3CoFeNi/CRSA,yield_strength_mpa,457.0,343.1390625,184.16966597467012
-Wang,Zenodo,Zenodo/10,hal:tel-04368934,peyrouzet2022/ht620,yield_strength_mpa,780.0,738.6906250000001,737.3056737143763
-Wang,Zenodo,Zenodo/10,hal:tel-04368934,peyrouzet2022/ht850,yield_strength_mpa,665.0,638.6062499999998,642.6056492327128
-Wang,Zenodo,Zenodo/05,Nano-precipitates in severely deformed and low-temperature aged CoCrFeMnNi high-entropy alloy studied by synchrotorn small-angle x-ray scattering,POOL|676608aa|101,yield_strength_mpa,489.9,1008.6117187499999,660.7004241644727
-Wang,Zenodo,Zenodo/09,Improving mechanical properties of an FCC high-entropy alloy by γ′ and B2 precipitates strengthening,POOL|5d1ac72d|16,yield_strength_mpa,491.5,556.54453125,582.9142938105523
-Wang,Zenodo,Zenodo/02,Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases,POOL|c771dd22|31,yield_strength_mpa,815.5,618.0335937500004,572.895908501952
-Wang,Zenodo,Zenodo/04,"Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates",POOL|c1a9370c|83,yield_strength_mpa,760.0,898.77734375,764.4009185042896
-Wang,Zenodo,Zenodo/04,"Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates",POOL|c1a9370c|82,yield_strength_mpa,745.0,896.84921875,756.8489473290842
-Wang,Zenodo,Zenodo/01,Engineering multi-scale B2 precipitation in a heterogeneous FCC based microstructure to enhance the mechanical properties of a Al0.5Co1.5CrFeNi1.5 high entropy alloy,POOL|a4333bd7|11,yield_strength_mpa,360.0,788.796875,494.9108572691446
-Wang,Zenodo,Zenodo/07,Mechanical properties and microstructure evolution of lightweight,POOL|fbb154b5|118,yield_strength_mpa,993.7,1886.525,1159.9582545485923
-Wang,Zenodo,Zenodo/07,Mechanical properties and microstructure evolution of lightweight,zenodo:partial:369,yield_strength_mpa,1326.8,1861.9898437499999,1099.7200694689548
-Wang,Zenodo,Zenodo/08,Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit,POOL|09920283|6,yield_strength_mpa,1142.0,833.8015624999999,904.1252339402422
-Wang,Zenodo,Zenodo/08,Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit,POOL|09920283|7,yield_strength_mpa,1396.0,811.08046875,899.9178612994675
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|115,yield_strength_mpa,722.0,686.7937499999999,586.4902254508944
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|116,yield_strength_mpa,725.0,675.1968749999999,578.6802683527678
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|112,yield_strength_mpa,433.0,675.1578124999999,548.473788596239
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|113,yield_strength_mpa,759.0,642.6734374999999,556.8793538066695
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|110,yield_strength_mpa,352.0,642.6343749999999,526.6104999018737
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|114,yield_strength_mpa,747.0,630.9468749999999,552.9743667134888
-Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|111,yield_strength_mpa,365.0,630.9078124999999,525.5578126486475
-Wang,Zenodo,Zenodo/03,Fully Recrystallized Al0.5CoCrFeNi High-Entropy alloy Strengthened by nanoscale precipitates,POOL|077533fc|35,yield_strength_mpa,725.0,834.3632812500002,825.3072975624701
+Wang,Zenodo,Zenodo/13,10.1016/j.msea.2019.138803,zenodo:raw:334,yield_strength_mpa,634.0,690.45859375,619.8362953198047
+Wang,Zenodo,Zenodo/13,10.1016/j.msea.2019.138803,zenodo:raw:336,yield_strength_mpa,855.0,689.03671875,645.5338569178799
+Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-2.5min,yield_strength_mpa,1507.0,825.8054687500005,1119.8746702031494
+Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-5min,yield_strength_mpa,1430.0,825.8054687500005,1122.9707094264315
+Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-10min,yield_strength_mpa,1372.0,825.8054687500005,1128.7934227216529
+Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-30min,yield_strength_mpa,1260.0,825.8054687500005,1148.188290164184
+Wang,Zenodo,Zenodo/12,10.1016/j.msea.2021.142558,Lozinko2022-AlCoCrFeNi2.1/A800-60min,yield_strength_mpa,1249.0,825.2273437500005,1169.0888983139282
+Wang,Zenodo,Zenodo/11,10.1038/s41598-020-61538-6,Dasari2020-Al0.3CoFeNi/CRSA,yield_strength_mpa,457.0,299.2234375,163.6363264453362
+Wang,Zenodo,Zenodo/11,10.1038/s41598-020-61538-6,Dasari2020-Al0.3CoFeNi/CR700,yield_strength_mpa,893.0,956.265625,758.8832774851152
+Wang,Zenodo,Zenodo/10,hal:tel-04368934,peyrouzet2022/ht850,yield_strength_mpa,665.0,633.409375,646.7627669793112
+Wang,Zenodo,Zenodo/10,hal:tel-04368934,peyrouzet2022/ht750,yield_strength_mpa,750.0,735.3492187500002,734.9033927123942
+Wang,Zenodo,Zenodo/05,Nano-precipitates in severely deformed and low-temperature aged CoCrFeMnNi high-entropy alloy studied by synchrotorn small-angle x-ray scattering,POOL|676608aa|101,yield_strength_mpa,489.9,968.971875,636.9798101157746
+Wang,Zenodo,Zenodo/09,Improving mechanical properties of an FCC high-entropy alloy by γ′ and B2 precipitates strengthening,POOL|5d1ac72d|16,yield_strength_mpa,491.5,547.50234375,599.844211722733
+Wang,Zenodo,Zenodo/02,Ductile CoCrFeNiMox high entropy alloys strengthened by hard intermetallic phases,POOL|c771dd22|31,yield_strength_mpa,815.5,588.5898437500002,563.1653032638386
+Wang,Zenodo,Zenodo/04,"Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates",POOL|c1a9370c|82,yield_strength_mpa,745.0,964.2046875,783.9432501587804
+Wang,Zenodo,Zenodo/04,"Realizing strength-ductility combination of coarse-grained Al0.2Co1.5CrFeNi1.5Ti0.3 alloy via nano-sized, coherent precipitates",POOL|c1a9370c|83,yield_strength_mpa,760.0,972.3367187499999,792.2233846581596
+Wang,Zenodo,Zenodo/01,Engineering multi-scale B2 precipitation in a heterogeneous FCC based microstructure to enhance the mechanical properties of a Al0.5Co1.5CrFeNi1.5 high entropy alloy,POOL|a4333bd7|11,yield_strength_mpa,360.0,780.81484375,473.5122375717908
+Wang,Zenodo,Zenodo/07,Mechanical properties and microstructure evolution of lightweight,POOL|fbb154b5|118,yield_strength_mpa,993.7,1865.97578125,1148.2435126614491
+Wang,Zenodo,Zenodo/07,Mechanical properties and microstructure evolution of lightweight,zenodo:partial:369,yield_strength_mpa,1326.8,1846.1359375,1116.9795434561877
+Wang,Zenodo,Zenodo/08,Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit,POOL|09920283|6,yield_strength_mpa,1142.0,838.1976562499999,896.8001156070359
+Wang,Zenodo,Zenodo/08,Discontinuous precipitation leading to nano-rod intermetallic precipitates in an Al0.2Ti0.3Co1.5CrFeNi1.5 high entropy alloy results in an excellent strength-ductilit,POOL|09920283|7,yield_strength_mpa,1396.0,817.11953125,893.831741007674
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|110,yield_strength_mpa,352.0,653.7320312499999,524.3269652004042
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|111,yield_strength_mpa,365.0,636.2671874999999,519.5447183522053
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|112,yield_strength_mpa,433.0,682.6851562499999,543.5174653725645
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|113,yield_strength_mpa,759.0,653.7320312499999,554.3266902136967
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|114,yield_strength_mpa,747.0,636.2671874999999,546.4749739706897
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|115,yield_strength_mpa,722.0,686.3367187499999,575.9556008958175
+Wang,Zenodo,Zenodo/06,Investigation on effect of L12 and B2 phases,POOL|f999ea17|116,yield_strength_mpa,725.0,682.6851562499999,573.4217049602354
+Wang,Zenodo,Zenodo/03,Fully Recrystallized Al0.5CoCrFeNi High-Entropy alloy Strengthened by nanoscale precipitates,POOL|077533fc|35,yield_strength_mpa,725.0,850.9429687500003,808.0588052730778
 LPBF,LPBF,LPBF/21,10.1007/s40195-025-01887-1,Feng2025-TD/SA,yield_strength_mpa,1205,430.1281798219646,1018.599623602353
 LPBF,LPBF,LPBF/21,10.1007/s40195-025-01887-1,Feng2025-TD/SA,fracture_elongation_pct,15.9,46.672588805373124,15.495095487529358
 LPBF,LPBF,LPBF/21,10.1007/s40195-025-01887-1,Feng2025-TD/HA,yield_strength_mpa,1231,401.9828410746636,929.0576860148908

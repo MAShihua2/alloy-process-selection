@@ -40,7 +40,7 @@
       "optimal_rate_pct": 76.92307692307692,
       "mean_gain_points": 58.117459606662884,
       "hit_delta_vs_previous_pp": 7.6923076923076925,
-      "gain_delta_vs_previous_points": -2.7066009195569904,
+      "gain_delta_vs_previous_points": -1.4360918307307031,
       "hit_delta_vs_baseline_pp": 7.6923076923076925,
       "gain_delta_vs_baseline_points": 1.5829293565704592,
       "hit_gained": 1,
@@ -82,11 +82,11 @@
   ],
   "improves_both_all_datasets": true,
   "sha256": {
-    "choices_before_scoring.json": "fd61291732c07a584566465f9b1b2cd95cae0a0e186f4492d31aff359f4e88de",
+    "choices_before_scoring.json": "ffb0af6cf2a0af893857cb0f6b92bfd8906e4849d4d8ecd37c383d41508a9b76",
     "fit_audit.json": "82906e95cddf5356cee9474a670bea2fc6efa1159e428396b32f3bb04028b763",
-    "metrics.csv": "c89b6b2b433dd657a3ba67607da9f5dc5b1002842d40dca39a680f446a790edf",
-    "protocol.json": "7a816060f9d133df5da9b22fe401a204256c7cae7128e053ec8e8b5a6184813f",
-    "response_models.json": "f124d865f8857c58ee59a907bc6347446107c2896b7d4bac31d5c63862a67d5b",
-    "trajectories.json": "d06f35fb568c1ebbf416268cdc8806893afd5c4ce204b9cc4a7bc1ff39f53557"
+    "metrics.csv": "678b7d1f197f688b8d58a38773e7540a5df19fb4f791e8e5d3d179581982fda5",
+    "protocol.json": "4c248a57b60dcc265e3753b56e0b61c53277d959a27c3e3735001f94377459db",
+    "response_models.json": "aa611bd9f136cadcc5fa05a1ebfdd09d6b5908e973fabdbfacafc4692ab0337d",
+    "trajectories.json": "0c8c28b1afbc8b1ae2a9c1df48ccf3f13b59c05c7d4ba6dcebe1b7ddb23dc6f3"
   }
 }

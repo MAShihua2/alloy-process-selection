@@ -48,7 +48,7 @@
       "optimal_rate_pct": 76.92307692307692,
       "mean_gain_points": 58.117459606662884,
       "hit_delta_vs_previous_pp": 7.6923076923076925,
-      "gain_delta_vs_previous_points": -2.7066009195569904,
+      "gain_delta_vs_previous_points": -1.4360918307307031,
       "hit_delta_vs_baseline_pp": 7.6923076923076925,
       "gain_delta_vs_baseline_points": 1.5829293565704592,
       "hit_gained": 1,
@@ -302,11 +302,11 @@
     },
     {
       "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/protocol.json",
-      "sha256": "7a816060f9d133df5da9b22fe401a204256c7cae7128e053ec8e8b5a6184813f"
+      "sha256": "4c248a57b60dcc265e3753b56e0b61c53277d959a27c3e3735001f94377459db"
     },
     {
       "file": "outputs/recipe_selection_shortfalls_2026-11-24_v1/report.json",
-      "sha256": "c80c4bcf180ed707d1941c9d6a5300380e099409bfa14daf447c2763d2f2e99a"
+      "sha256": "c71055331336de0ed628780c5b979f072b1697238e2375992cba26511eb0dd19"
     }
   ]
 }

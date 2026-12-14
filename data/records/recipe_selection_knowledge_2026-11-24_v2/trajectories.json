@@ -4381,17 +4381,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4403,7 +4403,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4446,17 +4446,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4468,7 +4468,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4511,17 +4511,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4533,7 +4533,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4576,17 +4576,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4598,7 +4598,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4641,17 +4641,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4663,7 +4663,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4706,17 +4706,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4728,7 +4728,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4771,17 +4771,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4793,7 +4793,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -4836,17 +4836,17 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334"
+      "zenodo:raw:335"
     ],
-    "retained": "zenodo:raw:334",
+    "retained": "zenodo:raw:335",
     "retained_measurements": [
-      634.0
+      703.0
     ],
     "oracle": "zenodo:raw:336",
     "oracle_utility": 115.75170919921479,
-    "remaining_gap": 29.919447640966624,
+    "remaining_gap": 20.57808163541597,
     "optimal_hit": false,
-    "gain": 46.70683002775334
+    "gain": 56.048196033303995
   },
   {
     "group": "Zenodo/13",
@@ -4858,7 +4858,7 @@
     "second_choice": true,
     "start": "zenodo:raw:333",
     "tested": [
-      "zenodo:raw:334",
+      "zenodo:raw:335",
       "zenodo:raw:336"
     ],
     "retained": "zenodo:raw:336",
@@ -5941,17 +5941,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -5963,8 +5963,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6006,17 +6006,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6028,8 +6028,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6071,17 +6071,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6093,8 +6093,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6136,17 +6136,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6158,8 +6158,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6201,17 +6201,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6223,8 +6223,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6266,17 +6266,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6288,8 +6288,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6331,17 +6331,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6353,8 +6353,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -6396,17 +6396,17 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750"
+      "peyrouzet2022/ht620"
     ],
-    "retained": "peyrouzet2022/ht750",
+    "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
-      750.0
+      780.0
     ],
     "oracle": "peyrouzet2022/ht620",
     "oracle_utility": 105.59805049752929,
-    "remaining_gap": 4.061463480674206,
-    "optimal_hit": false,
-    "gain": 55.506667569214116
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 59.56813104988832
   },
   {
     "group": "Zenodo/10",
@@ -6418,8 +6418,8 @@
     "second_choice": true,
     "start": "peyrouzet2022/hip",
     "tested": [
-      "peyrouzet2022/ht750",
-      "peyrouzet2022/ht620"
+      "peyrouzet2022/ht620",
+      "peyrouzet2022/ht750"
     ],
     "retained": "peyrouzet2022/ht620",
     "retained_measurements": [
@@ -9214,17 +9214,17 @@
     "start": "POOL|fbb154b5|119",
     "tested": [
       "zenodo:partial:370",
-      "POOL|fbb154b5|118"
+      "zenodo:partial:369"
     ],
-    "retained": "zenodo:partial:370",
+    "retained": "zenodo:partial:369",
     "retained_measurements": [
-      1026.9
+      1326.8
     ],
     "oracle": "zenodo:partial:369",
     "oracle_utility": 179.62499153861776,
-    "remaining_gap": 40.60109659513978,
-    "optimal_hit": false,
-    "gain": 7.662627766872021
+    "remaining_gap": 0.0,
+    "optimal_hit": true,
+    "gain": 48.2637243620118
   },
   {
     "group": "Zenodo/07",

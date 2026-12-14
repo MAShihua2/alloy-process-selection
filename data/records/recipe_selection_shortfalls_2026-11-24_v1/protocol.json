@@ -263,7 +263,7 @@
     },
     {
       "file": "outputs/process_recipe_groups_2026-11-24_v1/roster.json",
-      "sha256": "ebdd7f23f864ebb2fd7ec363f2fafe48636d046b6e91dd868a6c868d778c1b70"
+      "sha256": "c36d8b327f668a32424fdac68de49bd5ea531d36ed1050b9930540ad64929bdb"
     },
     {
       "file": "outputs/three_dataset_paired_change_replay_2026-11-23_v1/protocol.json",
@@ -410,5 +410,19 @@
     ],
     "description": "Converted the temperatures shown in kelvin to degrees Celsius. The treatment category and hold times were kept as encoded. Initial and feedback models were fitted again using the existing split and model settings. Historical source-file hashes describe the input snapshot prior to this correction.",
     "python": "3.12.13"
+  },
+  "material_encoding": {
+    "source": "10.1016/j.ijplas.2017.10.005",
+    "group": "Zenodo/04",
+    "Wang_output_sheet_rows": [
+      242,
+      243,
+      245,
+      247
+    ],
+    "composition": "Al0.2Co1.5CrFeNi1.5Ti0.3",
+    "fractions": "Normalize tabulated Cr 18.2, Al 3.6, Ti 5.5, Co 27.3, Fe 18.2, Ni 27.3 at.% by 100.1.",
+    "description": "Features use the alloy designation and the process records. Fitted models use the same architecture, hyperparameters and source exclusions across datasets as specified in the protocol. Historical file hashes identify the original source snapshots.",
+    "python": "3.12.12"
   }
 }

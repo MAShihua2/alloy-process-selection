@@ -1,4 +1,4 @@
-"""Validate the regenerated tables against four source tables and 27 archived outputs.
+"""Validate the regenerated tables against four source tables and 26 archived outputs.
 
 Only this final check opens expected.zip. The models and selection rules do
 not read its contents. The 14,256 grid rows are checked separately by grid.py.
@@ -68,7 +68,7 @@ def check(full, archive):
                         f"{path.name}, row {line}, {field} differs, expected {x}, found {y}"
                     )
         verified.append(path.name)
-    if len(verified) != (31 if full else 24):
+    if len(verified) != (30 if full else 23):
         raise ValueError(f"Unexpected set of tables: {verified}")
     print(
         f"Verified {len(verified)} regenerated CSV tables against the source and reference values."

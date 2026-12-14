@@ -434,15 +434,15 @@
       "material": [
         [
           "element/Al",
-          0.18181818
+          0.03596404
         ],
         [
           "element/Co",
           0.27272727
         ],
         [
-          "element/Cu",
-          0.05494505
+          "element/Cr",
+          0.18181818
         ],
         [
           "element/Fe",
@@ -454,7 +454,7 @@
         ],
         [
           "element/Ti",
-          0.03596404
+          0.05494505
         ]
       ],
       "test_conditions": {

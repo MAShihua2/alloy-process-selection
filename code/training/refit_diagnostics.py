@@ -1,4 +1,4 @@
-"""Verify the original fit and model-selection panels of Supplementary Fig. S1."""
+"""Verify the fitting and model-selection panels of Supplementary Fig. S1."""
 import numpy as np
 from threadpoolctl import threadpool_limits
 
@@ -36,7 +36,7 @@ def main():
                 expected = checks[ds][i][1]
                 np.testing.assert_allclose(values, expected, rtol=0., atol=1e-8, err_msg=f"{ds} split {i}")
                 errors.extend(np.abs(values - expected).ravel())
-    print(f"Matched the original fitting and model-selection diagnostics for {len(errors)} "
+    print(f"Matched the fitting and model-selection diagnostics for {len(errors)} "
           f"property values. Maximum absolute difference {max(errors):.3g}.")
 
 

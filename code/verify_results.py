@@ -118,7 +118,10 @@ def main_evaluation(cases):
     check("R5 minus within-series ranking", mean(c["outcomes"]["R5"][1] - c["outcomes"]["pure"][1]
                                                   for c in cases.values()), 0.17)
     first_gains = [max(0.0, c["scores"][c["first"]] - c["scores"][c["start"]]) for c in cases.values()]
-    check("Common first trial, mean cumulative gain", mean(first_gains), 37.71)
+    first_hits = sum(max(c["scores"].values()) - c["scores"][c["first"]] <= EPS
+                     for c in cases.values())
+    require(first_hits == 19, "Common first trial hit count")
+    check("Common first trial, 19/43 hits, mean cumulative gain", mean(first_gains), 38.02)
     diff = [(c["source"], c["outcomes"]["R11"][1] - c["outcomes"]["R5"][1]) for c in cases.values()]
     matched = sum(bool(c["evidence"]) for c in cases.values())
     changed = sum(c["arms"]["R11"] != c["arms"]["R5"] for c in cases.values())

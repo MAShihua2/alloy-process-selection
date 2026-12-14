@@ -113,6 +113,17 @@ def main():
     def subset(groups, dataset):
         return sorted(g for g in groups if dataset == "all" or g.startswith(dataset + "/"))
 
+    # Rescore the three S2 rules on identical series, including the pooled row.
+    # The full replay also verifies these second trials against the parameter grid.
+    s2 = table(DATA / "s2_choices.csv")
+    k8 = {row["group"]: row["unfiltered_k8"] for row in s2}
+    require(set(k8) == set(plans[MAIN]) and len(k8) == len(s2), "S2 roster")
+    for row in s2:
+        group = row["group"]
+        plan = all_plans[group]
+        require(all(row[k] == plan[k] for k in ("start", "first")), group)
+        require(row["default_k2"] == plan["second_trial"]["R11"], group)
+        require(row["filter_k2"] == plan["second_trial"]["Shortlist+Lit"], group)
     # Identify series absent from original fits independently of reported results.
     audit = load(OUT / "recipe_selection_shortfalls_2026-11-24_v1/fit_audit.json")
     unseen = set()
@@ -122,13 +133,18 @@ def main():
             unseen.update(test["groups"])
     for dataset in ("Borg", "Zenodo", "LPBF", "all"):
         groups = subset(plans[MAIN], dataset)
-        for method in ("R5", "R11", "Shortlist+Lit"):
-            labels = "Fig. S7 (baseline)" if method == "R5" else "Fig. S2 / Table S2"
-            if dataset == "LPBF" and method != "R5":
-                labels += " / Table S5"
-            record(labels, MAIN, dataset, method, fixed(groups, method),
-                   panels["fixed"][dataset, method], fixed(groups, "R11") if method != "R5" else None,
-                   "R11" if method != "R5" else "")
+        record("Fig. S7 (baseline)", MAIN, dataset, "R5", fixed(groups, "R5"),
+               panels["fixed"][dataset, "R5"])
+        base = fixed(groups, "R11")
+        for method in ("R11", "Shortlist+Lit", "fixed_feedback_shrinkage"):
+            weak = method == "fixed_feedback_shrinkage"
+            # LPBF k=8 is checked and saved once below with the independent Fig. S5 replay.
+            if weak and dataset == "LPBF":
+                continue
+            choices = {g: k8[g] for g in groups} if weak else fixed(groups, method)
+            reference = panels["fixed"][dataset, method]
+            labels = "Fig. S2 / Table S2" + (" / Table S5" if dataset == "LPBF" else "")
+            record(labels, MAIN, dataset, "1/1/1/8" if weak else method, choices, reference, base, "R11")
         groups = subset(unseen, dataset)
         for method in ("random_second", "R0", "R5", "R11"):
             record("Fig. S3", MAIN, dataset, method, fixed(groups, method),
@@ -151,6 +167,7 @@ def main():
             if policy == DEFAULT:
                 require(choices == base, (cohort, "LPBF default"))
             if cohort == MAIN and policy == "1/1/1/8":
+                require(choices == {g: k8[g] for g in rows}, "LPBF disagreement between S2 and S5")
                 compare(summarize(choices), panels["fixed"]["LPBF", "fixed_feedback_shrinkage"], policy)
             r = metrics[cohort, policy]
             label = "Fig. S5" if policy not in extra else "LPBF transfer"
@@ -165,7 +182,7 @@ def main():
                            (r["optimal_hits"], r["groups"], r["mean_gain_points"]), base, DEFAULT)
             compare(delta, (r["hit_delta_pp"], r["gain_delta_points"]), (cohort, policy))
 
-    # Only the winning settings have per-series choices in the joint sweep.
+    # Compare the winning settings with the archived selections for each series.
     selected = load(SWEEP / "selected_choices_scored.json")["selected"]
     for r in table(SWEEP / "selected_metrics.csv"):
         cohort, dataset, method = r["cohort"], r["dataset"], r["method"]

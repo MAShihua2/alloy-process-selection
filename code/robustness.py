@@ -46,6 +46,10 @@ def link_records(groups):
                   for key, row in batch.items()}
     assert len(fit) == len(fit_rows) and len(validation) == 48
     features = training("encoded_inputs")
+    # These archived vectors document early fitting only. The evaluated
+    # models use encoded_inputs, including for records in both sets.
+    fit_features = training("early_features")
+    assert fit.keys() == fit_features.keys()
     index = training("source_index")
     fit_sources = {row["source_component"] for row in fit_rows}
     validation_ids = {s.casefold() for row in validation.values() for s in row["source_ids"]}
@@ -69,6 +73,7 @@ def link_records(groups):
         assert state in groups[key]["states"]
         measured = [float(row[k]) for k in ("yield_strength_MPa", "elongation_pct") if row[k]]
         fit_same = state in fit and measured == fit[state]["measurements"]
+        fit_inputs = state in fit and features[state] == fit_features[state]
         val_same = state in validation and measured == validation[state]["measurements"]
         val_inputs = state in validation and features[state] == validation[state]["features"]
         assert not fit_same or key in early_fit
@@ -80,17 +85,22 @@ def link_records(groups):
                          no_early_overlap=int(key not in early_fit | early_selection),
                          fit_id=int(state in fit), fit_id_outcomes=int(fit_same),
                          selection_id=int(state in validation), selection_id_outcomes=int(val_same),
-                         selection_inputs_equal=int(val_inputs) if state in validation else ""))
+                         selection_inputs_equal=int(val_inputs) if state in validation else "",
+                         fit_inputs_equal=int(fit_inputs) if state in fit else ""))
     assert len(rows) == len({(r["series"], r["condition"]) for r in rows}) == 254
     assert sum(r["fit_id"] for r in rows) == sum(r["fit_id_outcomes"] for r in rows) == 124
+    fit_shared = [r for r in rows if r["fit_id_outcomes"]]
+    assert sum(r["fit_inputs_equal"] for r in fit_shared) == 119
+    assert Counter(r["series"] for r in fit_shared if not r["fit_inputs_equal"]) == {"Wang/02": 2, "Wang/04": 3}
     shared = [r for r in rows if r["selection_id_outcomes"]]
     assert sum(r["selection_id"] for r in rows) == len(shared) == 39
-    assert sum(r["selection_inputs_equal"] for r in shared) == 38
+    assert sum(r["selection_inputs_equal"] for r in shared) == 37
+    assert {r["series"] for r in shared if not r["selection_inputs_equal"]} == {"Wang/01", "Wang/04"}
     assert Counter(r["role"] for r in shared) == {"candidate": 32, "first_trial": 6, "start": 1}
     assert early_selection - {r["series"] for r in shared} == {"LPBF/11"}
     assert len({r["series"] for r in shared}) == 21
     write("overlap", rows)
-    print("Earlier fitting: 124 shared conditions. Earlier selection: 39/48 shared, 38 identical inputs.")
+    print("Earlier fitting: 124 shared conditions, 119 identical inputs. Earlier selection: 39/48 shared, 37 identical inputs.")
     return early_fit, early_selection
 
 

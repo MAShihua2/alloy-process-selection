@@ -2,15 +2,13 @@
 
 Run with Python 3.10+ from any directory. No packages or network are required.
 Inputs are never modified. All reported statistics use unrounded scores.
-This script evaluates recorded selections, including the language-model
-selections. It does not train predictors or issue new model requests.
+This script evaluates recorded selections without retraining the predictors.
 """
 
 import csv
 import json
 import math
 from pathlib import Path
-from random import Random
 from statistics import fmean
 
 ROOT = Path(__file__).resolve().parents[2] / "data"
@@ -21,15 +19,11 @@ BASE = OUTPUTS / "recipe_selection_shortfalls_2026-11-24_v1"
 LIT = OUTPUTS / "recipe_selection_knowledge_2026-11-24_v2"
 REPLAY = OUTPUTS / "independent_recipe_replay_2026-11-24_v1"
 EXTRA = OUTPUTS / "lpbf_second_trial_optimization_2026-12-01_v1"
-LM = OUTPUTS / "recipe_selection_agent_2026-11-30_v1"
-CONTROLS = OUTPUTS / "recipe_selection_agent_controls_2026-11-30_v2"
 CHOICES = "choices_before_scoring.json"
 EPS = 1e-8
 
 # The historical name "Zenodo" denotes the Wang dataset in all frozen inputs.
 SCALES = {"Borg": [527.0, 31.45], "Zenodo": [738.65], "LPBF": [599.5, 13.695]}
-LM_CODES = {"Agent": "LM", "Agent+实测": "LM+M", "Agent+文献": "LM+L",
-            "Agent+实测+文献": "LM+M+L"}
 RULES = {
     "random": "Uniform random second trial",
     "R0": "Initial prediction ranking",
@@ -37,10 +31,6 @@ RULES = {
     "R1": "Residual transfer",
     "R2": "Corrected-mean ranking",
     "R4": "Expected improvement",
-    "LM": "Language model",
-    "LM+M": "Language model with measurements and updated predictions",
-    "LM+L": "Language model with literature",
-    "LM+M+L": "Language model with both inputs",
     "R5": "Measurement feedback",
     "R11": "Measurement feedback with matched literature",
 }
@@ -100,42 +90,13 @@ def measurements(plans):
     return groups
 
 
-def language_choices():
-    """Resolve random candidate aliases and verify them against the recorded seed."""
-    by_case = load(LM / "replay_mapping.json")
-    controls = load(CONTROLS / CHOICES)["choices"]
-    seed = load(LM / "protocol.json")["candidate_order_seed"]
-    check(seed == 20261130 and len(by_case) == 49, "language-model protocol")
-    check(controls.keys() == LM_CODES.keys() and
-          all(c.keys() == by_case.keys() for c in controls.values()), "LM cases")
-    rng = Random(seed)
-    by_group = {}
-    for tag, plan in sorted(by_case.items()):
-        order = sorted(plan["remaining"])
-        rng.shuffle(order)
-        aliases = {f"C{i:02d}": s for i, s in enumerate(order, 1)}
-        check(aliases == plan["aliases"], f"candidate order {tag}")
-        group = plan["group"]
-        check(group not in by_group, group)
-        selected = {LM_CODES[name]: aliases[c[tag]] for name, c in controls.items()}
-        by_group[group] = plan, selected
-    return by_group
-
-
-def lm_eligible(group):
-    # New Wang predictions invalidate the former LM inputs, including a changed first trial.
-    # Preserve the original prompt/answer checksums but never pool them with the current run.
-    return not group.startswith("Zenodo/")
-
-
 def cases():
-    """Reconstruct eight rules on the main cohort and four LM rules where inputs remain valid."""
+    """Reconstruct all eight selection rules on the main and additional series."""
     main = load(BASE / CHOICES)
     measured = measurements(main)
     published = load(LIT / CHOICES)
     auxiliary = load(EXTRA / CHOICES)
     historical = load(REPLAY / "development" / CHOICES)
-    lm = language_choices()
     # Source IDs join the two records of the same paper in Borg and Wang.
     sources = {x["group"]: x["source"] for x in load(BASE / "trajectories.json")}
     check(len(set(sources.values())) == 36, "main publication sources")
@@ -148,16 +109,12 @@ def cases():
     readings = load(REPLAY / "readings.json")
     check(inputs["scales"] == SCALES and len(new) == 6 and readings.keys() == new.keys()
           and sum(map(len, readings.values())) == 41, "reference-start cohort")
-    check(lm.keys() == main.keys() | new.keys(), "language-model group coverage")
     for cohort, plans in (("development", main), ("independent", new)):
         for group, plan in sorted(plans.items()):
             extra = auxiliary[cohort][group]
-            label, lm_picks = lm[group]
-            check(label["cohort"] == cohort, group)
             start, first, remaining = (plan[x] for x in ("start", "first", "remaining"))
-            for other in ((extra, label) if lm_eligible(group) else (extra,)):
-                check((other["start"], other["first"], other["remaining"]) ==
-                      (start, first, remaining), f"{group} candidate set")
+            check((extra["start"], extra["first"], extra["remaining"]) ==
+                  (start, first, remaining), f"{group} candidate set")
             scale = SCALES[group.split("/")[0]]
             if cohort == "development":
                 obs = measured[group]
@@ -212,8 +169,6 @@ def cases():
                     near(values[sid], max(values.values()), f"{group} {code} score")
             if not matched:
                 check(picks["R11"] == picks["R5"], f"{group} no matched evidence")
-            if lm_eligible(group):
-                picks.update(lm_picks)
             yield ("main" if cohort == "development" else "independent", group, source,
                    obs, start, first, remaining, picks, matched)
 
@@ -235,8 +190,6 @@ def evaluate():
                                    score=score[state], optimum=int(optimum - score[state] <= EPS)))
         for rule, name in RULES.items():
             # Uniform sampling is integrated exactly, separately within each series.
-            if rule in LM_CODES.values() and not lm_eligible(group):
-                continue
             uniform = rule == "random"
             second = remaining if uniform else [picks[rule]]
             check(set(second) <= set(remaining), f"{group} {rule} eligibility")
@@ -274,17 +227,16 @@ def summarize(rows):
 
 
 def verify(rows, summary):
-    # check_tables.py verifies the individual values in selection_summary.csv.
+    # check_tables.py verifies each cell in the regenerated selection_summary.csv.
     expected = {("main", code, dataset) for code in RULES
-                for dataset in ("Borg", "LPBF", "Wang", "All")
-                if code not in LM_CODES.values() or dataset != "Wang"}
+                for dataset in ("Borg", "LPBF", "Wang", "All")}
     check({key for key in summary if key[0] == "main"} == expected, "Fig. 2 coverage")
-    for method in LM_CODES.values():
-        check(summary["main", method, "All"]["series"] == 30 and
-              ("main", method, "Wang") not in summary, "Main LM analysis limited to Borg and LPBF")
-    check(len(rows)==536, "Scored results")
+    check(len(rows) == 392, "Scored results")
+    for code in RULES:
+        check(summary["main", code, "All"]["series"] == 43 and
+              summary["independent", code, "All"]["series"] == 6, f"Series counts for {code}")
     main = [summary["main", code, "All"] for code in ("R0", "R5", "R11")]
-    check([x["hits"] for x in main] == [28, 31, 34] and main[0]["first_hits"] == 18,
+    check([x["hits"] for x in main] == [28, 31, 34] and main[0]["first_hits"] == 19,
           "Fig. 2 hit totals")
     initial, feedback, literature = [x["mean_retained"] for x in main]
     check([round(x, 2) for x in (feedback - initial, literature - feedback,
@@ -294,13 +246,6 @@ def verify(rows, summary):
     changed = [r for r in matched if r["second"] != by_key[r["series"], "R5"]["second"]]
     better = [r for r in changed if r["retained_score"] > by_key[r["series"], "R5"]["retained_score"] + EPS]
     check((len(matched), len(changed), len(better)) == (5, 4, 3), "Fig. 5")
-    for record in load(CONTROLS / "trajectories.json"):
-        if record["budget"] == 2 and lm_eligible(record["group"]):
-            r = by_key[record["group"], LM_CODES[record["version"]]]
-            check([r["first"], r["second"]] == record["tested"]
-                  and r["retained"] == record["retained"] and r["hit"] == record["optimal_hit"],
-                  (r["series"], r["code"]))
-            near(r["cumulative_gain"], record["gain"], (r["series"], r["code"]))
     for record in load(REPLAY / "independent" / "trajectories.json"):
         for code, arm in record["arms"].items():
             r = by_key[record["group"], code]
@@ -311,8 +256,7 @@ def verify(rows, summary):
     # Table S3 lists point estimates to two decimal places.
     for left, right, a, b, pp, points in (
             ("R5", "pure", 4, 3, 16.67, 10.55), ("R5", "R1", 4, 4, 0.0, 0.0),
-            ("R5", "R4", 4, 5, -16.67, -1.34), ("R5", "LM", 4, 3, 16.67, 8.11),
-            ("R5", "LM+M", 4, 2, 33.33, 5.97), ("R2", "R1", 3, 4, -16.67, -0.78)):
+            ("R5", "R4", 4, 5, -16.67, -1.34), ("R2", "R1", 3, 4, -16.67, -0.78)):
         x, y = (summary["independent", key, "All"] for key in (left, right))
         dh = x["hit_rate_pct"] - y["hit_rate_pct"]
         dg = x["mean_gain"] - y["mean_gain"]
